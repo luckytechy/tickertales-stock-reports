@@ -8,6 +8,10 @@ Prints one line per stock:  TICKER PEER REASON   (PEER is '-' when none)
    report was made before those results. If no results date can be found, a
    report older than STALE_DAYS is refreshed anyway as a safety net.
 2. New - the next companies in queue/nifty100.json without a report yet.
+
+REFRESH_BEFORE (env, YYYY-MM-DD, IST): when set, every published report made
+before that date is also due, oldest first. Used to re-run the whole set in
+batches; clear the repo variable once everything is past that date.
 """
 import argparse, glob, json, os, sys
 from datetime import datetime, timedelta, timezone
@@ -69,10 +73,16 @@ def main():
         r = json.load(open(f))
         published[r["ticker"]] = parse_dt(r.get("generated_at"))
 
+    rb = (os.environ.get("REFRESH_BEFORE") or "").strip()
+    refresh_before = parse_dt(rb + "T00:00:00+05:30") if rb else None
+
     due = []
     for t, made in published.items():
         if resting(t):
             print(f"  {t}: over the spending cap recently - skipped until {DEFER_DAYS} days pass", file=sys.stderr)
+            continue
+        if refresh_before and made and made < refresh_before:
+            due.append((made, t, f"refresh-before-{rb}"))
             continue
         rd = last_results_date(t, now)
         if rd and made and made < rd and now >= rd + timedelta(days=RESULTS_LAG_DAYS):
