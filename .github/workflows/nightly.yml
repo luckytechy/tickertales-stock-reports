@@ -13,6 +13,10 @@ on:
         description: "How many stocks to build this run (blank = STOCKS_PER_NIGHT or 3)"
         required: false
         type: string
+      refresh_before:
+        description: "Also refresh every report made before this date, oldest first (YYYY-MM-DD, blank = REFRESH_BEFORE variable)"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -55,6 +59,7 @@ jobs:
       - name: Pick tonight's stocks
         env:
           MAX: ${{ inputs.max || vars.STOCKS_PER_NIGHT || '3' }}
+          REFRESH_BEFORE: ${{ inputs.refresh_before || vars.REFRESH_BEFORE }}
         run: |
           python scripts/plan_nightly.py --max "$MAX" > plan.txt
           echo "Tonight:"; cat plan.txt
