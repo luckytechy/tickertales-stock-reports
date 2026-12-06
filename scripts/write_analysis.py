@@ -153,7 +153,18 @@ def parse_json(text):
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
         raise ValueError("no JSON object in model response")
-    return json.loads(m.group(0))
+    raw = m.group(0)
+    try:
+        return json.loads(raw, strict=False)
+    except json.JSONDecodeError as e:
+        # The model sometimes leaves a stray quote or comma inside a long
+        # string. Repair it rather than throwing away a paid-for report.
+        from json_repair import repair_json
+        fixed = repair_json(raw, return_objects=True)
+        if not isinstance(fixed, dict) or "whats_happening" not in fixed:
+            raise ValueError(f"model JSON unrecoverable ({e})")
+        print(f"::warning::Model JSON was malformed ({e}) - repaired automatically.", file=sys.stderr)
+        return fixed
 
 
 def via_api(key, prompt):
