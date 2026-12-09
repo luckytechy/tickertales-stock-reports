@@ -2,47 +2,47 @@
   "schema_version": 1,
   "ticker": "TMCV",
   "slug": "tmcv",
-  "generated_at": "2026-10-26T22:56:08+00:00",
-  "data_as_of": "2026-10-23",
+  "generated_at": "2026-12-09T11:56:23+00:00",
+  "data_as_of": "2026-12-09",
   "has_narrative": true,
   "facts": {
     "ticker": "TMCV",
-    "last_close": 396.0,
-    "last_date": "2026-10-23",
+    "last_close": 421.6,
+    "last_date": "2026-12-09",
     "listed_from": "2025-11-12",
-    "years_listed": 0.94,
+    "years_listed": 1.07,
     "short_history_mode": true,
     "peak": 499.66,
     "peak_date": "2026-02-27",
-    "drawdown_from_peak_pct": -20.7,
-    "low_52w": 314.05,
+    "drawdown_from_peak_pct": -15.6,
+    "low_52w": 354.35,
     "high_52w": 499.66,
     "at_52w_low": false,
     "at_52w_high": false,
     "returns_pct": {
       "3M": {
-        "stock": -2.5,
-        "nifty": -4.91,
-        "peer": -4.05
+        "stock": -5.25,
+        "nifty": 10.81,
+        "peer": -9.68
       },
       "6M": {
-        "stock": -5.67,
-        "nifty": -5.43,
-        "peer": -13.23
+        "stock": 16.84,
+        "nifty": 11.84,
+        "peer": 6.56
       },
       "1Y": {
-        "stock": 21.56,
-        "nifty": -12.71,
-        "peer": 7.67
+        "stock": 14.27,
+        "nifty": 0.48,
+        "peer": -3.87
       },
       "ALL": {
-        "stock": 21.56,
-        "nifty": -12.66,
-        "peer": 4.13
+        "stock": 29.42,
+        "nifty": 0.34,
+        "peer": 8.36
       }
     },
     "dividend_ttm": 4.0,
-    "dividend_yield_pct": 1.01,
+    "dividend_yield_pct": 0.95,
     "recent_dividends": [
       {
         "date": "2026-06-12",
@@ -54,179 +54,47 @@
     "peer": "ASHOKLEY",
     "peer_dropped_from_chart": false,
     "rebased_end_values": {
-      "Stock": 121.6,
-      "Nifty": 87.3,
-      "Peer": 104.1
+      "Stock": 129.4,
+      "Nifty": 100.3,
+      "Peer": 108.4
     }
   },
   "analysis": {
-    "one_liner": "Tata Motors' commercial-vehicle business (trucks, buses, pickups) - demerged from the parent in November 2025 and now also owner of Italy's Iveco Group after a 2026 takeover.",
+    "one_liner": "TMCV is the demerged commercial-vehicle arm of the old Tata Motors - it makes trucks, buses, pickups and vans and is India's largest CV maker by volume.",
     "tags": [
-      "P/E ~36x (loss-quarter skewed)",
-      "Listed <1 yr - no long history",
-      "Down 21% from Feb peak",
-      "Iveco deal closing now",
-      "Zero promoter pledge"
+      "P/E ~25x (vs sector ~35x)",
+      "Listed just 13 months",
+      "Down 16% from Feb-26 peak",
+      "~36% domestic CV market share",
+      "Net cash balance sheet"
     ],
-    "whats_happening": "Two things landed almost together: Q2 FY27 (July-Sept 2026) results came out on 23 October 2026 showing consolidated profit of \u20b91,257 crore versus a loss a year ago, but the stock still fell on results day because revenue missed estimates as average selling price was hurt by a large, lower-margin export order to Indonesia. Separately, Tata Motors' all-cash tender offer for Italy's Iveco Group has crossed the 80% acceptance threshold, reaching about 87.8%, with completion expected around 26 October 2026 - this is the single biggest structural event for the company right now.",
-    "plain_terms": "This company is the truck-and-bus half of the old Tata Motors, split out into its own listing less than a year ago. The headline numbers look good - profit swung from a loss to a gain, and volumes are growing fast - but last year's loss was mostly a paper loss on an investment (Tata Capital shares), not the truck business itself. The tension to hold onto: volumes are booming (up 43% year-on-year) but margins are quietly slipping as costs rise and more trucks go out as lower-priced exports, and the company is simultaneously digesting a large, debt-funded European acquisition (Iveco).",
-    "quarters": "Sept 2025 quarter (first as a standalone company): consolidated net LOSS of \u20b9867 crore, but this was almost entirely a ~\u20b92,000 crore mark-to-market loss on the Tata Capital shareholding - the core CV business itself did fine, with segment revenue of \u20b918.4K crore (+6.6%) and EBITDA margin of 12.2%. June 2026 quarter: standalone revenue \u20b919,329 crore (+23%), EBITDA margin eased to 11.7% from 12.3%, standalone PAT \u20b91,528 crore, volumes +26%. Sept 2026 quarter (latest): consolidated revenue \u20b925.3K crore (+36%), EBITDA margin down further to 10.9%, consolidated PAT \u20b91,257 crore (versus the loss a year ago - not a clean like-for-like comparison because of the investment swing), standalone PAT roughly \u20b92,100 crore, wholesale volumes up 43% to 135,114 units with export volumes up 177% on a large Indonesia order. Management flagged commodity cost inflation as the main margin headwind and expects a stronger H2 FY26-27 on festive demand, GST-reform-driven consumption, and infrastructure/mining activity.",
-    "performance_read": "The stock is up 21.6% since it began trading on 12 November 2025, versus Nifty down 12.7% and peer Ashok Leyland up 7.7% over the same window - the '1Y' and 'ALL' figures are identical because the company simply hasn't existed that long. It is down 20.7% from its 27 February 2026 peak of \u20b9499.66. There is no multi-year track record for this entity - short_history_mode applies, and any comparison beyond the last ~11 months should be treated as not yet available, not as evidence of a trend.",
-    "valuation_read": "Trailing P/E is about 36.4x and P/B is about 12x, both rich for a commercial-vehicle manufacturer. Separate the 'why' from the 'whether': the P/E is inflated mechanically because the trailing-twelve-month earnings window still includes the Sept 2025 quarter's ~\u20b92,000 crore mark-to-market investment loss, which depresses the earnings denominator without reflecting the actual truck business. Whether the stock is genuinely expensive on a normalised, recurring-earnings basis is Not verified - check on Screener for an EPS figure that excludes the one-off. The high P/B is consistent with a strong ROE (23.8%) and ROCE (25.5%), but also reflects the market pricing in Iveco-driven scale ambitions that haven't yet shown up in reported numbers.",
-    "growth_read": "Volume-led, not margin-led. Wholesale volumes grew 26% in Q1 FY27 and 43% in Q2 FY27 year-on-year, with export volumes up 177% on one large Indonesia order. Over the same stretch, EBITDA margin has drifted down - 12.2% to 11.7% to 10.9% - as commodity costs rose and the export mix (typically lower realisation per unit) grew. Strong top-line growth with softening margin is the less durable combination the Hard Rules flag for commodity-exposed businesses.",
-    "health_read": "Profits are largely converting to cash at the operating level: free cash flow turned positive (\u20b91,114 crore in Q1 FY27, reversing a negative \u20b91,796 crore a year earlier), standalone debt is low (total debt ~\u20b92,929 crore, debt-to-equity ~0.2), and the company reports a net cash position of \u20b915,900 crore as of September 2026 (up from \u20b913,700 crore in March). The real risk here is business risk, not financial/solvency risk: input-cost inflation and export-mix pressure on margins, plus integration risk from the Iveco deal, matter more than balance-sheet leverage.",
-    "ownership_read": "Promoter holding (Tata Sons and related Tata entities) is about 42.5%, with 0% pledged - no pledging red flag. FIIs hold roughly 19%, DIIs about 18.7%, and public shareholders about 19.8%. No specific marquee individual investor was identified on the register in available data - Not verified, check on Screener for the latest shareholder list if that matters to you.",
+    "whats_happening": "Q2 FY27 (quarter to Sept 2026) results: consolidated revenue \u20b925,338 cr, up 36% YoY, and PAT of \u20b91,254 cr versus a loss of \u20b9867 cr a year earlier. That swing looks dramatic but the year-ago loss was driven mainly by a one-off mark-to-market hit on the Tata Capital stake, not a core-business problem, so 'loss to profit' overstates the operating improvement - EBITDA margin was actually 10.9%, down roughly 40bps YoY. Management raised FY27 M&HCV demand growth guidance to 8% from 5%, and in November 2026 the company signed a large 70,000-vehicle export order with an Indonesian state enterprise. The next quarterly result (Q3 FY27) is due by the regulatory deadline of 14 February 2027; no exact date announced yet.",
+    "plain_terms": "TMCV used to be part of Tata Motors - in late 2025 the company split into two listed entities, one for cars (Tata Motors Passenger Vehicles) and one for trucks/buses/pickups (this one). TMCV is the bigger, more profitable half by market share, leading India's commercial vehicle market with roughly a third of all registrations. The tension: revenue is growing fast on rising volumes, but the profit margin on each vehicle sold is quietly shrinking, and because this stock has existed for barely a year, there's no long track record to judge how it behaves through a full business cycle.",
+    "quarters": "Q2 FY27 (Sept 2026 quarter): consolidated revenue \u20b925,338 cr (+36% YoY), EBITDA ~\u20b92,800 cr (margin 10.9%, down ~40bps YoY), PAT \u20b91,254 cr versus a loss of \u20b9867 cr in Q2 FY26. The prior-year loss was largely a one-off MTM hit on a Tata Capital stake rather than an operating issue, so the headline 'return to profit' is partly an easy comparison, not pure operating strength - EBITDA margin is the cleaner number to watch and it slipped slightly. Wholesale volumes rose 42% YoY (exports +177%), so growth this quarter was volume-led. Management raised FY27 M&HCV demand growth guidance from 5% to 8% and said SCV electric-vehicle penetration is running at 10-12%, targeted to reach ~20% by Q4 FY27.",
+    "performance_read": "This stock has only about 13 months of trading history as a standalone company (listed 12 November 2025), so there is no long-run evidence to draw on yet - any 3-5 year return pattern simply does not exist. Since listing it is up 29.4% against the Nifty's 0.3%, a strong outperformance, and it has also beaten the Nifty over 6 and 12 months. But over the last 3 months it has underperformed both the Nifty (-5.25% vs +10.81%) and peer Ashok Leyland (-9.68% vs +10.81% nifty... ashokley -9.68%), and it sits 15.6% below its 27 February 2026 peak of \u20b9499.66. This is a drawdown within a young listing, not a corporate-action artifact - there have been no splits and no further demerger events in this stock's own price history to adjust for.",
+    "valuation_read": "At current levels the stock trades around 24.8x trailing earnings against a reported sector median closer to 34.5x, so it screens cheaper than CV/auto peers on P/E - but P/B is a much richer ~10.2x, which likely reflects a small post-demerger equity base rather than genuine overvaluation of assets. Whether this is 'cheap' depends on whether you trust the P/E (based on a profit figure flattered by an easy prior-year base) or the P/B. ROE (~24-25%) and ROCE (~27-32%, figures vary by source) look strong, consistent with a high-return, asset-light-ish CV franchise, but these ratios were not confirmed against a single primary filing - Not verified, check on Screener for the precise current figures.",
+    "growth_read": "Growth so far is volume-led, not margin-led: wholesale volumes were up 42% YoY (exports up 177%) while EBITDA margin actually compressed about 40bps YoY to 10.9%. In a cyclical, competitive commercial-vehicle market, volume growth without margin expansion is the less durable combination - it signals market-share gains and cyclical recovery more than pricing power.",
+    "health_read": "The company is reported to carry a net cash balance sheet (net cash variously cited around \u20b913,700-15,900 cr depending on source/date) with debt/equity near 0.38, so financial risk looks low. The bigger risk here is business risk - cyclical CV demand, input-cost inflation compressing margins, and the capital needed to fund the EV transition (capex guided at 2-4% of revenue for FY27) - rather than balance-sheet stress. Whether profits are converting cleanly into free cash flow could not be independently verified from the sources checked - Not verified, check on Screener.",
+    "ownership_read": "Promoter holding (Tata Sons and other Tata group entities combined) stood at roughly 42.5% as of the September 2026 quarter, with no pledging reported. FII holding rose slightly to about 19% in the same quarter, and LIC holds roughly 3.3%. No marquee individual investor (the kind often tracked on Indian shareholding registers) was found listed as a holder in the sources checked - worth noting plainly rather than assuming one exists.",
     "strengths": [
-      "Wholesale volumes up 43% year-on-year in Q2 FY27 (135,114 units), with domestic CV market share around 37% and heavy-CV share around 49%",
-      "Zero pledge against a 42.5% promoter stake",
-      "Net cash position of \u20b915,900 crore (Sept 2026) versus \u20b913,700 crore in March 2026, with standalone debt-to-equity of just 0.2",
-      "Consolidated profit swung to \u20b91,257 crore from a \u20b9867 crore loss a year earlier, with core-business EBITDA up 31% year-on-year"
+      "Domestic commercial-vehicle market leader with ~36.2% overall registration share in H1 FY27, and a decade-high 55.7% share in heavy trucks",
+      "Net cash balance sheet with debt/equity around 0.38, giving headroom to fund EV capex without financial strain",
+      "Signed a 70,000-vehicle export order with an Indonesian state enterprise (Nov 2026), diversifying revenue beyond the domestic cycle",
+      "Credit rating reaffirmed at AA+/Stable, A1+ by ICRA (Sept 2026), indicating a stable credit profile"
     ],
     "watchpoints": [
-      "EBITDA margin has slipped from 12.2% to 10.9% over the last four reported quarters on commodity cost inflation",
-      "Shares fell on the latest results day because revenue missed estimates - average selling price was hurt by a large, lower-margin export order",
-      "Trailing P/E of ~36x is distorted upward by last year's one-off investment mark-to-market loss; the underlying recurring multiple is not independently verified",
-      "The Iveco Group acquisition (tender acceptance ~87.8%, expected to close around 26 October 2026) brings a large European integration to manage just as domestic margins are under pressure"
+      "EBITDA margin fell to 10.9% in Q2 FY27, down ~40bps YoY, even as revenue grew 36% - cost pressure is not being fully passed through to pricing",
+      "Stock is down 15.6% from its Feb-2026 peak and underperformed both the Nifty and peer Ashok Leyland over the last 3 months",
+      "Only ~13 months of independent trading history exists - there is no data yet on how the business performs through a full commercial-vehicle demand cycle as a standalone listed company",
+      "EV transition in the SCV/LCV segment (accelerated by Delhi-NCR's EV-only registration rule from Jan 2027) requires ongoing capex and could pressure margins if adoption outpaces cost reduction"
     ],
-    "one_thing": "Whether standalone EBITDA margin stabilises above 11% over the next one to two quarters as commodity costs and export mix evolve, and how cleanly the Iveco integration proceeds post-completion - both will show in the next couple of quarterly results.",
+    "one_thing": "Whether EBITDA margin climbs back above the 12% band seen around the Q2 FY26 CV-segment reporting as volume growth continues - that single number shows whether the current 36% revenue growth is turning into durable profit growth or is just volume without pricing power.",
     "data_confidence": "Moderate",
-    "data_notes": "Quarterly results (Sept 2025, June 2026, Sept 2026) cross-checked across Business Today, Kotak Neo, Upstox and company press releases and are consistent. Iveco tender-acceptance figure (87.8%) sourced from TradingView/Reuters coverage. Valuation metrics (P/E, P/B, ROE, ROCE, debt) and shareholding percentages came from a single aggregator-style source each (not independently cross-verified against the company's own filings) - treat the exact P/E/P/B figures as indicative rather than exact. Could not verify a normalised (ex-MTM) EPS or P/E, or confirm any upcoming record date/AGM beyond the already-paid June 2026 dividend - flagged as not verified above rather than estimated."
+    "data_notes": "Demerger timeline, record date (14 Oct 2025) and listing date (12 Nov 2025) were cross-checked across multiple independent news sources and are consistent. Valuation ratios (P/E, P/B, ROE, ROCE, debt/equity) vary modestly across data aggregators (ICICIdirect vs. Simply Wall St) and were not confirmed against a single primary company filing - treat as approximate and check Screener for exact current figures. The Q2 FY27 vs Q2 FY26 EBITDA margin comparison mixes a consolidated figure with an earlier CV-segment figure from a slightly different reporting scope, so the margin trend is directional rather than exact. A Stellantis-Ranjangaon JV news item found during research appears to relate to the passenger-vehicle entity (TMPV), not TMCV, and was excluded from this report."
   },
   "charts": {
     "timeframes": {
       "3M": [
-        [
-          "2026-07-24",
-          406.15
-        ],
-        [
-          "2026-07-27",
-          411.1
-        ],
-        [
-          "2026-07-28",
-          416.7
-        ],
-        [
-          "2026-07-29",
-          411.4
-        ],
-        [
-          "2026-07-30",
-          414.95
-        ],
-        [
-          "2026-07-31",
-          436.8
-        ],
-        [
-          "2026-08-03",
-          452.5
-        ],
-        [
-          "2026-08-04",
-          446.75
-        ],
-        [
-          "2026-08-05",
-          450.2
-        ],
-        [
-          "2026-08-06",
-          459.65
-        ],
-        [
-          "2026-08-07",
-          453.1
-        ],
-        [
-          "2026-08-10",
-          450.2
-        ],
-        [
-          "2026-08-11",
-          450.05
-        ],
-        [
-          "2026-08-12",
-          457.05
-        ],
-        [
-          "2026-08-13",
-          474.8
-        ],
-        [
-          "2026-08-14",
-          474.3
-        ],
-        [
-          "2026-08-17",
-          470.4
-        ],
-        [
-          "2026-08-18",
-          471.65
-        ],
-        [
-          "2026-08-19",
-          478.3
-        ],
-        [
-          "2026-08-20",
-          477.6
-        ],
-        [
-          "2026-08-21",
-          472.55
-        ],
-        [
-          "2026-08-24",
-          475.05
-        ],
-        [
-          "2026-08-25",
-          474.9
-        ],
-        [
-          "2026-08-26",
-          483.75
-        ],
-        [
-          "2026-08-27",
-          473.1
-        ],
-        [
-          "2026-08-28",
-          466.3
-        ],
-        [
-          "2026-08-31",
-          471.1
-        ],
-        [
-          "2026-09-01",
-          464.35
-        ],
-        [
-          "2026-09-02",
-          447.45
-        ],
-        [
-          "2026-09-03",
-          460.35
-        ],
-        [
-          "2026-09-04",
-          458.2
-        ],
-        [
-          "2026-09-07",
-          459.65
-        ],
-        [
-          "2026-09-08",
-          456.05
-        ],
         [
           "2026-09-09",
           444.95
@@ -346,133 +214,133 @@
         [
           "2026-10-23",
           396.0
-        ]
-      ],
-      "6M": [
-        [
-          "2026-04-24",
-          419.81
         ],
         [
-          "2026-04-27",
-          416.05
+          "2026-10-26",
+          384.05
         ],
         [
-          "2026-04-28",
-          413.63
+          "2026-10-27",
+          399.2
         ],
         [
-          "2026-04-29",
-          412.3
+          "2026-10-28",
+          399.7
         ],
         [
-          "2026-04-30",
-          405.32
+          "2026-10-29",
+          400.3
         ],
         [
-          "2026-05-04",
-          408.29
+          "2026-10-30",
+          396.35
         ],
         [
-          "2026-05-05",
-          402.01
+          "2026-11-02",
+          401.4
         ],
         [
-          "2026-05-06",
+          "2026-11-03",
+          404.2
+        ],
+        [
+          "2026-11-04",
+          402.8
+        ],
+        [
+          "2026-11-05",
+          429.05
+        ],
+        [
+          "2026-11-06",
+          425.5
+        ],
+        [
+          "2026-11-09",
+          436.65
+        ],
+        [
+          "2026-11-11",
+          446.05
+        ],
+        [
+          "2026-11-12",
+          453.4
+        ],
+        [
+          "2026-11-13",
+          433.55
+        ],
+        [
+          "2026-11-16",
+          428.25
+        ],
+        [
+          "2026-11-17",
+          445.65
+        ],
+        [
+          "2026-11-18",
+          443.8
+        ],
+        [
+          "2026-11-19",
+          445.85
+        ],
+        [
+          "2026-11-20",
+          456.75
+        ],
+        [
+          "2026-11-23",
+          453.8
+        ],
+        [
+          "2026-11-25",
+          442.0
+        ],
+        [
+          "2026-11-26",
+          431.0
+        ],
+        [
+          "2026-11-27",
           424.95
         ],
         [
-          "2026-05-07",
-          429.2
+          "2026-11-30",
+          429.0
         ],
         [
-          "2026-05-08",
-          426.19
+          "2026-12-01",
+          429.3
         ],
         [
-          "2026-05-11",
-          406.41
+          "2026-12-02",
+          420.25
         ],
         [
-          "2026-05-12",
-          382.73
+          "2026-12-03",
+          412.95
         ],
         [
-          "2026-05-13",
-          379.96
+          "2026-12-04",
+          433.55
         ],
         [
-          "2026-05-14",
-          375.21
+          "2026-12-07",
+          424.8
         ],
         [
-          "2026-05-15",
-          373.73
+          "2026-12-08",
+          419.55
         ],
         [
-          "2026-05-18",
-          375.56
-        ],
-        [
-          "2026-05-19",
-          374.42
-        ],
-        [
-          "2026-05-20",
-          375.46
-        ],
-        [
-          "2026-05-21",
-          375.66
-        ],
-        [
-          "2026-05-22",
-          378.68
-        ],
-        [
-          "2026-05-25",
-          391.23
-        ],
-        [
-          "2026-05-26",
-          380.8
-        ],
-        [
-          "2026-05-27",
-          379.57
-        ],
-        [
-          "2026-05-29",
-          375.26
-        ],
-        [
-          "2026-06-01",
-          370.07
-        ],
-        [
-          "2026-06-02",
-          366.41
-        ],
-        [
-          "2026-06-03",
-          369.78
-        ],
-        [
-          "2026-06-04",
-          369.43
-        ],
-        [
-          "2026-06-05",
-          365.03
-        ],
-        [
-          "2026-06-08",
-          358.95
-        ],
-        [
-          "2026-06-09",
-          359.24
-        ],
+          "2026-12-09",
+          421.6
+        ]
+      ],
+      "6M": [
         [
           "2026-06-10",
           360.83
@@ -848,28 +716,136 @@
         [
           "2026-10-23",
           396.0
+        ],
+        [
+          "2026-10-26",
+          384.05
+        ],
+        [
+          "2026-10-27",
+          399.2
+        ],
+        [
+          "2026-10-28",
+          399.7
+        ],
+        [
+          "2026-10-29",
+          400.3
+        ],
+        [
+          "2026-10-30",
+          396.35
+        ],
+        [
+          "2026-11-02",
+          401.4
+        ],
+        [
+          "2026-11-03",
+          404.2
+        ],
+        [
+          "2026-11-04",
+          402.8
+        ],
+        [
+          "2026-11-05",
+          429.05
+        ],
+        [
+          "2026-11-06",
+          425.5
+        ],
+        [
+          "2026-11-09",
+          436.65
+        ],
+        [
+          "2026-11-11",
+          446.05
+        ],
+        [
+          "2026-11-12",
+          453.4
+        ],
+        [
+          "2026-11-13",
+          433.55
+        ],
+        [
+          "2026-11-16",
+          428.25
+        ],
+        [
+          "2026-11-17",
+          445.65
+        ],
+        [
+          "2026-11-18",
+          443.8
+        ],
+        [
+          "2026-11-19",
+          445.85
+        ],
+        [
+          "2026-11-20",
+          456.75
+        ],
+        [
+          "2026-11-23",
+          453.8
+        ],
+        [
+          "2026-11-25",
+          442.0
+        ],
+        [
+          "2026-11-26",
+          431.0
+        ],
+        [
+          "2026-11-27",
+          424.95
+        ],
+        [
+          "2026-11-30",
+          429.0
+        ],
+        [
+          "2026-12-01",
+          429.3
+        ],
+        [
+          "2026-12-02",
+          420.25
+        ],
+        [
+          "2026-12-03",
+          412.95
+        ],
+        [
+          "2026-12-04",
+          433.55
+        ],
+        [
+          "2026-12-07",
+          424.8
+        ],
+        [
+          "2026-12-08",
+          419.55
+        ],
+        [
+          "2026-12-09",
+          421.6
         ]
       ],
       "1Y": [
         [
-          "2025-11-12",
-          325.77
-        ],
-        [
-          "2025-11-16",
-          314.05
-        ],
-        [
-          "2025-11-23",
-          320.48
-        ],
-        [
-          "2025-11-30",
-          348.07
-        ],
-        [
-          "2025-12-07",
-          355.54
+          "2025-12-09",
+          368.94
         ],
         [
           "2025-12-14",
@@ -1052,8 +1028,36 @@
           421.05
         ],
         [
-          "2026-10-23",
+          "2026-10-25",
           396.0
+        ],
+        [
+          "2026-11-01",
+          396.35
+        ],
+        [
+          "2026-11-08",
+          425.5
+        ],
+        [
+          "2026-11-15",
+          433.55
+        ],
+        [
+          "2026-11-22",
+          456.75
+        ],
+        [
+          "2026-11-29",
+          424.95
+        ],
+        [
+          "2026-12-06",
+          433.55
+        ],
+        [
+          "2026-12-09",
+          421.6
         ]
       ],
       "ALL": [
@@ -1258,8 +1262,36 @@
           421.05
         ],
         [
-          "2026-10-23",
+          "2026-10-25",
           396.0
+        ],
+        [
+          "2026-11-01",
+          396.35
+        ],
+        [
+          "2026-11-08",
+          425.5
+        ],
+        [
+          "2026-11-15",
+          433.55
+        ],
+        [
+          "2026-11-22",
+          456.75
+        ],
+        [
+          "2026-11-29",
+          424.95
+        ],
+        [
+          "2026-12-06",
+          433.55
+        ],
+        [
+          "2026-12-09",
+          421.6
         ]
       ]
     },
@@ -1466,8 +1498,36 @@
           129.25
         ],
         [
-          "2026-10-23",
+          "2026-10-25",
           121.56
+        ],
+        [
+          "2026-11-01",
+          121.66
+        ],
+        [
+          "2026-11-08",
+          130.61
+        ],
+        [
+          "2026-11-15",
+          133.08
+        ],
+        [
+          "2026-11-22",
+          140.21
+        ],
+        [
+          "2026-11-29",
+          130.44
+        ],
+        [
+          "2026-12-06",
+          133.08
+        ],
+        [
+          "2026-12-09",
+          129.42
         ]
       ],
       "Nifty": [
@@ -1672,8 +1732,36 @@
           89.45
         ],
         [
-          "2026-10-23",
+          "2026-10-25",
           87.34
+        ],
+        [
+          "2026-11-01",
+          89.09
+        ],
+        [
+          "2026-11-08",
+          96.73
+        ],
+        [
+          "2026-11-15",
+          97.17
+        ],
+        [
+          "2026-11-22",
+          99.71
+        ],
+        [
+          "2026-11-29",
+          98.96
+        ],
+        [
+          "2026-12-06",
+          99.32
+        ],
+        [
+          "2026-12-09",
+          100.34
         ]
       ],
       "Peer": [
@@ -1878,8 +1966,36 @@
           106.98
         ],
         [
-          "2026-10-23",
+          "2026-10-25",
           104.13
+        ],
+        [
+          "2026-11-01",
+          104.04
+        ],
+        [
+          "2026-11-08",
+          123.63
+        ],
+        [
+          "2026-11-15",
+          121.56
+        ],
+        [
+          "2026-11-22",
+          118.06
+        ],
+        [
+          "2026-11-29",
+          109.44
+        ],
+        [
+          "2026-12-06",
+          107.32
+        ],
+        [
+          "2026-12-09",
+          108.36
         ]
       ]
     }
