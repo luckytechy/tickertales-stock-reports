@@ -2,48 +2,52 @@
   "schema_version": 1,
   "ticker": "POWERGRID",
   "slug": "powergrid",
-  "generated_at": "2026-11-05T07:16:38+00:00",
-  "data_as_of": "2026-11-05",
+  "generated_at": "2026-12-15T14:20:26+00:00",
+  "data_as_of": "2026-12-15",
   "has_narrative": true,
   "facts": {
     "ticker": "POWERGRID",
-    "last_close": 260.45,
-    "last_date": "2026-11-05",
+    "last_close": 263.5,
+    "last_date": "2026-12-15",
     "listed_from": "2007-10-05",
-    "years_listed": 19.09,
+    "years_listed": 19.2,
     "short_history_mode": false,
-    "peak": 343.24,
+    "peak": 339.3,
     "peak_date": "2024-09-26",
-    "drawdown_from_peak_pct": -24.1,
-    "low_52w": 244.65,
-    "high_52w": 319.41,
+    "drawdown_from_peak_pct": -22.3,
+    "low_52w": 241.84,
+    "high_52w": 315.74,
     "at_52w_low": false,
     "at_52w_high": false,
     "returns_pct": {
       "3M": {
-        "stock": -3.36,
-        "nifty": -0.85,
-        "peer": -10.32
+        "stock": 1.43,
+        "nifty": 12.03,
+        "peer": -0.53
       },
       "1Y": {
-        "stock": -0.42,
-        "nifty": -4.25,
-        "peer": 50.06
+        "stock": 3.28,
+        "nifty": -0.49,
+        "peer": 31.87
       },
       "3Y": {
-        "stock": 39.19,
-        "nifty": 25.84,
-        "peer": 88.22
+        "stock": 25.49,
+        "nifty": 20.93,
+        "peer": 28.51
       },
       "5Y": {
-        "stock": 134.5,
-        "nifty": 35.19,
-        "peer": -21.24
+        "stock": 116.33,
+        "nifty": 50.4,
+        "peer": -27.93
       }
     },
-    "dividend_ttm": 9.0,
-    "dividend_yield_pct": 3.46,
+    "dividend_ttm": 7.5,
+    "dividend_yield_pct": 2.85,
     "recent_dividends": [
+      {
+        "date": "2026-11-06",
+        "amount": 3.0
+      },
       {
         "date": "2026-08-13",
         "amount": 1.25
@@ -71,10 +75,6 @@
       {
         "date": "2024-08-16",
         "amount": 2.75
-      },
-      {
-        "date": "2024-02-15",
-        "amount": 4.5
       }
     ],
     "splits": [
@@ -91,5352 +91,5375 @@
     "peer": "ADANIENSOL",
     "peer_dropped_from_chart": false,
     "rebased_end_values": {
-      "Stock": 234.5,
-      "Nifty": 135.2,
-      "Peer": 78.8
+      "Stock": 216.3,
+      "Nifty": 150.4,
+      "Peer": 72.1
     }
   },
   "analysis": {
-    "one_liner": "Power Grid Corporation (government-owned) builds and operates India's interstate electricity transmission network under a CERC-regulated, cost-plus-return tariff model.",
+    "one_liner": "Power Grid is India's state-controlled national power transmission company. It owns and runs most of the high-voltage grid that moves electricity between states, and it earns regulated, availability-based returns on those assets.",
     "tags": [
-      "P/E ~16x",
-      "Govt owns 51%",
-      "Record date Nov 6",
-      "Down 24% from 2024 peak",
-      "Div yield 3.46%"
+      "P/E ~15-17x (sources vary)",
+      "Dividend yield 2.85%",
+      "22% below Sep 2024 peak",
+      "Lagged Nifty by 11 pts in 3M",
+      "Promoter 51.3%, no pledge"
     ],
-    "whats_happening": "Q2 FY27 results (declared Nov 1, 2026) showed consolidated PAT up 8.4% YoY to Rs 3,866 crore on total income of Rs 12,055 crore (+3%), with management flagging a regulatory-asset adjustment that affects like-for-like comparability. An interim dividend of Rs 3/share was declared with the record date falling tomorrow, November 6, 2026. The board also approved selling its stake in subsidiary CTUIL to Grid-India and exiting three joint ventures, and completed merging 28 wholly-owned transmission subsidiaries into two - routine corporate tidying, not a governance flag.",
-    "plain_terms": "This is a government-controlled monopoly that owns the high-voltage power lines connecting India's grid - it earns a regulated, pre-approved return on the assets it builds, so its cash flows are very predictable. The tension: management keeps raising its capex targets (Rs 37,000-40,000 crore for this year, and talk of even more after) to plug in new renewable energy capacity, but actual profit growth has stayed in the single digits and the stock has gone nowhere over the past year despite that. The growth story is in the pipeline of projects, not yet in the numbers.",
-    "quarters": "Q2 FY27 consolidated PAT was Rs 3,866 crore (+8.4% YoY; standalone PAT Rs 3,819 crore), but H1 FY27 EBITDA grew only 1% to Rs 19,778 crore even as PAT rose 4% - the gap is partly a regulatory-asset adjustment management says distorts the comparison, so treat the PAT growth rate with caution. FY26 full-year PAT grew a modest 3% to Rs 15,928 crore. On capex, management raised FY27 guidance to Rs 37,000-40,000 crore and widened (not narrowed) its capitalisation guidance to Rs 25,000-30,000 crore, citing persistent land/right-of-way delays despite new compensation rules - its own words were that 'no projects are stalled,' but state-level adoption of the rules is slower than hoped.",
-    "performance_read": "At Rs 260.45 the stock sits 24.1% below its September 2024 peak of Rs 343.24, within its 52-week range of Rs 244.65-319.41. Over 1 year it is roughly flat (-0.42%) against the Nifty's -4.25% and peer ADANIENSOL's +50% - though that peer's own 5-year return is -21.24%, so its one-year jump is a bounce off a weak base, not evidence the sector broadly re-rated. Over 3 and 5 years Power Grid has beaten the Nifty comfortably (+39.2% vs +25.8% over 3Y; +134.5% vs +35.2% over 5Y). The company carried out two bonus share issues (roughly 4:3 each) in 2021 and 2023; unlike a demerger, bonus shares don't strip value out of the price series, so these long-term returns are already on a comparable, adjusted basis and need no further correction.",
-    "valuation_read": "P/E is about 15.9x and P/B about 2.5x, with ROE near 16.5% - not expensive for a profit-growing company, but ROE here is flattered by leverage (debt-to-equity ~1.47x), typical for an asset-heavy regulated utility. ROCE of 9.74% is the more honest measure of what the underlying asset base earns, and it is unremarkable - broadly in line with the regulated return the business is designed to deliver. The stock trading 24% below its 2024 peak reflects slowing single-digit profit growth and repeated misses on capitalisation guidance, not an obvious market mispricing of a fast grower.",
-    "growth_read": "Growth here is meant to be volume-led - more transmission assets commissioned means more regulated revenue - but execution has been the binding constraint, not demand. FY26 PAT grew just 3% and H1FY27 EBITDA grew only 1%, with capitalisation repeatedly falling short of guidance due to land and right-of-way delays. Management is now promising a bigger capex ramp (Rs 37,000-40,000 crore this year, 'much beyond' that in FY28-29) tied to HVDC links and renewable-energy integration, so the growth case currently rests on a pipeline that hasn't yet shown up in reported profit growth.",
-    "health_read": "Business risk, not financial risk, is the thing to watch. As a regulated utility, cash collection is strong (receivable days reported at just 10.54, system availability 99.81%), and profit converts reliably into cash and into the roughly Rs 9/share trailing dividend (3.46% yield). The debt-to-equity ratio of ~1.47x looks high in isolation but is normal and by design for a utility that funds long-duration, tariff-backed assets with matched long-term debt. The real risk is operational: land acquisition and right-of-way delays that have pushed capitalisation below the company's own guidance more than once.",
-    "ownership_read": "The promoter is the Government of India at 51.34%, unchanged this quarter - pledging is not a relevant concept for a sovereign promoter and none is reported. Foreign institutions hold roughly 24% and domestic institutions (including mutual funds at ~12.8%) around 21%, with public shareholders making up only 3-4%. No marquee individual investor appears on the register - this is an institutionally and state-owned stock, not one with a well-known name attached.",
+    "whats_happening": "Q2 FY27 results came on 1 Nov 2026. Consolidated net profit rose about 8.4% to Rs 3,866 crore on total income of about Rs 12,055 crore. The board declared a Rs 3 interim dividend with a 6 Nov record date, which has already passed. No results date or record date falls within the next two weeks. The Q3 results should come around early February 2027, but that date is Not verified - check on Screener. One brokerage note says management raised FY27 capex guidance to Rs 37,000-40,000 crore and trimmed capitalisation guidance to Rs 25,000-30,000 crore.",
+    "plain_terms": "Power Grid is a utility-like business. Most of its income is regulated and steady, and it pays a large dividend. The tension is that growth is slow. First-half revenue grew only about 2.8%, and the stock is still about 22% below its September 2024 high. Meanwhile the company is spending heavily on new lines, so debt stays high. The question is whether that spending turns into earning assets quickly enough. Spending that is commissioned late adds debt and interest cost before it adds income.",
+    "quarters": "Q2 FY27 consolidated PAT was Rs 3,866 crore, up about 8.4% from Rs 3,566 crore. Total income was Rs 12,055 crore against Rs 11,670 crore, up about 3.3%. One aggregator reports EBITDA up about 3% to Rs 10,166 crore. For H1 FY27, revenue from operations rose about 2.8% to Rs 23,313 crore and PAT rose about 3.7% to Rs 7,465 crore. Profit grew faster than income this quarter, so it was partly helped by items other than operations. Press headlines said offsets limited income growth. Standalone PAT is reported at about Rs 3,819 crore, which is a different basis from the consolidated figure. Management commentary from the earnings call: Not verified - check on Screener. The only guidance I could verify is the capex and capitalisation range above, and that comes from a brokerage note, not the company.",
+    "performance_read": "Over five years the stock is up about 116% against about 50% for the Nifty, which is a strong result. The 3-year return is about 25% against about 21% for the Nifty. The recent record is weaker. The 1-year return is about 3%, and the 3-month return is about 1.4% while the Nifty rose about 12%. The price is 22.3% below the 339.3 peak of 26 Sep 2024. The data shows 1.33 ratio actions in 2021 and 2023. These look like bonus-type adjustments, not demergers, and I could not confirm whether the price series is adjusted for them. If it is not, the long-run return is understated. Dividends of Rs 7.5 per share over the last twelve months (about 2.85% yield) are not in the price return. The peer, Adani Energy Solutions, is a different kind of company: it is private, more leveraged and more volatile. Its 5-year return is about -28%, so the comparison says little.",
+    "valuation_read": "Why it may look cheap: it is a state-controlled company with regulated returns, high debt, and slow revenue growth. Whether it is cheap: aggregators put P/E at roughly 14-19x depending on the date and source. The 14x and 18.8x readings are from undated or older snapshots. Most readings fall around 16.7-16.9x, but they were taken at an earlier price, so recheck before relying on them. ROE is about 16.5% and ROCE is about 10-13%, depending on definition. A yield near 2.85% is a large part of the return. Whether the price is fair depends on how fast new capex becomes earning assets. I am not calling it cheap or expensive.",
+    "growth_read": "Growth is slow and is neither clearly margin-led nor volume-led. H1 revenue grew about 2.8% and PAT about 3.7%. Q2 profit grew about 8% on roughly 3% income growth, which points to some help from margins or other items. The real growth driver is the new transmission assets being commissioned. Management's capex plan of Rs 37,000-40,000 crore for FY27 is large, but guidance for capitalisation was trimmed to Rs 25,000-30,000 crore, so projects are coming on line more slowly than planned. This is a business risk (timing), not a demand shortage.",
+    "health_read": "Profits are backed by regulated cash flows, but I did not verify operating cash flow figures for this report: Not verified - check on Screener. Debt-to-equity is about 1.5x, and total debt is quoted between about Rs 1.31 lakh crore and Rs 1.48 lakh crore depending on date and source. Both are high, but the lenders are comfortable with regulated returns, so the main concern is not default. The real concern is business risk: delayed commissioning and heavy capex that must be financed with more debt while the dividend continues.",
+    "ownership_read": "Promoters (Government of India) hold about 51.3%, with 0% pledged and a stable holding over recent quarters. Aggregators show FIIs at about 24% and DIIs at about 7% as of July 2026. The Sep 2026 split of institutional holdings is Not verified - check on Screener. I found no famous investor on the register that I could confirm. Do not assume one is there.",
     "strengths": [
-      "Near-monopoly transmission network with 99.81% system availability and just 10.54 days of receivables - collection risk is minimal",
-      "Consolidated PAT grew 8.4% YoY in Q2 FY27 to Rs 3,866 crore, with a trailing dividend of Rs 9/share giving a 3.46% yield",
-      "FY27 capex guidance raised to Rs 37,000-40,000 crore, with management flagging even higher spend in FY28-29 on HVDC and renewable-integration projects",
-      "Government of India holds 51.34% with zero pledging risk, backed by a stable CERC-regulated tariff framework"
+      "Promoter holding is about 51.3% with 0% pledged, so there is no pledge risk",
+      "Q2 FY27 PAT rose 8.4% to Rs 3,866 crore",
+      "Dividends of Rs 7.5 per share in the last 12 months, a yield of about 2.85%",
+      "5-year return of about 116% against about 50% for the Nifty"
     ],
     "watchpoints": [
-      "Capitalisation guidance for FY27 was widened, not narrowed, to Rs 25,000-30,000 crore - right-of-way and land-compensation delays keep pushing actual spend behind targets",
-      "H1 FY27 EBITDA grew only 1% to Rs 19,778 crore even as PAT grew 4%, and Q2 included a regulatory-asset adjustment management flagged as affecting comparability",
-      "Stock is 24.1% below its September 2024 peak and essentially flat over the past year, even as capex guidance keeps rising - the market hasn't yet rewarded the bigger pipeline",
-      "ROCE of 9.74% is well below ROE of 16.49%, showing shareholder returns depend on leverage (D/E ~1.47x) rather than the underlying regulated asset base earning outsized returns"
+      "Revenue growth is slow: H1 revenue is up only about 2.8% against PAT up about 3.7%",
+      "Debt-to-equity is about 1.5x, and the Rs 37,000-40,000 crore capex plan adds to borrowing",
+      "Capitalisation guidance was trimmed, so assets are being commissioned later than planned",
+      "The stock is 22.3% below its 2024 peak and lagged the Nifty by about 11 points over 3 months"
     ],
-    "one_thing": "Whether FY27 capitalisation actually lands within the newly widened Rs 25,000-30,000 crore range, or misses again - that tells you whether the right-of-way bottleneck behind the stock's stalled re-rating is easing.",
+    "one_thing": "Whether quarterly capitalisation (new assets put into service) reaches the Rs 25,000-30,000 crore guided for FY27, as that determines when the capex starts earning.",
+    "brokerage_views": [
+      {
+        "broker": "PL Research (Prabhudas Lilladher)",
+        "date": "2026-11-03",
+        "call": "Buy",
+        "target": 321,
+        "prev_target": 317,
+        "note": "Q2 FY27 update: capex guidance raised and capitalisation guidance trimmed.",
+        "source": "https://www.plindia.com/ResReport/PWGR-3-11-26-PL.pdf"
+      }
+    ],
     "data_confidence": "Moderate",
-    "data_notes": "Q2 FY27 results, capex/capitalisation guidance, dividend record date and shareholding figures were cross-checked across multiple independent sources (Tribune, Goodreturns, Investing.com earnings transcript, psuwatch, trendlyne). One search result showed a conflicting FII holding figure (11.27% vs 24.03%); the 24.03% figure was used as it reconciles with the promoter/DII/public totals, and the outlier was set aside. P/E, P/B, ROE, ROCE and debt-to-equity were sourced from third-party aggregators (ticker.finology, incredmoney) rather than the company's own filing - treat as indicative and verify on Screener before publishing."
+    "data_notes": "Q2 FY27 profit and income were cross-checked across several outlets (Pioneer, PSU Watch, Devdiscourse and others) and agree to within rounding; sources differ slightly on PAT (Rs 3,866 vs 3,867 crore) and on whether income is total or operating. Valuation figures (P/E, ROE, ROCE, debt) come from aggregator pages with different dates, so I give ranges and not a single figure. I set aside the 14x P/E on an undated page as an outlier. Shareholding comes from aggregators (Finology, Moneyworks4me). Not verified: earnings call commentary, operating cash flow, whether the price series is adjusted for the 1.33 ratio actions, and the Q3 results date. Brokerage views: only PL Research has a source link and date in the last 6 months. Motilal Oswal (Neutral, Rs 302, 7 Aug 2026) and Jefferies (Buy, Rs 340, 19 May 2026, outside the 6-month window) were left out for lack of a verified source link or date."
   },
   "charts": {
     "timeframes": {
       "3M": [
         [
-          "2026-08-06",
-          269.49
-        ],
-        [
-          "2026-08-07",
-          270.34
-        ],
-        [
-          "2026-08-10",
-          268.85
-        ],
-        [
-          "2026-08-11",
-          266.71
-        ],
-        [
-          "2026-08-12",
-          268.2
-        ],
-        [
-          "2026-08-13",
-          266.6
-        ],
-        [
-          "2026-08-14",
-          266.05
-        ],
-        [
-          "2026-08-17",
-          266.15
-        ],
-        [
-          "2026-08-18",
-          268.0
-        ],
-        [
-          "2026-08-19",
-          263.5
-        ],
-        [
-          "2026-08-20",
-          264.8
-        ],
-        [
-          "2026-08-21",
-          272.4
-        ],
-        [
-          "2026-08-24",
-          271.4
-        ],
-        [
-          "2026-08-25",
-          271.0
-        ],
-        [
-          "2026-08-26",
-          265.2
-        ],
-        [
-          "2026-08-27",
-          264.9
-        ],
-        [
-          "2026-08-28",
-          266.05
-        ],
-        [
-          "2026-08-31",
-          263.55
-        ],
-        [
-          "2026-09-01",
-          264.55
-        ],
-        [
-          "2026-09-02",
-          266.8
-        ],
-        [
-          "2026-09-03",
-          265.6
-        ],
-        [
-          "2026-09-04",
-          266.0
-        ],
-        [
-          "2026-09-07",
-          266.45
-        ],
-        [
-          "2026-09-08",
-          265.75
-        ],
-        [
-          "2026-09-09",
-          265.85
-        ],
-        [
-          "2026-09-10",
-          271.75
-        ],
-        [
-          "2026-09-11",
-          269.1
-        ],
-        [
           "2026-09-15",
-          262.8
+          259.78
         ],
         [
           "2026-09-16",
-          262.8
+          259.78
         ],
         [
           "2026-09-17",
-          263.75
+          260.72
         ],
         [
           "2026-09-18",
-          270.3
+          267.19
         ],
         [
           "2026-09-21",
-          266.1
+          263.04
         ],
         [
           "2026-09-22",
-          265.95
+          262.89
         ],
         [
           "2026-09-23",
-          270.2
+          267.1
         ],
         [
           "2026-09-24",
-          266.4
+          263.34
         ],
         [
           "2026-09-25",
-          269.5
+          266.4
         ],
         [
           "2026-09-28",
-          261.85
+          258.84
         ],
         [
           "2026-09-29",
-          261.5
+          258.5
         ],
         [
           "2026-09-30",
-          260.5
+          257.51
         ],
         [
           "2026-10-01",
-          254.55
+          251.63
         ],
         [
           "2026-10-05",
-          257.0
+          254.05
         ],
         [
           "2026-10-06",
-          257.2
+          254.25
         ],
         [
           "2026-10-07",
-          253.05
+          250.14
         ],
         [
           "2026-10-08",
-          244.65
+          241.84
         ],
         [
           "2026-10-09",
-          249.15
+          246.29
         ],
         [
           "2026-10-12",
-          249.0
+          246.14
         ],
         [
           "2026-10-13",
-          250.5
+          247.62
         ],
         [
           "2026-10-14",
-          248.95
+          246.09
         ],
         [
           "2026-10-15",
-          249.85
+          246.98
         ],
         [
           "2026-10-16",
-          250.45
+          247.57
         ],
         [
           "2026-10-19",
-          250.35
+          247.47
         ],
         [
           "2026-10-21",
-          252.15
+          249.25
         ],
         [
           "2026-10-22",
-          248.4
+          245.55
         ],
         [
           "2026-10-23",
-          247.4
+          244.56
         ],
         [
           "2026-10-26",
-          247.0
+          244.16
         ],
         [
           "2026-10-27",
-          251.75
+          248.86
         ],
         [
           "2026-10-28",
-          251.4
+          248.51
         ],
         [
           "2026-10-29",
-          260.0
+          257.01
         ],
         [
           "2026-10-30",
-          265.0
+          261.96
         ],
         [
           "2026-11-02",
-          267.7
+          264.62
         ],
         [
           "2026-11-03",
-          259.55
+          256.57
         ],
         [
           "2026-11-04",
-          262.05
+          259.04
         ],
         [
           "2026-11-05",
-          260.45
+          258.15
+        ],
+        [
+          "2026-11-06",
+          259.9
+        ],
+        [
+          "2026-11-09",
+          257.95
+        ],
+        [
+          "2026-11-11",
+          263.75
+        ],
+        [
+          "2026-11-12",
+          259.45
+        ],
+        [
+          "2026-11-13",
+          257.45
+        ],
+        [
+          "2026-11-16",
+          262.2
+        ],
+        [
+          "2026-11-17",
+          258.0
+        ],
+        [
+          "2026-11-18",
+          259.1
+        ],
+        [
+          "2026-11-19",
+          264.5
+        ],
+        [
+          "2026-11-20",
+          269.0
+        ],
+        [
+          "2026-11-23",
+          264.85
+        ],
+        [
+          "2026-11-25",
+          266.75
+        ],
+        [
+          "2026-11-26",
+          266.95
+        ],
+        [
+          "2026-11-27",
+          268.2
+        ],
+        [
+          "2026-11-30",
+          279.75
+        ],
+        [
+          "2026-12-01",
+          271.55
+        ],
+        [
+          "2026-12-02",
+          266.0
+        ],
+        [
+          "2026-12-03",
+          265.0
+        ],
+        [
+          "2026-12-04",
+          261.55
+        ],
+        [
+          "2026-12-07",
+          265.3
+        ],
+        [
+          "2026-12-08",
+          262.6
+        ],
+        [
+          "2026-12-09",
+          269.0
+        ],
+        [
+          "2026-12-10",
+          263.9
+        ],
+        [
+          "2026-12-11",
+          265.45
+        ],
+        [
+          "2026-12-14",
+          268.25
+        ],
+        [
+          "2026-12-15",
+          263.5
         ]
       ],
       "1Y": [
         [
-          "2025-11-06",
-          261.56
-        ],
-        [
-          "2025-11-09",
-          263.3
-        ],
-        [
-          "2025-11-16",
-          267.04
-        ],
-        [
-          "2025-11-23",
-          273.24
-        ],
-        [
-          "2025-11-30",
-          265.71
-        ],
-        [
-          "2025-12-07",
-          265.57
-        ],
-        [
-          "2025-12-14",
-          259.46
+          "2025-12-15",
+          255.12
         ],
         [
           "2025-12-21",
-          259.32
+          256.34
         ],
         [
           "2025-12-28",
-          261.29
+          258.28
         ],
         [
           "2026-01-04",
-          266.7
+          263.64
         ],
         [
           "2026-01-11",
-          253.95
+          251.03
         ],
         [
           "2026-01-18",
-          253.26
+          250.35
         ],
         [
           "2026-01-25",
-          250.16
+          247.29
         ],
         [
           "2026-02-01",
-          252.48
+          249.58
         ],
         [
           "2026-02-08",
-          288.16
+          284.85
         ],
         [
           "2026-02-15",
-          285.87
-        ],
-        [
-          "2026-02-22",
-          297.56
-        ],
-        [
-          "2026-03-01",
-          297.26
-        ],
-        [
-          "2026-03-08",
-          297.76
-        ],
-        [
-          "2026-03-15",
-          299.55
-        ],
-        [
-          "2026-03-22",
-          296.22
-        ],
-        [
-          "2026-03-29",
-          294.13
-        ],
-        [
-          "2026-04-05",
-          288.6
-        ],
-        [
-          "2026-04-12",
-          301.35
-        ],
-        [
-          "2026-04-19",
-          316.62
-        ],
-        [
-          "2026-04-26",
-          314.93
-        ],
-        [
-          "2026-05-03",
-          316.87
-        ],
-        [
-          "2026-05-10",
-          312.49
-        ],
-        [
-          "2026-05-17",
-          304.43
-        ],
-        [
-          "2026-05-24",
-          292.93
-        ],
-        [
-          "2026-05-31",
-          289.2
-        ],
-        [
-          "2026-06-07",
-          284.32
-        ],
-        [
-          "2026-06-14",
-          283.48
-        ],
-        [
-          "2026-06-21",
-          290.89
-        ],
-        [
-          "2026-06-28",
           282.58
         ],
         [
+          "2026-02-22",
+          294.14
+        ],
+        [
+          "2026-03-01",
+          293.85
+        ],
+        [
+          "2026-03-08",
+          294.34
+        ],
+        [
+          "2026-03-15",
+          296.11
+        ],
+        [
+          "2026-03-22",
+          292.82
+        ],
+        [
+          "2026-03-29",
+          290.75
+        ],
+        [
+          "2026-04-05",
+          285.29
+        ],
+        [
+          "2026-04-12",
+          297.88
+        ],
+        [
+          "2026-04-19",
+          312.99
+        ],
+        [
+          "2026-04-26",
+          311.31
+        ],
+        [
+          "2026-05-03",
+          313.23
+        ],
+        [
+          "2026-05-10",
+          308.9
+        ],
+        [
+          "2026-05-17",
+          300.93
+        ],
+        [
+          "2026-05-24",
+          289.57
+        ],
+        [
+          "2026-05-31",
+          285.88
+        ],
+        [
+          "2026-06-07",
+          281.06
+        ],
+        [
+          "2026-06-14",
+          280.22
+        ],
+        [
+          "2026-06-21",
+          287.55
+        ],
+        [
+          "2026-06-28",
+          279.34
+        ],
+        [
           "2026-07-05",
-          286.51
+          283.22
         ],
         [
           "2026-07-12",
-          281.79
+          278.55
         ],
         [
           "2026-07-19",
-          282.23
+          278.99
         ],
         [
           "2026-07-26",
-          286.86
+          283.57
         ],
         [
           "2026-08-02",
-          282.93
+          279.68
         ],
         [
           "2026-08-09",
-          270.34
+          267.23
         ],
         [
           "2026-08-16",
-          266.05
+          262.99
         ],
         [
           "2026-08-23",
-          272.4
+          269.27
         ],
         [
           "2026-08-30",
-          266.05
+          262.99
         ],
         [
           "2026-09-06",
-          266.0
+          262.94
         ],
         [
           "2026-09-13",
-          269.1
+          266.01
         ],
         [
           "2026-09-20",
-          270.3
+          267.19
         ],
         [
           "2026-09-27",
-          269.5
+          266.4
         ],
         [
           "2026-10-04",
-          254.55
+          251.63
         ],
         [
           "2026-10-11",
-          249.15
+          246.29
         ],
         [
           "2026-10-18",
-          250.45
+          247.57
         ],
         [
           "2026-10-25",
-          247.4
+          244.56
         ],
         [
           "2026-11-01",
-          265.0
+          261.96
         ],
         [
-          "2026-11-05",
-          260.45
+          "2026-11-08",
+          259.9
+        ],
+        [
+          "2026-11-15",
+          257.45
+        ],
+        [
+          "2026-11-22",
+          269.0
+        ],
+        [
+          "2026-11-29",
+          268.2
+        ],
+        [
+          "2026-12-06",
+          261.55
+        ],
+        [
+          "2026-12-13",
+          265.45
+        ],
+        [
+          "2026-12-15",
+          263.5
         ]
       ],
       "3Y": [
         [
-          "2023-11-06",
-          187.12
-        ],
-        [
-          "2023-11-12",
-          189.77
-        ],
-        [
-          "2023-11-19",
-          191.94
-        ],
-        [
-          "2023-11-26",
-          192.81
-        ],
-        [
-          "2023-12-03",
-          192.58
-        ],
-        [
-          "2023-12-10",
-          209.44
-        ],
-        [
-          "2023-12-17",
-          217.45
+          "2023-12-18",
+          209.97
         ],
         [
           "2023-12-24",
-          212.32
+          209.88
         ],
         [
           "2023-12-31",
-          217.32
+          214.82
         ],
         [
           "2024-01-07",
-          221.03
+          218.49
         ],
         [
           "2024-01-14",
-          219.42
+          216.9
         ],
         [
           "2024-01-21",
-          215.67
+          213.19
         ],
         [
           "2024-01-28",
-          224.92
+          222.34
         ],
         [
           "2024-02-04",
-          253.87
+          250.95
         ],
         [
           "2024-02-11",
-          250.12
+          247.24
         ],
         [
           "2024-02-18",
-          255.74
+          252.8
         ],
         [
           "2024-02-25",
-          262.63
+          259.62
         ],
         [
           "2024-03-03",
-          267.99
+          264.91
         ],
         [
           "2024-03-10",
-          272.6
+          269.47
         ],
         [
           "2024-03-17",
-          247.73
+          244.88
         ],
         [
           "2024-03-24",
-          256.86
+          253.91
         ],
         [
           "2024-03-31",
-          257.93
+          254.97
         ],
         [
           "2024-04-07",
-          259.33
+          256.35
         ],
         [
           "2024-04-14",
-          256.39
+          253.45
         ],
         [
           "2024-04-21",
-          262.35
+          259.34
         ],
         [
           "2024-04-28",
-          272.23
-        ],
-        [
-          "2024-05-05",
-          289.55
-        ],
-        [
-          "2024-05-12",
-          282.94
-        ],
-        [
-          "2024-05-19",
-          291.7
-        ],
-        [
-          "2024-05-26",
-          296.96
-        ],
-        [
-          "2024-06-02",
-          288.76
-        ],
-        [
-          "2024-06-09",
-          288.16
-        ],
-        [
-          "2024-06-16",
-          299.47
-        ],
-        [
-          "2024-06-23",
-          303.62
-        ],
-        [
-          "2024-06-30",
-          308.28
-        ],
-        [
-          "2024-07-07",
-          316.15
-        ],
-        [
-          "2024-07-14",
-          319.59
-        ],
-        [
-          "2024-07-21",
-          309.44
-        ],
-        [
-          "2024-07-28",
-          320.62
-        ],
-        [
-          "2024-08-04",
-          333.71
-        ],
-        [
-          "2024-08-11",
-          322.3
-        ],
-        [
-          "2024-08-18",
-          318.03
-        ],
-        [
-          "2024-08-25",
-          315.82
-        ],
-        [
-          "2024-09-01",
-          316.9
-        ],
-        [
-          "2024-09-08",
-          309.76
-        ],
-        [
-          "2024-09-15",
-          316.76
-        ],
-        [
-          "2024-09-22",
-          320.14
-        ],
-        [
-          "2024-09-29",
-          332.72
-        ],
-        [
-          "2024-10-06",
-          318.26
-        ],
-        [
-          "2024-10-13",
-          309.99
-        ],
-        [
-          "2024-10-20",
-          311.87
-        ],
-        [
-          "2024-10-27",
-          296.61
-        ],
-        [
-          "2024-11-03",
-          302.48
-        ],
-        [
-          "2024-11-10",
-          297.03
-        ],
-        [
-          "2024-11-17",
-          297.34
-        ],
-        [
-          "2024-11-24",
-          321.02
-        ],
-        [
-          "2024-12-01",
-          313.82
-        ],
-        [
-          "2024-12-08",
-          313.35
-        ],
-        [
-          "2024-12-15",
-          318.06
-        ],
-        [
-          "2024-12-22",
-          300.87
-        ],
-        [
-          "2024-12-29",
-          294.77
-        ],
-        [
-          "2025-01-05",
-          301.11
-        ],
-        [
-          "2025-01-12",
-          285.53
-        ],
-        [
-          "2025-01-19",
-          288.29
-        ],
-        [
-          "2025-01-26",
-          281.86
-        ],
-        [
-          "2025-02-02",
-          276.15
-        ],
-        [
-          "2025-02-09",
-          268.1
-        ],
-        [
-          "2025-02-16",
-          248.05
-        ],
-        [
-          "2025-02-23",
-          252.43
-        ],
-        [
-          "2025-03-02",
-          241.78
-        ],
-        [
-          "2025-03-09",
-          253.78
-        ],
-        [
-          "2025-03-16",
-          257.98
-        ],
-        [
-          "2025-03-23",
-          272.87
-        ],
-        [
-          "2025-03-30",
-          279.86
-        ],
-        [
-          "2025-04-06",
-          283.28
-        ],
-        [
-          "2025-04-13",
-          293.11
-        ],
-        [
-          "2025-04-20",
-          297.83
-        ],
-        [
-          "2025-04-27",
-          295.42
-        ],
-        [
-          "2025-05-04",
-          292.1
-        ],
-        [
-          "2025-05-11",
-          288.48
-        ],
-        [
-          "2025-05-18",
-          289.35
-        ],
-        [
-          "2025-05-25",
-          287.33
-        ],
-        [
-          "2025-06-01",
-          279.28
-        ],
-        [
-          "2025-06-08",
-          285.11
-        ],
-        [
-          "2025-06-15",
-          275.18
-        ],
-        [
-          "2025-06-22",
-          282.51
-        ],
-        [
-          "2025-06-29",
-          288.43
-        ],
-        [
-          "2025-07-06",
-          283.37
-        ],
-        [
-          "2025-07-13",
-          287.76
-        ],
-        [
-          "2025-07-20",
-          283.52
-        ],
-        [
-          "2025-07-27",
-          281.54
-        ],
-        [
-          "2025-08-03",
-          280.72
-        ],
-        [
-          "2025-08-10",
-          274.56
-        ],
-        [
-          "2025-08-17",
-          278.27
-        ],
-        [
-          "2025-08-24",
-          274.29
-        ],
-        [
-          "2025-08-31",
-          266.45
-        ],
-        [
-          "2025-09-07",
-          276.23
-        ],
-        [
-          "2025-09-14",
-          278.45
-        ],
-        [
-          "2025-09-21",
-          277.05
-        ],
-        [
-          "2025-09-28",
-          273.23
-        ],
-        [
-          "2025-10-05",
-          280.44
-        ],
-        [
-          "2025-10-12",
-          279.9
-        ],
-        [
-          "2025-10-19",
-          280.49
-        ],
-        [
-          "2025-10-26",
-          279.28
-        ],
-        [
-          "2025-11-02",
-          278.94
-        ],
-        [
-          "2025-11-09",
-          263.3
-        ],
-        [
-          "2025-11-16",
-          267.04
-        ],
-        [
-          "2025-11-23",
-          273.24
-        ],
-        [
-          "2025-11-30",
-          265.71
-        ],
-        [
-          "2025-12-07",
-          265.57
-        ],
-        [
-          "2025-12-14",
-          259.46
-        ],
-        [
-          "2025-12-21",
-          259.32
-        ],
-        [
-          "2025-12-28",
-          261.29
-        ],
-        [
-          "2026-01-04",
-          266.7
-        ],
-        [
-          "2026-01-11",
-          253.95
-        ],
-        [
-          "2026-01-18",
-          253.26
-        ],
-        [
-          "2026-01-25",
-          250.16
-        ],
-        [
-          "2026-02-01",
-          252.48
-        ],
-        [
-          "2026-02-08",
-          288.16
-        ],
-        [
-          "2026-02-15",
-          285.87
-        ],
-        [
-          "2026-02-22",
-          297.56
-        ],
-        [
-          "2026-03-01",
-          297.26
-        ],
-        [
-          "2026-03-08",
-          297.76
-        ],
-        [
-          "2026-03-15",
-          299.55
-        ],
-        [
-          "2026-03-22",
-          296.22
-        ],
-        [
-          "2026-03-29",
-          294.13
-        ],
-        [
-          "2026-04-05",
-          288.6
-        ],
-        [
-          "2026-04-12",
-          301.35
-        ],
-        [
-          "2026-04-19",
-          316.62
-        ],
-        [
-          "2026-04-26",
-          314.93
-        ],
-        [
-          "2026-05-03",
-          316.87
-        ],
-        [
-          "2026-05-10",
-          312.49
-        ],
-        [
-          "2026-05-17",
-          304.43
-        ],
-        [
-          "2026-05-24",
-          292.93
-        ],
-        [
-          "2026-05-31",
-          289.2
-        ],
-        [
-          "2026-06-07",
-          284.32
-        ],
-        [
-          "2026-06-14",
-          283.48
-        ],
-        [
-          "2026-06-21",
-          290.89
-        ],
-        [
-          "2026-06-28",
-          282.58
-        ],
-        [
-          "2026-07-05",
-          286.51
-        ],
-        [
-          "2026-07-12",
-          281.79
-        ],
-        [
-          "2026-07-19",
-          282.23
-        ],
-        [
-          "2026-07-26",
-          286.86
-        ],
-        [
-          "2026-08-02",
-          282.93
-        ],
-        [
-          "2026-08-09",
-          270.34
-        ],
-        [
-          "2026-08-16",
-          266.05
-        ],
-        [
-          "2026-08-23",
-          272.4
-        ],
-        [
-          "2026-08-30",
-          266.05
-        ],
-        [
-          "2026-09-06",
-          266.0
-        ],
-        [
-          "2026-09-13",
           269.1
         ],
         [
+          "2024-05-05",
+          286.23
+        ],
+        [
+          "2024-05-12",
+          279.69
+        ],
+        [
+          "2024-05-19",
+          288.35
+        ],
+        [
+          "2024-05-26",
+          293.55
+        ],
+        [
+          "2024-06-02",
+          285.44
+        ],
+        [
+          "2024-06-09",
+          284.85
+        ],
+        [
+          "2024-06-16",
+          296.03
+        ],
+        [
+          "2024-06-23",
+          300.13
+        ],
+        [
+          "2024-06-30",
+          304.74
+        ],
+        [
+          "2024-07-07",
+          312.52
+        ],
+        [
+          "2024-07-14",
+          315.92
+        ],
+        [
+          "2024-07-21",
+          305.89
+        ],
+        [
+          "2024-07-28",
+          316.94
+        ],
+        [
+          "2024-08-04",
+          329.87
+        ],
+        [
+          "2024-08-11",
+          318.59
+        ],
+        [
+          "2024-08-18",
+          314.37
+        ],
+        [
+          "2024-08-25",
+          312.19
+        ],
+        [
+          "2024-09-01",
+          313.26
+        ],
+        [
+          "2024-09-08",
+          306.2
+        ],
+        [
+          "2024-09-15",
+          313.12
+        ],
+        [
+          "2024-09-22",
+          316.46
+        ],
+        [
+          "2024-09-29",
+          328.9
+        ],
+        [
+          "2024-10-06",
+          314.6
+        ],
+        [
+          "2024-10-13",
+          306.43
+        ],
+        [
+          "2024-10-20",
+          308.29
+        ],
+        [
+          "2024-10-27",
+          293.2
+        ],
+        [
+          "2024-11-03",
+          299.01
+        ],
+        [
+          "2024-11-10",
+          293.62
+        ],
+        [
+          "2024-11-17",
+          293.93
+        ],
+        [
+          "2024-11-24",
+          317.33
+        ],
+        [
+          "2024-12-01",
+          310.22
+        ],
+        [
+          "2024-12-08",
+          309.75
+        ],
+        [
+          "2024-12-15",
+          314.41
+        ],
+        [
+          "2024-12-22",
+          297.41
+        ],
+        [
+          "2024-12-29",
+          291.38
+        ],
+        [
+          "2025-01-05",
+          297.65
+        ],
+        [
+          "2025-01-12",
+          282.25
+        ],
+        [
+          "2025-01-19",
+          284.98
+        ],
+        [
+          "2025-01-26",
+          278.62
+        ],
+        [
+          "2025-02-02",
+          272.97
+        ],
+        [
+          "2025-02-09",
+          265.02
+        ],
+        [
+          "2025-02-16",
+          245.2
+        ],
+        [
+          "2025-02-23",
+          249.53
+        ],
+        [
+          "2025-03-02",
+          239.01
+        ],
+        [
+          "2025-03-09",
+          250.87
+        ],
+        [
+          "2025-03-16",
+          255.01
+        ],
+        [
+          "2025-03-23",
+          269.73
+        ],
+        [
+          "2025-03-30",
+          276.64
+        ],
+        [
+          "2025-04-06",
+          280.02
+        ],
+        [
+          "2025-04-13",
+          289.74
+        ],
+        [
+          "2025-04-20",
+          294.41
+        ],
+        [
+          "2025-04-27",
+          292.03
+        ],
+        [
+          "2025-05-04",
+          288.74
+        ],
+        [
+          "2025-05-11",
+          285.17
+        ],
+        [
+          "2025-05-18",
+          286.03
+        ],
+        [
+          "2025-05-25",
+          284.03
+        ],
+        [
+          "2025-06-01",
+          276.07
+        ],
+        [
+          "2025-06-08",
+          281.83
+        ],
+        [
+          "2025-06-15",
+          272.02
+        ],
+        [
+          "2025-06-22",
+          279.26
+        ],
+        [
+          "2025-06-29",
+          285.12
+        ],
+        [
+          "2025-07-06",
+          280.12
+        ],
+        [
+          "2025-07-13",
+          284.45
+        ],
+        [
+          "2025-07-20",
+          280.26
+        ],
+        [
+          "2025-07-27",
+          278.31
+        ],
+        [
+          "2025-08-03",
+          277.5
+        ],
+        [
+          "2025-08-10",
+          271.4
+        ],
+        [
+          "2025-08-17",
+          275.07
+        ],
+        [
+          "2025-08-24",
+          271.14
+        ],
+        [
+          "2025-08-31",
+          263.39
+        ],
+        [
+          "2025-09-07",
+          273.05
+        ],
+        [
+          "2025-09-14",
+          275.25
+        ],
+        [
+          "2025-09-21",
+          273.87
+        ],
+        [
+          "2025-09-28",
+          270.09
+        ],
+        [
+          "2025-10-05",
+          277.22
+        ],
+        [
+          "2025-10-12",
+          276.69
+        ],
+        [
+          "2025-10-19",
+          277.26
+        ],
+        [
+          "2025-10-26",
+          276.07
+        ],
+        [
+          "2025-11-02",
+          275.73
+        ],
+        [
+          "2025-11-09",
+          260.28
+        ],
+        [
+          "2025-11-16",
+          263.98
+        ],
+        [
+          "2025-11-23",
+          270.11
+        ],
+        [
+          "2025-11-30",
+          262.66
+        ],
+        [
+          "2025-12-07",
+          262.52
+        ],
+        [
+          "2025-12-14",
+          256.48
+        ],
+        [
+          "2025-12-21",
+          256.34
+        ],
+        [
+          "2025-12-28",
+          258.28
+        ],
+        [
+          "2026-01-04",
+          263.64
+        ],
+        [
+          "2026-01-11",
+          251.03
+        ],
+        [
+          "2026-01-18",
+          250.35
+        ],
+        [
+          "2026-01-25",
+          247.29
+        ],
+        [
+          "2026-02-01",
+          249.58
+        ],
+        [
+          "2026-02-08",
+          284.85
+        ],
+        [
+          "2026-02-15",
+          282.58
+        ],
+        [
+          "2026-02-22",
+          294.14
+        ],
+        [
+          "2026-03-01",
+          293.85
+        ],
+        [
+          "2026-03-08",
+          294.34
+        ],
+        [
+          "2026-03-15",
+          296.11
+        ],
+        [
+          "2026-03-22",
+          292.82
+        ],
+        [
+          "2026-03-29",
+          290.75
+        ],
+        [
+          "2026-04-05",
+          285.29
+        ],
+        [
+          "2026-04-12",
+          297.88
+        ],
+        [
+          "2026-04-19",
+          312.99
+        ],
+        [
+          "2026-04-26",
+          311.31
+        ],
+        [
+          "2026-05-03",
+          313.23
+        ],
+        [
+          "2026-05-10",
+          308.9
+        ],
+        [
+          "2026-05-17",
+          300.93
+        ],
+        [
+          "2026-05-24",
+          289.57
+        ],
+        [
+          "2026-05-31",
+          285.88
+        ],
+        [
+          "2026-06-07",
+          281.06
+        ],
+        [
+          "2026-06-14",
+          280.22
+        ],
+        [
+          "2026-06-21",
+          287.55
+        ],
+        [
+          "2026-06-28",
+          279.34
+        ],
+        [
+          "2026-07-05",
+          283.22
+        ],
+        [
+          "2026-07-12",
+          278.55
+        ],
+        [
+          "2026-07-19",
+          278.99
+        ],
+        [
+          "2026-07-26",
+          283.57
+        ],
+        [
+          "2026-08-02",
+          279.68
+        ],
+        [
+          "2026-08-09",
+          267.23
+        ],
+        [
+          "2026-08-16",
+          262.99
+        ],
+        [
+          "2026-08-23",
+          269.27
+        ],
+        [
+          "2026-08-30",
+          262.99
+        ],
+        [
+          "2026-09-06",
+          262.94
+        ],
+        [
+          "2026-09-13",
+          266.01
+        ],
+        [
           "2026-09-20",
-          270.3
+          267.19
         ],
         [
           "2026-09-27",
-          269.5
+          266.4
         ],
         [
           "2026-10-04",
-          254.55
+          251.63
         ],
         [
           "2026-10-11",
-          249.15
+          246.29
         ],
         [
           "2026-10-18",
-          250.45
+          247.57
         ],
         [
           "2026-10-25",
-          247.4
+          244.56
         ],
         [
           "2026-11-01",
-          265.0
+          261.96
         ],
         [
-          "2026-11-05",
-          260.45
+          "2026-11-08",
+          259.9
+        ],
+        [
+          "2026-11-15",
+          257.45
+        ],
+        [
+          "2026-11-22",
+          269.0
+        ],
+        [
+          "2026-11-29",
+          268.2
+        ],
+        [
+          "2026-12-06",
+          261.55
+        ],
+        [
+          "2026-12-13",
+          265.45
+        ],
+        [
+          "2026-12-15",
+          263.5
         ]
       ],
       "5Y": [
         [
-          "2021-11-08",
-          111.07
-        ],
-        [
-          "2021-11-14",
-          106.87
-        ],
-        [
-          "2021-11-21",
-          113.03
-        ],
-        [
-          "2021-11-28",
-          118.61
-        ],
-        [
-          "2021-12-05",
-          121.02
-        ],
-        [
-          "2021-12-12",
-          118.99
+          "2021-12-15",
+          121.81
         ],
         [
           "2021-12-19",
-          123.28
+          121.86
         ],
         [
           "2021-12-26",
-          124.84
+          123.4
         ],
         [
           "2022-01-02",
-          124.23
+          122.8
         ],
         [
           "2022-01-09",
-          124.72
+          123.28
         ],
         [
           "2022-01-16",
-          126.27
+          124.82
         ],
         [
           "2022-01-23",
-          130.73
+          129.23
         ],
         [
           "2022-01-30",
-          127.76
+          126.29
         ],
         [
           "2022-02-06",
-          127.45
+          125.99
         ],
         [
           "2022-02-13",
-          126.3
+          124.85
         ],
         [
           "2022-02-20",
-          122.25
+          120.84
         ],
         [
           "2022-02-27",
-          123.25
+          121.83
         ],
         [
           "2022-03-06",
-          134.34
+          132.79
         ],
         [
           "2022-03-13",
-          132.71
+          131.19
         ],
         [
           "2022-03-20",
-          132.15
+          130.63
         ],
         [
           "2022-03-27",
-          130.96
+          129.46
         ],
         [
           "2022-04-03",
-          140.58
+          138.97
         ],
         [
           "2022-04-10",
-          145.3
+          143.63
         ],
         [
           "2022-04-17",
-          143.36
+          141.72
         ],
         [
           "2022-04-24",
-          140.83
+          139.21
         ],
         [
           "2022-05-01",
-          142.27
+          140.63
         ],
         [
           "2022-05-08",
-          148.92
+          147.21
         ],
         [
           "2022-05-15",
-          147.61
+          145.91
         ],
         [
           "2022-05-22",
-          143.08
+          141.44
         ],
         [
           "2022-05-29",
-          140.36
+          138.75
         ],
         [
           "2022-06-05",
-          141.18
+          139.55
         ],
         [
           "2022-06-12",
-          140.21
+          138.6
         ],
         [
           "2022-06-19",
-          132.02
+          130.51
         ],
         [
           "2022-06-26",
-          130.53
+          129.03
         ],
         [
           "2022-07-03",
-          128.99
+          127.51
         ],
         [
           "2022-07-10",
-          136.68
+          135.11
         ],
         [
           "2022-07-17",
-          130.74
+          129.24
         ],
         [
           "2022-07-24",
-          131.18
+          129.67
         ],
         [
           "2022-07-31",
-          133.65
+          132.11
         ],
         [
           "2022-08-07",
-          139.71
+          138.1
         ],
         [
           "2022-08-14",
-          142.46
+          140.82
         ],
         [
           "2022-08-21",
-          143.92
+          142.27
         ],
         [
           "2022-08-28",
-          145.37
+          143.7
         ],
         [
           "2022-09-04",
-          141.43
+          139.8
         ],
         [
           "2022-09-11",
-          140.61
+          138.99
         ],
         [
           "2022-09-18",
-          148.65
+          146.94
         ],
         [
           "2022-09-25",
-          127.77
+          126.3
         ],
         [
           "2022-10-02",
-          133.86
+          132.32
         ],
         [
           "2022-10-09",
-          132.09
+          130.57
         ],
         [
           "2022-10-16",
-          134.14
+          132.6
         ],
         [
           "2022-10-23",
-          137.07
+          135.5
         ],
         [
           "2022-10-30",
-          143.07
+          141.42
         ],
         [
           "2022-11-06",
-          142.66
+          141.02
         ],
         [
           "2022-11-13",
-          135.02
+          133.47
         ],
         [
           "2022-11-20",
-          141.03
+          139.41
         ],
         [
           "2022-11-27",
-          142.48
+          140.85
         ],
         [
           "2022-12-04",
-          141.97
+          140.34
         ],
         [
           "2022-12-11",
-          140.29
+          138.68
         ],
         [
           "2022-12-18",
-          137.7
+          136.12
         ],
         [
           "2022-12-25",
-          136.45
+          134.88
         ],
         [
           "2023-01-01",
-          138.03
+          136.44
         ],
         [
           "2023-01-08",
-          134.41
+          132.87
         ],
         [
           "2023-01-15",
-          138.22
+          136.63
         ],
         [
           "2023-01-22",
-          144.2
+          142.54
         ],
         [
           "2023-01-29",
-          141.61
+          139.99
         ],
         [
           "2023-02-05",
-          138.77
+          137.18
         ],
         [
           "2023-02-12",
-          141.55
+          139.92
         ],
         [
           "2023-02-19",
-          141.35
+          139.73
         ],
         [
           "2023-02-26",
-          142.18
+          140.54
         ],
         [
           "2023-03-05",
-          146.84
+          145.15
         ],
         [
           "2023-03-12",
-          149.78
+          148.06
         ],
         [
           "2023-03-19",
-          151.86
+          150.12
         ],
         [
           "2023-03-26",
-          147.04
+          145.35
         ],
         [
           "2023-04-02",
-          149.22
+          147.5
         ],
         [
           "2023-04-09",
-          148.92
+          147.21
         ],
         [
           "2023-04-16",
-          152.86
+          151.1
         ],
         [
           "2023-04-23",
-          153.09
+          151.33
         ],
         [
           "2023-04-30",
-          156.85
+          155.05
         ],
         [
           "2023-05-07",
-          159.37
+          157.54
         ],
         [
           "2023-05-14",
-          159.83
+          157.99
         ],
         [
           "2023-05-21",
-          154.51
+          152.73
         ],
         [
           "2023-05-28",
-          156.89
+          155.09
         ],
         [
           "2023-06-04",
-          155.1
+          153.32
         ],
         [
           "2023-06-11",
-          161.91
+          160.05
         ],
         [
           "2023-06-18",
-          162.94
+          161.07
         ],
         [
           "2023-06-25",
-          165.35
+          163.45
         ],
         [
           "2023-07-02",
-          168.69
+          166.75
         ],
         [
           "2023-07-09",
-          168.89
+          166.95
         ],
         [
           "2023-07-16",
-          158.71
+          156.88
         ],
         [
           "2023-07-23",
-          161.38
+          159.53
         ],
         [
           "2023-07-30",
-          170.71
+          168.74
         ],
         [
           "2023-08-06",
-          163.53
+          161.65
         ],
         [
           "2023-08-13",
-          164.67
+          162.78
         ],
         [
           "2023-08-20",
-          162.45
+          160.58
         ],
         [
           "2023-08-27",
-          163.12
+          161.25
         ],
         [
           "2023-09-03",
-          170.0
+          168.04
         ],
         [
           "2023-09-10",
-          174.34
+          172.34
         ],
         [
           "2023-09-17",
-          174.44
+          172.44
         ],
         [
           "2023-09-24",
-          178.98
+          176.93
         ],
         [
           "2023-10-01",
-          179.52
+          177.46
         ],
         [
           "2023-10-08",
-          177.1
+          175.06
         ],
         [
           "2023-10-15",
-          181.36
+          179.28
         ],
         [
           "2023-10-22",
-          182.31
+          180.21
         ],
         [
           "2023-10-29",
-          180.6
+          178.53
         ],
         [
           "2023-11-05",
-          183.7
+          181.59
         ],
         [
           "2023-11-12",
-          189.77
+          187.59
         ],
         [
           "2023-11-19",
-          191.94
+          189.73
         ],
         [
           "2023-11-26",
-          192.81
+          190.59
         ],
         [
           "2023-12-03",
-          192.58
+          190.37
         ],
         [
           "2023-12-10",
-          209.44
+          207.03
         ],
         [
           "2023-12-17",
-          217.45
+          214.96
         ],
         [
           "2023-12-24",
-          212.32
+          209.88
         ],
         [
           "2023-12-31",
-          217.32
+          214.82
         ],
         [
           "2024-01-07",
-          221.03
+          218.49
         ],
         [
           "2024-01-14",
-          219.42
+          216.9
         ],
         [
           "2024-01-21",
-          215.67
+          213.19
         ],
         [
           "2024-01-28",
-          224.92
+          222.34
         ],
         [
           "2024-02-04",
-          253.87
+          250.95
         ],
         [
           "2024-02-11",
-          250.12
+          247.24
         ],
         [
           "2024-02-18",
-          255.74
+          252.8
         ],
         [
           "2024-02-25",
-          262.63
+          259.62
         ],
         [
           "2024-03-03",
-          267.99
+          264.91
         ],
         [
           "2024-03-10",
-          272.6
+          269.47
         ],
         [
           "2024-03-17",
-          247.73
+          244.88
         ],
         [
           "2024-03-24",
-          256.86
+          253.91
         ],
         [
           "2024-03-31",
-          257.93
+          254.97
         ],
         [
           "2024-04-07",
-          259.33
+          256.35
         ],
         [
           "2024-04-14",
-          256.39
+          253.45
         ],
         [
           "2024-04-21",
-          262.35
+          259.34
         ],
         [
           "2024-04-28",
-          272.23
-        ],
-        [
-          "2024-05-05",
-          289.55
-        ],
-        [
-          "2024-05-12",
-          282.94
-        ],
-        [
-          "2024-05-19",
-          291.7
-        ],
-        [
-          "2024-05-26",
-          296.96
-        ],
-        [
-          "2024-06-02",
-          288.76
-        ],
-        [
-          "2024-06-09",
-          288.16
-        ],
-        [
-          "2024-06-16",
-          299.47
-        ],
-        [
-          "2024-06-23",
-          303.62
-        ],
-        [
-          "2024-06-30",
-          308.28
-        ],
-        [
-          "2024-07-07",
-          316.15
-        ],
-        [
-          "2024-07-14",
-          319.59
-        ],
-        [
-          "2024-07-21",
-          309.44
-        ],
-        [
-          "2024-07-28",
-          320.62
-        ],
-        [
-          "2024-08-04",
-          333.71
-        ],
-        [
-          "2024-08-11",
-          322.3
-        ],
-        [
-          "2024-08-18",
-          318.03
-        ],
-        [
-          "2024-08-25",
-          315.82
-        ],
-        [
-          "2024-09-01",
-          316.9
-        ],
-        [
-          "2024-09-08",
-          309.76
-        ],
-        [
-          "2024-09-15",
-          316.76
-        ],
-        [
-          "2024-09-22",
-          320.14
-        ],
-        [
-          "2024-09-29",
-          332.72
-        ],
-        [
-          "2024-10-06",
-          318.26
-        ],
-        [
-          "2024-10-13",
-          309.99
-        ],
-        [
-          "2024-10-20",
-          311.87
-        ],
-        [
-          "2024-10-27",
-          296.61
-        ],
-        [
-          "2024-11-03",
-          302.48
-        ],
-        [
-          "2024-11-10",
-          297.03
-        ],
-        [
-          "2024-11-17",
-          297.34
-        ],
-        [
-          "2024-11-24",
-          321.02
-        ],
-        [
-          "2024-12-01",
-          313.82
-        ],
-        [
-          "2024-12-08",
-          313.35
-        ],
-        [
-          "2024-12-15",
-          318.06
-        ],
-        [
-          "2024-12-22",
-          300.87
-        ],
-        [
-          "2024-12-29",
-          294.77
-        ],
-        [
-          "2025-01-05",
-          301.11
-        ],
-        [
-          "2025-01-12",
-          285.53
-        ],
-        [
-          "2025-01-19",
-          288.29
-        ],
-        [
-          "2025-01-26",
-          281.86
-        ],
-        [
-          "2025-02-02",
-          276.15
-        ],
-        [
-          "2025-02-09",
-          268.1
-        ],
-        [
-          "2025-02-16",
-          248.05
-        ],
-        [
-          "2025-02-23",
-          252.43
-        ],
-        [
-          "2025-03-02",
-          241.78
-        ],
-        [
-          "2025-03-09",
-          253.78
-        ],
-        [
-          "2025-03-16",
-          257.98
-        ],
-        [
-          "2025-03-23",
-          272.87
-        ],
-        [
-          "2025-03-30",
-          279.86
-        ],
-        [
-          "2025-04-06",
-          283.28
-        ],
-        [
-          "2025-04-13",
-          293.11
-        ],
-        [
-          "2025-04-20",
-          297.83
-        ],
-        [
-          "2025-04-27",
-          295.42
-        ],
-        [
-          "2025-05-04",
-          292.1
-        ],
-        [
-          "2025-05-11",
-          288.48
-        ],
-        [
-          "2025-05-18",
-          289.35
-        ],
-        [
-          "2025-05-25",
-          287.33
-        ],
-        [
-          "2025-06-01",
-          279.28
-        ],
-        [
-          "2025-06-08",
-          285.11
-        ],
-        [
-          "2025-06-15",
-          275.18
-        ],
-        [
-          "2025-06-22",
-          282.51
-        ],
-        [
-          "2025-06-29",
-          288.43
-        ],
-        [
-          "2025-07-06",
-          283.37
-        ],
-        [
-          "2025-07-13",
-          287.76
-        ],
-        [
-          "2025-07-20",
-          283.52
-        ],
-        [
-          "2025-07-27",
-          281.54
-        ],
-        [
-          "2025-08-03",
-          280.72
-        ],
-        [
-          "2025-08-10",
-          274.56
-        ],
-        [
-          "2025-08-17",
-          278.27
-        ],
-        [
-          "2025-08-24",
-          274.29
-        ],
-        [
-          "2025-08-31",
-          266.45
-        ],
-        [
-          "2025-09-07",
-          276.23
-        ],
-        [
-          "2025-09-14",
-          278.45
-        ],
-        [
-          "2025-09-21",
-          277.05
-        ],
-        [
-          "2025-09-28",
-          273.23
-        ],
-        [
-          "2025-10-05",
-          280.44
-        ],
-        [
-          "2025-10-12",
-          279.9
-        ],
-        [
-          "2025-10-19",
-          280.49
-        ],
-        [
-          "2025-10-26",
-          279.28
-        ],
-        [
-          "2025-11-02",
-          278.94
-        ],
-        [
-          "2025-11-09",
-          263.3
-        ],
-        [
-          "2025-11-16",
-          267.04
-        ],
-        [
-          "2025-11-23",
-          273.24
-        ],
-        [
-          "2025-11-30",
-          265.71
-        ],
-        [
-          "2025-12-07",
-          265.57
-        ],
-        [
-          "2025-12-14",
-          259.46
-        ],
-        [
-          "2025-12-21",
-          259.32
-        ],
-        [
-          "2025-12-28",
-          261.29
-        ],
-        [
-          "2026-01-04",
-          266.7
-        ],
-        [
-          "2026-01-11",
-          253.95
-        ],
-        [
-          "2026-01-18",
-          253.26
-        ],
-        [
-          "2026-01-25",
-          250.16
-        ],
-        [
-          "2026-02-01",
-          252.48
-        ],
-        [
-          "2026-02-08",
-          288.16
-        ],
-        [
-          "2026-02-15",
-          285.87
-        ],
-        [
-          "2026-02-22",
-          297.56
-        ],
-        [
-          "2026-03-01",
-          297.26
-        ],
-        [
-          "2026-03-08",
-          297.76
-        ],
-        [
-          "2026-03-15",
-          299.55
-        ],
-        [
-          "2026-03-22",
-          296.22
-        ],
-        [
-          "2026-03-29",
-          294.13
-        ],
-        [
-          "2026-04-05",
-          288.6
-        ],
-        [
-          "2026-04-12",
-          301.35
-        ],
-        [
-          "2026-04-19",
-          316.62
-        ],
-        [
-          "2026-04-26",
-          314.93
-        ],
-        [
-          "2026-05-03",
-          316.87
-        ],
-        [
-          "2026-05-10",
-          312.49
-        ],
-        [
-          "2026-05-17",
-          304.43
-        ],
-        [
-          "2026-05-24",
-          292.93
-        ],
-        [
-          "2026-05-31",
-          289.2
-        ],
-        [
-          "2026-06-07",
-          284.32
-        ],
-        [
-          "2026-06-14",
-          283.48
-        ],
-        [
-          "2026-06-21",
-          290.89
-        ],
-        [
-          "2026-06-28",
-          282.58
-        ],
-        [
-          "2026-07-05",
-          286.51
-        ],
-        [
-          "2026-07-12",
-          281.79
-        ],
-        [
-          "2026-07-19",
-          282.23
-        ],
-        [
-          "2026-07-26",
-          286.86
-        ],
-        [
-          "2026-08-02",
-          282.93
-        ],
-        [
-          "2026-08-09",
-          270.34
-        ],
-        [
-          "2026-08-16",
-          266.05
-        ],
-        [
-          "2026-08-23",
-          272.4
-        ],
-        [
-          "2026-08-30",
-          266.05
-        ],
-        [
-          "2026-09-06",
-          266.0
-        ],
-        [
-          "2026-09-13",
           269.1
         ],
         [
+          "2024-05-05",
+          286.23
+        ],
+        [
+          "2024-05-12",
+          279.69
+        ],
+        [
+          "2024-05-19",
+          288.35
+        ],
+        [
+          "2024-05-26",
+          293.55
+        ],
+        [
+          "2024-06-02",
+          285.44
+        ],
+        [
+          "2024-06-09",
+          284.85
+        ],
+        [
+          "2024-06-16",
+          296.03
+        ],
+        [
+          "2024-06-23",
+          300.13
+        ],
+        [
+          "2024-06-30",
+          304.74
+        ],
+        [
+          "2024-07-07",
+          312.52
+        ],
+        [
+          "2024-07-14",
+          315.92
+        ],
+        [
+          "2024-07-21",
+          305.89
+        ],
+        [
+          "2024-07-28",
+          316.94
+        ],
+        [
+          "2024-08-04",
+          329.87
+        ],
+        [
+          "2024-08-11",
+          318.59
+        ],
+        [
+          "2024-08-18",
+          314.37
+        ],
+        [
+          "2024-08-25",
+          312.19
+        ],
+        [
+          "2024-09-01",
+          313.26
+        ],
+        [
+          "2024-09-08",
+          306.2
+        ],
+        [
+          "2024-09-15",
+          313.12
+        ],
+        [
+          "2024-09-22",
+          316.46
+        ],
+        [
+          "2024-09-29",
+          328.9
+        ],
+        [
+          "2024-10-06",
+          314.6
+        ],
+        [
+          "2024-10-13",
+          306.43
+        ],
+        [
+          "2024-10-20",
+          308.29
+        ],
+        [
+          "2024-10-27",
+          293.2
+        ],
+        [
+          "2024-11-03",
+          299.01
+        ],
+        [
+          "2024-11-10",
+          293.62
+        ],
+        [
+          "2024-11-17",
+          293.93
+        ],
+        [
+          "2024-11-24",
+          317.33
+        ],
+        [
+          "2024-12-01",
+          310.22
+        ],
+        [
+          "2024-12-08",
+          309.75
+        ],
+        [
+          "2024-12-15",
+          314.41
+        ],
+        [
+          "2024-12-22",
+          297.41
+        ],
+        [
+          "2024-12-29",
+          291.38
+        ],
+        [
+          "2025-01-05",
+          297.65
+        ],
+        [
+          "2025-01-12",
+          282.25
+        ],
+        [
+          "2025-01-19",
+          284.98
+        ],
+        [
+          "2025-01-26",
+          278.62
+        ],
+        [
+          "2025-02-02",
+          272.97
+        ],
+        [
+          "2025-02-09",
+          265.02
+        ],
+        [
+          "2025-02-16",
+          245.2
+        ],
+        [
+          "2025-02-23",
+          249.53
+        ],
+        [
+          "2025-03-02",
+          239.01
+        ],
+        [
+          "2025-03-09",
+          250.87
+        ],
+        [
+          "2025-03-16",
+          255.01
+        ],
+        [
+          "2025-03-23",
+          269.73
+        ],
+        [
+          "2025-03-30",
+          276.64
+        ],
+        [
+          "2025-04-06",
+          280.02
+        ],
+        [
+          "2025-04-13",
+          289.74
+        ],
+        [
+          "2025-04-20",
+          294.41
+        ],
+        [
+          "2025-04-27",
+          292.03
+        ],
+        [
+          "2025-05-04",
+          288.74
+        ],
+        [
+          "2025-05-11",
+          285.17
+        ],
+        [
+          "2025-05-18",
+          286.03
+        ],
+        [
+          "2025-05-25",
+          284.03
+        ],
+        [
+          "2025-06-01",
+          276.07
+        ],
+        [
+          "2025-06-08",
+          281.83
+        ],
+        [
+          "2025-06-15",
+          272.02
+        ],
+        [
+          "2025-06-22",
+          279.26
+        ],
+        [
+          "2025-06-29",
+          285.12
+        ],
+        [
+          "2025-07-06",
+          280.12
+        ],
+        [
+          "2025-07-13",
+          284.45
+        ],
+        [
+          "2025-07-20",
+          280.26
+        ],
+        [
+          "2025-07-27",
+          278.31
+        ],
+        [
+          "2025-08-03",
+          277.5
+        ],
+        [
+          "2025-08-10",
+          271.4
+        ],
+        [
+          "2025-08-17",
+          275.07
+        ],
+        [
+          "2025-08-24",
+          271.14
+        ],
+        [
+          "2025-08-31",
+          263.39
+        ],
+        [
+          "2025-09-07",
+          273.05
+        ],
+        [
+          "2025-09-14",
+          275.25
+        ],
+        [
+          "2025-09-21",
+          273.87
+        ],
+        [
+          "2025-09-28",
+          270.09
+        ],
+        [
+          "2025-10-05",
+          277.22
+        ],
+        [
+          "2025-10-12",
+          276.69
+        ],
+        [
+          "2025-10-19",
+          277.26
+        ],
+        [
+          "2025-10-26",
+          276.07
+        ],
+        [
+          "2025-11-02",
+          275.73
+        ],
+        [
+          "2025-11-09",
+          260.28
+        ],
+        [
+          "2025-11-16",
+          263.98
+        ],
+        [
+          "2025-11-23",
+          270.11
+        ],
+        [
+          "2025-11-30",
+          262.66
+        ],
+        [
+          "2025-12-07",
+          262.52
+        ],
+        [
+          "2025-12-14",
+          256.48
+        ],
+        [
+          "2025-12-21",
+          256.34
+        ],
+        [
+          "2025-12-28",
+          258.28
+        ],
+        [
+          "2026-01-04",
+          263.64
+        ],
+        [
+          "2026-01-11",
+          251.03
+        ],
+        [
+          "2026-01-18",
+          250.35
+        ],
+        [
+          "2026-01-25",
+          247.29
+        ],
+        [
+          "2026-02-01",
+          249.58
+        ],
+        [
+          "2026-02-08",
+          284.85
+        ],
+        [
+          "2026-02-15",
+          282.58
+        ],
+        [
+          "2026-02-22",
+          294.14
+        ],
+        [
+          "2026-03-01",
+          293.85
+        ],
+        [
+          "2026-03-08",
+          294.34
+        ],
+        [
+          "2026-03-15",
+          296.11
+        ],
+        [
+          "2026-03-22",
+          292.82
+        ],
+        [
+          "2026-03-29",
+          290.75
+        ],
+        [
+          "2026-04-05",
+          285.29
+        ],
+        [
+          "2026-04-12",
+          297.88
+        ],
+        [
+          "2026-04-19",
+          312.99
+        ],
+        [
+          "2026-04-26",
+          311.31
+        ],
+        [
+          "2026-05-03",
+          313.23
+        ],
+        [
+          "2026-05-10",
+          308.9
+        ],
+        [
+          "2026-05-17",
+          300.93
+        ],
+        [
+          "2026-05-24",
+          289.57
+        ],
+        [
+          "2026-05-31",
+          285.88
+        ],
+        [
+          "2026-06-07",
+          281.06
+        ],
+        [
+          "2026-06-14",
+          280.22
+        ],
+        [
+          "2026-06-21",
+          287.55
+        ],
+        [
+          "2026-06-28",
+          279.34
+        ],
+        [
+          "2026-07-05",
+          283.22
+        ],
+        [
+          "2026-07-12",
+          278.55
+        ],
+        [
+          "2026-07-19",
+          278.99
+        ],
+        [
+          "2026-07-26",
+          283.57
+        ],
+        [
+          "2026-08-02",
+          279.68
+        ],
+        [
+          "2026-08-09",
+          267.23
+        ],
+        [
+          "2026-08-16",
+          262.99
+        ],
+        [
+          "2026-08-23",
+          269.27
+        ],
+        [
+          "2026-08-30",
+          262.99
+        ],
+        [
+          "2026-09-06",
+          262.94
+        ],
+        [
+          "2026-09-13",
+          266.01
+        ],
+        [
           "2026-09-20",
-          270.3
+          267.19
         ],
         [
           "2026-09-27",
-          269.5
+          266.4
         ],
         [
           "2026-10-04",
-          254.55
+          251.63
         ],
         [
           "2026-10-11",
-          249.15
+          246.29
         ],
         [
           "2026-10-18",
-          250.45
+          247.57
         ],
         [
           "2026-10-25",
-          247.4
+          244.56
         ],
         [
           "2026-11-01",
-          265.0
+          261.96
         ],
         [
-          "2026-11-05",
-          260.45
+          "2026-11-08",
+          259.9
+        ],
+        [
+          "2026-11-15",
+          257.45
+        ],
+        [
+          "2026-11-22",
+          269.0
+        ],
+        [
+          "2026-11-29",
+          268.2
+        ],
+        [
+          "2026-12-06",
+          261.55
+        ],
+        [
+          "2026-12-13",
+          265.45
+        ],
+        [
+          "2026-12-15",
+          263.5
         ]
       ]
     },
     "compare": {
       "Stock": [
         [
-          "2021-11-08",
+          "2021-12-15",
           100.0
         ],
         [
-          "2021-11-14",
-          96.22
-        ],
-        [
-          "2021-11-21",
-          101.77
-        ],
-        [
-          "2021-11-28",
-          106.79
-        ],
-        [
-          "2021-12-05",
-          108.96
-        ],
-        [
-          "2021-12-12",
-          107.14
-        ],
-        [
           "2021-12-19",
-          111.0
+          100.05
         ],
         [
           "2021-12-26",
-          112.4
+          101.31
         ],
         [
           "2022-01-02",
-          111.85
+          100.82
         ],
         [
           "2022-01-09",
-          112.29
+          101.21
         ],
         [
           "2022-01-16",
-          113.69
+          102.47
         ],
         [
           "2022-01-23",
-          117.71
+          106.1
         ],
         [
           "2022-01-30",
-          115.03
+          103.68
         ],
         [
           "2022-02-06",
-          114.75
+          103.43
         ],
         [
           "2022-02-13",
-          113.71
+          102.5
         ],
         [
           "2022-02-20",
-          110.07
+          99.21
         ],
         [
           "2022-02-27",
-          110.97
+          100.02
         ],
         [
           "2022-03-06",
-          120.95
+          109.02
         ],
         [
           "2022-03-13",
-          119.49
+          107.7
         ],
         [
           "2022-03-20",
-          118.98
+          107.24
         ],
         [
           "2022-03-27",
-          117.91
+          106.28
         ],
         [
           "2022-04-03",
-          126.57
+          114.09
         ],
         [
           "2022-04-10",
-          130.82
+          117.92
         ],
         [
           "2022-04-17",
-          129.08
+          116.34
         ],
         [
           "2022-04-24",
-          126.8
+          114.29
         ],
         [
           "2022-05-01",
-          128.09
+          115.46
         ],
         [
           "2022-05-08",
-          134.08
+          120.86
         ],
         [
           "2022-05-15",
-          132.9
+          119.79
         ],
         [
           "2022-05-22",
-          128.82
+          116.12
         ],
         [
           "2022-05-29",
-          126.38
+          113.91
         ],
         [
           "2022-06-05",
-          127.11
+          114.57
         ],
         [
           "2022-06-12",
-          126.24
+          113.78
         ],
         [
           "2022-06-19",
-          118.87
+          107.14
         ],
         [
           "2022-06-26",
-          117.52
+          105.93
         ],
         [
           "2022-07-03",
-          116.14
+          104.68
         ],
         [
           "2022-07-10",
-          123.06
+          110.92
         ],
         [
           "2022-07-17",
-          117.72
+          106.1
         ],
         [
           "2022-07-24",
-          118.11
+          106.46
         ],
         [
           "2022-07-31",
-          120.33
+          108.46
         ],
         [
           "2022-08-07",
-          125.79
+          113.38
         ],
         [
           "2022-08-14",
-          128.26
+          115.61
         ],
         [
           "2022-08-21",
-          129.58
+          116.8
         ],
         [
           "2022-08-28",
-          130.88
+          117.97
         ],
         [
           "2022-09-04",
-          127.33
+          114.77
         ],
         [
           "2022-09-11",
-          126.6
+          114.11
         ],
         [
           "2022-09-18",
-          133.84
+          120.64
         ],
         [
           "2022-09-25",
-          115.04
+          103.69
         ],
         [
           "2022-10-02",
-          120.52
+          108.63
         ],
         [
           "2022-10-09",
-          118.93
+          107.2
         ],
         [
           "2022-10-16",
-          120.77
+          108.86
         ],
         [
           "2022-10-23",
-          123.42
+          111.24
         ],
         [
           "2022-10-30",
-          128.81
+          116.1
         ],
         [
           "2022-11-06",
-          128.44
+          115.77
         ],
         [
           "2022-11-13",
-          121.57
+          109.58
         ],
         [
           "2022-11-20",
-          126.98
+          114.45
         ],
         [
           "2022-11-27",
-          128.29
+          115.63
         ],
         [
           "2022-12-04",
-          127.82
+          115.21
         ],
         [
           "2022-12-11",
-          126.31
+          113.85
         ],
         [
           "2022-12-18",
-          123.98
+          111.75
         ],
         [
           "2022-12-25",
-          122.85
+          110.73
         ],
         [
           "2023-01-01",
-          124.27
+          112.02
         ],
         [
           "2023-01-08",
-          121.02
+          109.08
         ],
         [
           "2023-01-15",
-          124.45
+          112.17
         ],
         [
           "2023-01-22",
-          129.83
+          117.02
         ],
         [
           "2023-01-29",
-          127.5
+          114.92
         ],
         [
           "2023-02-05",
-          124.94
+          112.62
         ],
         [
           "2023-02-12",
-          127.44
+          114.87
         ],
         [
           "2023-02-19",
-          127.27
+          114.71
         ],
         [
           "2023-02-26",
-          128.01
+          115.38
         ],
         [
           "2023-03-05",
-          132.21
+          119.17
         ],
         [
           "2023-03-12",
-          134.86
+          121.55
         ],
         [
           "2023-03-19",
-          136.73
+          123.24
         ],
         [
           "2023-03-26",
-          132.39
+          119.33
         ],
         [
           "2023-04-02",
-          134.35
+          121.1
         ],
         [
           "2023-04-09",
-          134.08
+          120.86
         ],
         [
           "2023-04-16",
-          137.62
+          124.05
         ],
         [
           "2023-04-23",
-          137.83
+          124.24
         ],
         [
           "2023-04-30",
-          141.23
+          127.29
         ],
         [
           "2023-05-07",
-          143.49
+          129.33
         ],
         [
           "2023-05-14",
-          143.9
+          129.71
         ],
         [
           "2023-05-21",
-          139.11
+          125.39
         ],
         [
           "2023-05-28",
-          141.25
+          127.32
         ],
         [
           "2023-06-04",
-          139.65
+          125.87
         ],
         [
           "2023-06-11",
-          145.78
+          131.4
         ],
         [
           "2023-06-18",
-          146.7
+          132.23
         ],
         [
           "2023-06-25",
-          148.87
+          134.19
         ],
         [
           "2023-07-02",
-          151.88
+          136.9
         ],
         [
           "2023-07-09",
-          152.06
+          137.06
         ],
         [
           "2023-07-16",
-          142.89
+          128.8
         ],
         [
           "2023-07-23",
-          145.3
+          130.97
         ],
         [
           "2023-07-30",
-          153.7
+          138.54
         ],
         [
           "2023-08-06",
-          147.24
+          132.71
         ],
         [
           "2023-08-13",
-          148.26
+          133.64
         ],
         [
           "2023-08-20",
-          146.26
+          131.83
         ],
         [
           "2023-08-27",
-          146.87
+          132.38
         ],
         [
           "2023-09-03",
-          153.06
+          137.96
         ],
         [
           "2023-09-10",
-          156.97
+          141.49
         ],
         [
           "2023-09-17",
-          157.06
+          141.57
         ],
         [
           "2023-09-24",
-          161.15
+          145.25
         ],
         [
           "2023-10-01",
-          161.63
+          145.69
         ],
         [
           "2023-10-08",
-          159.45
+          143.72
         ],
         [
           "2023-10-15",
-          163.29
+          147.19
         ],
         [
           "2023-10-22",
-          164.14
+          147.95
         ],
         [
           "2023-10-29",
-          162.6
+          146.57
         ],
         [
           "2023-11-05",
-          165.4
+          149.08
         ],
         [
           "2023-11-12",
-          170.86
+          154.0
         ],
         [
           "2023-11-19",
-          172.81
+          155.77
         ],
         [
           "2023-11-26",
-          173.6
+          156.47
         ],
         [
           "2023-12-03",
-          173.39
+          156.29
         ],
         [
           "2023-12-10",
-          188.57
+          169.97
         ],
         [
           "2023-12-17",
-          195.79
+          176.47
         ],
         [
           "2023-12-24",
-          191.17
+          172.31
         ],
         [
           "2023-12-31",
-          195.66
+          176.36
         ],
         [
           "2024-01-07",
-          199.0
+          179.37
         ],
         [
           "2024-01-14",
-          197.56
+          178.07
         ],
         [
           "2024-01-21",
-          194.18
+          175.02
         ],
         [
           "2024-01-28",
-          202.51
+          182.53
         ],
         [
           "2024-02-04",
-          228.57
+          206.03
         ],
         [
           "2024-02-11",
-          225.19
+          202.98
         ],
         [
           "2024-02-18",
-          230.26
+          207.54
         ],
         [
           "2024-02-25",
-          236.46
+          213.14
         ],
         [
           "2024-03-03",
-          241.29
+          217.49
         ],
         [
           "2024-03-10",
-          245.44
+          221.23
         ],
         [
           "2024-03-17",
-          223.05
+          201.04
         ],
         [
           "2024-03-24",
-          231.26
+          208.45
         ],
         [
           "2024-03-31",
-          232.23
+          209.32
         ],
         [
           "2024-04-07",
-          233.49
+          210.45
         ],
         [
           "2024-04-14",
-          230.84
+          208.07
         ],
         [
           "2024-04-21",
-          236.21
+          212.91
         ],
         [
           "2024-04-28",
-          245.1
+          220.92
         ],
         [
           "2024-05-05",
-          260.7
+          234.99
         ],
         [
           "2024-05-12",
-          254.75
+          229.62
         ],
         [
           "2024-05-19",
-          262.63
+          236.72
         ],
         [
           "2024-05-26",
-          267.37
+          241.0
         ],
         [
           "2024-06-02",
-          259.99
+          234.34
         ],
         [
           "2024-06-09",
-          259.44
+          233.85
         ],
         [
           "2024-06-16",
-          269.63
+          243.04
         ],
         [
           "2024-06-23",
-          273.37
+          246.4
         ],
         [
           "2024-06-30",
-          277.56
+          250.18
         ],
         [
           "2024-07-07",
-          284.65
+          256.57
         ],
         [
           "2024-07-14",
-          287.75
+          259.36
         ],
         [
           "2024-07-21",
-          278.61
+          251.12
         ],
         [
           "2024-07-28",
-          288.67
+          260.2
         ],
         [
           "2024-08-04",
-          300.45
+          270.82
         ],
         [
           "2024-08-11",
-          290.18
+          261.56
         ],
         [
           "2024-08-18",
-          286.34
+          258.09
         ],
         [
           "2024-08-25",
-          284.35
+          256.3
         ],
         [
           "2024-09-01",
-          285.32
+          257.18
         ],
         [
           "2024-09-08",
-          278.89
+          251.38
         ],
         [
           "2024-09-15",
-          285.19
+          257.06
         ],
         [
           "2024-09-22",
-          288.24
+          259.81
         ],
         [
           "2024-09-29",
-          299.57
+          270.02
         ],
         [
           "2024-10-06",
-          286.55
-        ],
-        [
-          "2024-10-13",
-          279.11
-        ],
-        [
-          "2024-10-20",
-          280.8
-        ],
-        [
-          "2024-10-27",
-          267.05
-        ],
-        [
-          "2024-11-03",
-          272.34
-        ],
-        [
-          "2024-11-10",
-          267.44
-        ],
-        [
-          "2024-11-17",
-          267.71
-        ],
-        [
-          "2024-11-24",
-          289.03
-        ],
-        [
-          "2024-12-01",
-          282.55
-        ],
-        [
-          "2024-12-08",
-          282.13
-        ],
-        [
-          "2024-12-15",
-          286.37
-        ],
-        [
-          "2024-12-22",
-          270.89
-        ],
-        [
-          "2024-12-29",
-          265.4
-        ],
-        [
-          "2025-01-05",
-          271.1
-        ],
-        [
-          "2025-01-12",
-          257.08
-        ],
-        [
-          "2025-01-19",
-          259.57
-        ],
-        [
-          "2025-01-26",
-          253.78
-        ],
-        [
-          "2025-02-02",
-          248.63
-        ],
-        [
-          "2025-02-09",
-          241.38
-        ],
-        [
-          "2025-02-16",
-          223.33
-        ],
-        [
-          "2025-02-23",
-          227.28
-        ],
-        [
-          "2025-03-02",
-          217.69
-        ],
-        [
-          "2025-03-09",
-          228.5
-        ],
-        [
-          "2025-03-16",
-          232.27
-        ],
-        [
-          "2025-03-23",
-          245.68
-        ],
-        [
-          "2025-03-30",
-          251.97
-        ],
-        [
-          "2025-04-06",
-          255.05
-        ],
-        [
-          "2025-04-13",
-          263.9
-        ],
-        [
-          "2025-04-20",
-          268.16
-        ],
-        [
-          "2025-04-27",
-          265.99
-        ],
-        [
-          "2025-05-04",
-          262.99
-        ],
-        [
-          "2025-05-11",
-          259.74
-        ],
-        [
-          "2025-05-18",
-          260.52
-        ],
-        [
-          "2025-05-25",
-          258.7
-        ],
-        [
-          "2025-06-01",
-          251.45
-        ],
-        [
-          "2025-06-08",
-          256.7
-        ],
-        [
-          "2025-06-15",
-          247.76
-        ],
-        [
-          "2025-06-22",
-          254.36
-        ],
-        [
-          "2025-06-29",
-          259.69
-        ],
-        [
-          "2025-07-06",
-          255.14
-        ],
-        [
-          "2025-07-13",
-          259.09
-        ],
-        [
-          "2025-07-20",
-          255.27
-        ],
-        [
-          "2025-07-27",
-          253.49
-        ],
-        [
-          "2025-08-03",
-          252.75
-        ],
-        [
-          "2025-08-10",
-          247.2
-        ],
-        [
-          "2025-08-17",
-          250.54
-        ],
-        [
-          "2025-08-24",
-          246.96
-        ],
-        [
-          "2025-08-31",
-          239.9
-        ],
-        [
-          "2025-09-07",
-          248.7
-        ],
-        [
-          "2025-09-14",
-          250.71
-        ],
-        [
-          "2025-09-21",
-          249.44
-        ],
-        [
-          "2025-09-28",
-          246.0
-        ],
-        [
-          "2025-10-05",
-          252.49
-        ],
-        [
-          "2025-10-12",
-          252.01
-        ],
-        [
-          "2025-10-19",
-          252.54
-        ],
-        [
-          "2025-10-26",
-          251.45
-        ],
-        [
-          "2025-11-02",
-          251.14
-        ],
-        [
-          "2025-11-09",
-          237.07
-        ],
-        [
-          "2025-11-16",
-          240.43
-        ],
-        [
-          "2025-11-23",
-          246.02
-        ],
-        [
-          "2025-11-30",
-          239.24
-        ],
-        [
-          "2025-12-07",
-          239.1
-        ],
-        [
-          "2025-12-14",
-          233.61
-        ],
-        [
-          "2025-12-21",
-          233.48
-        ],
-        [
-          "2025-12-28",
-          235.25
-        ],
-        [
-          "2026-01-04",
-          240.12
-        ],
-        [
-          "2026-01-11",
-          228.65
-        ],
-        [
-          "2026-01-18",
-          228.03
-        ],
-        [
-          "2026-01-25",
-          225.24
-        ],
-        [
-          "2026-02-01",
-          227.32
-        ],
-        [
-          "2026-02-08",
-          259.44
-        ],
-        [
-          "2026-02-15",
-          257.38
-        ],
-        [
-          "2026-02-22",
-          267.91
-        ],
-        [
-          "2026-03-01",
-          267.64
-        ],
-        [
-          "2026-03-08",
-          268.09
-        ],
-        [
-          "2026-03-15",
-          269.71
-        ],
-        [
-          "2026-03-22",
-          266.7
-        ],
-        [
-          "2026-03-29",
-          264.82
-        ],
-        [
-          "2026-04-05",
-          259.85
-        ],
-        [
-          "2026-04-12",
-          271.32
-        ],
-        [
-          "2026-04-19",
-          285.07
-        ],
-        [
-          "2026-04-26",
-          283.55
-        ],
-        [
-          "2026-05-03",
-          285.3
-        ],
-        [
-          "2026-05-10",
-          281.36
-        ],
-        [
-          "2026-05-17",
-          274.1
-        ],
-        [
-          "2026-05-24",
-          263.75
-        ],
-        [
-          "2026-05-31",
-          260.38
-        ],
-        [
-          "2026-06-07",
-          255.99
-        ],
-        [
-          "2026-06-14",
-          255.23
-        ],
-        [
-          "2026-06-21",
-          261.91
-        ],
-        [
-          "2026-06-28",
-          254.43
-        ],
-        [
-          "2026-07-05",
-          257.97
-        ],
-        [
-          "2026-07-12",
-          253.71
-        ],
-        [
-          "2026-07-19",
-          254.11
-        ],
-        [
-          "2026-07-26",
           258.28
         ],
         [
+          "2024-10-13",
+          251.57
+        ],
+        [
+          "2024-10-20",
+          253.1
+        ],
+        [
+          "2024-10-27",
+          240.71
+        ],
+        [
+          "2024-11-03",
+          245.48
+        ],
+        [
+          "2024-11-10",
+          241.06
+        ],
+        [
+          "2024-11-17",
+          241.31
+        ],
+        [
+          "2024-11-24",
+          260.52
+        ],
+        [
+          "2024-12-01",
+          254.68
+        ],
+        [
+          "2024-12-08",
+          254.3
+        ],
+        [
+          "2024-12-15",
+          258.12
+        ],
+        [
+          "2024-12-22",
+          244.17
+        ],
+        [
+          "2024-12-29",
+          239.22
+        ],
+        [
+          "2025-01-05",
+          244.36
+        ],
+        [
+          "2025-01-12",
+          231.72
+        ],
+        [
+          "2025-01-19",
+          233.96
+        ],
+        [
+          "2025-01-26",
+          228.74
+        ],
+        [
+          "2025-02-02",
+          224.1
+        ],
+        [
+          "2025-02-09",
+          217.57
+        ],
+        [
+          "2025-02-16",
+          201.3
+        ],
+        [
+          "2025-02-23",
+          204.86
+        ],
+        [
+          "2025-03-02",
+          196.22
+        ],
+        [
+          "2025-03-09",
+          205.96
+        ],
+        [
+          "2025-03-16",
+          209.36
+        ],
+        [
+          "2025-03-23",
+          221.44
+        ],
+        [
+          "2025-03-30",
+          227.12
+        ],
+        [
+          "2025-04-06",
+          229.89
+        ],
+        [
+          "2025-04-13",
+          237.87
+        ],
+        [
+          "2025-04-20",
+          241.7
+        ],
+        [
+          "2025-04-27",
+          239.75
+        ],
+        [
+          "2025-05-04",
+          237.05
+        ],
+        [
+          "2025-05-11",
+          234.12
+        ],
+        [
+          "2025-05-18",
+          234.82
+        ],
+        [
+          "2025-05-25",
+          233.18
+        ],
+        [
+          "2025-06-01",
+          226.65
+        ],
+        [
+          "2025-06-08",
+          231.38
+        ],
+        [
+          "2025-06-15",
+          223.32
+        ],
+        [
+          "2025-06-22",
+          229.27
+        ],
+        [
+          "2025-06-29",
+          234.08
+        ],
+        [
+          "2025-07-06",
+          229.97
+        ],
+        [
+          "2025-07-13",
+          233.53
+        ],
+        [
+          "2025-07-20",
+          230.09
+        ],
+        [
+          "2025-07-27",
+          228.48
+        ],
+        [
+          "2025-08-03",
+          227.82
+        ],
+        [
+          "2025-08-10",
+          222.81
+        ],
+        [
+          "2025-08-17",
+          225.82
+        ],
+        [
+          "2025-08-24",
+          222.6
+        ],
+        [
+          "2025-08-31",
+          216.23
+        ],
+        [
+          "2025-09-07",
+          224.17
+        ],
+        [
+          "2025-09-14",
+          225.98
+        ],
+        [
+          "2025-09-21",
+          224.84
+        ],
+        [
+          "2025-09-28",
+          221.73
+        ],
+        [
+          "2025-10-05",
+          227.59
+        ],
+        [
+          "2025-10-12",
+          227.15
+        ],
+        [
+          "2025-10-19",
+          227.63
+        ],
+        [
+          "2025-10-26",
+          226.64
+        ],
+        [
+          "2025-11-02",
+          226.37
+        ],
+        [
+          "2025-11-09",
+          213.68
+        ],
+        [
+          "2025-11-16",
+          216.72
+        ],
+        [
+          "2025-11-23",
+          221.75
+        ],
+        [
+          "2025-11-30",
+          215.64
+        ],
+        [
+          "2025-12-07",
+          215.52
+        ],
+        [
+          "2025-12-14",
+          210.57
+        ],
+        [
+          "2025-12-21",
+          210.45
+        ],
+        [
+          "2025-12-28",
+          212.04
+        ],
+        [
+          "2026-01-04",
+          216.44
+        ],
+        [
+          "2026-01-11",
+          206.09
+        ],
+        [
+          "2026-01-18",
+          205.53
+        ],
+        [
+          "2026-01-25",
+          203.02
+        ],
+        [
+          "2026-02-01",
+          204.89
+        ],
+        [
+          "2026-02-08",
+          233.85
+        ],
+        [
+          "2026-02-15",
+          231.99
+        ],
+        [
+          "2026-02-22",
+          241.49
+        ],
+        [
+          "2026-03-01",
+          241.24
+        ],
+        [
+          "2026-03-08",
+          241.65
+        ],
+        [
+          "2026-03-15",
+          243.1
+        ],
+        [
+          "2026-03-22",
+          240.39
+        ],
+        [
+          "2026-03-29",
+          238.7
+        ],
+        [
+          "2026-04-05",
+          234.22
+        ],
+        [
+          "2026-04-12",
+          244.55
+        ],
+        [
+          "2026-04-19",
+          256.95
+        ],
+        [
+          "2026-04-26",
+          255.58
+        ],
+        [
+          "2026-05-03",
+          257.16
+        ],
+        [
+          "2026-05-10",
+          253.6
+        ],
+        [
+          "2026-05-17",
+          247.06
+        ],
+        [
+          "2026-05-24",
+          237.73
+        ],
+        [
+          "2026-05-31",
+          234.7
+        ],
+        [
+          "2026-06-07",
+          230.74
+        ],
+        [
+          "2026-06-14",
+          230.06
+        ],
+        [
+          "2026-06-21",
+          236.07
+        ],
+        [
+          "2026-06-28",
+          229.33
+        ],
+        [
+          "2026-07-05",
+          232.52
+        ],
+        [
+          "2026-07-12",
+          228.68
+        ],
+        [
+          "2026-07-19",
+          229.05
+        ],
+        [
+          "2026-07-26",
+          232.8
+        ],
+        [
           "2026-08-02",
-          254.74
+          229.61
         ],
         [
           "2026-08-09",
-          243.4
+          219.39
         ],
         [
           "2026-08-16",
-          239.54
+          215.91
         ],
         [
           "2026-08-23",
-          245.26
+          221.06
         ],
         [
           "2026-08-30",
-          239.54
+          215.91
         ],
         [
           "2026-09-06",
-          239.49
+          215.87
         ],
         [
           "2026-09-13",
-          242.29
+          218.39
         ],
         [
           "2026-09-20",
-          243.37
+          219.36
         ],
         [
           "2026-09-27",
-          242.65
+          218.71
         ],
         [
           "2026-10-04",
-          229.19
+          206.58
         ],
         [
           "2026-10-11",
-          224.32
+          202.2
         ],
         [
           "2026-10-18",
-          225.49
+          203.25
         ],
         [
           "2026-10-25",
-          222.75
+          200.78
         ],
         [
           "2026-11-01",
-          238.59
+          215.06
         ],
         [
-          "2026-11-05",
-          234.5
+          "2026-11-08",
+          213.37
+        ],
+        [
+          "2026-11-15",
+          211.36
+        ],
+        [
+          "2026-11-22",
+          220.84
+        ],
+        [
+          "2026-11-29",
+          220.19
+        ],
+        [
+          "2026-12-06",
+          214.73
+        ],
+        [
+          "2026-12-13",
+          217.93
+        ],
+        [
+          "2026-12-15",
+          216.33
         ]
       ],
       "Nifty": [
         [
-          "2021-11-08",
+          "2021-12-15",
           100.0
-        ],
-        [
-          "2021-11-14",
-          100.19
-        ],
-        [
-          "2021-11-21",
-          98.32
-        ],
-        [
-          "2021-11-28",
-          94.23
-        ],
-        [
-          "2021-12-05",
-          95.17
-        ],
-        [
-          "2021-12-12",
-          96.92
         ],
         [
           "2021-12-19",
-          94.0
+          98.63
         ],
         [
           "2021-12-26",
-          94.11
+          98.74
         ],
         [
           "2022-01-02",
-          96.05
+          100.77
         ],
         [
           "2022-01-09",
-          98.58
+          103.43
         ],
         [
           "2022-01-16",
-          101.04
+          106.01
         ],
         [
           "2022-01-23",
-          97.5
+          102.3
         ],
         [
           "2022-01-30",
-          94.65
-        ],
-        [
-          "2022-02-06",
-          96.94
-        ],
-        [
-          "2022-02-13",
-          96.16
-        ],
-        [
-          "2022-02-20",
-          95.62
-        ],
-        [
-          "2022-02-27",
-          92.2
-        ],
-        [
-          "2022-03-06",
-          89.91
-        ],
-        [
-          "2022-03-13",
-          92.04
-        ],
-        [
-          "2022-03-20",
-          95.67
-        ],
-        [
-          "2022-03-27",
-          94.93
-        ],
-        [
-          "2022-04-03",
-          97.8
-        ],
-        [
-          "2022-04-10",
-          98.43
-        ],
-        [
-          "2022-04-17",
-          96.72
-        ],
-        [
-          "2022-04-24",
-          95.04
-        ],
-        [
-          "2022-05-01",
-          94.65
-        ],
-        [
-          "2022-05-08",
-          90.83
-        ],
-        [
-          "2022-05-15",
-          87.35
-        ],
-        [
-          "2022-05-22",
-          90.02
-        ],
-        [
-          "2022-05-29",
-          90.5
-        ],
-        [
-          "2022-06-05",
-          91.79
-        ],
-        [
-          "2022-06-12",
-          89.67
-        ],
-        [
-          "2022-06-19",
-          84.64
-        ],
-        [
-          "2022-06-26",
-          86.89
-        ],
-        [
-          "2022-07-03",
-          87.18
-        ],
-        [
-          "2022-07-10",
-          89.77
-        ],
-        [
-          "2022-07-17",
-          88.82
-        ],
-        [
-          "2022-07-24",
-          92.53
-        ],
-        [
-          "2022-07-31",
-          94.96
-        ],
-        [
-          "2022-08-07",
-          96.29
-        ],
-        [
-          "2022-08-14",
-          97.95
-        ],
-        [
-          "2022-08-21",
-          98.28
-        ],
-        [
-          "2022-08-28",
-          97.18
-        ],
-        [
-          "2022-09-04",
-          97.07
-        ],
-        [
-          "2022-09-11",
-          98.7
-        ],
-        [
-          "2022-09-18",
-          97.02
-        ],
-        [
-          "2022-09-25",
-          95.9
-        ],
-        [
-          "2022-10-02",
-          94.61
-        ],
-        [
-          "2022-10-09",
-          95.83
-        ],
-        [
-          "2022-10-16",
-          95.11
-        ],
-        [
-          "2022-10-23",
-          97.28
-        ],
-        [
-          "2022-10-30",
-          98.44
-        ],
-        [
-          "2022-11-06",
-          100.27
-        ],
-        [
-          "2022-11-13",
-          101.56
-        ],
-        [
-          "2022-11-20",
-          101.32
-        ],
-        [
-          "2022-11-27",
-          102.46
-        ],
-        [
-          "2022-12-04",
-          103.47
-        ],
-        [
-          "2022-12-11",
-          102.37
-        ],
-        [
-          "2022-12-18",
-          101.11
-        ],
-        [
-          "2022-12-25",
-          98.55
-        ],
-        [
-          "2023-01-01",
-          100.2
-        ],
-        [
-          "2023-01-08",
-          98.84
-        ],
-        [
-          "2023-01-15",
-          99.38
-        ],
-        [
-          "2023-01-22",
-          99.77
-        ],
-        [
-          "2023-01-29",
-          97.43
-        ],
-        [
-          "2023-02-05",
-          98.81
-        ],
-        [
-          "2023-02-12",
-          98.83
-        ],
-        [
-          "2023-02-19",
           99.31
         ],
         [
+          "2022-02-06",
+          101.71
+        ],
+        [
+          "2022-02-13",
+          100.89
+        ],
+        [
+          "2022-02-20",
+          100.32
+        ],
+        [
+          "2022-02-27",
+          96.73
+        ],
+        [
+          "2022-03-06",
+          94.33
+        ],
+        [
+          "2022-03-13",
+          96.57
+        ],
+        [
+          "2022-03-20",
+          100.38
+        ],
+        [
+          "2022-03-27",
+          99.6
+        ],
+        [
+          "2022-04-03",
+          102.61
+        ],
+        [
+          "2022-04-10",
+          103.27
+        ],
+        [
+          "2022-04-17",
+          101.48
+        ],
+        [
+          "2022-04-24",
+          99.71
+        ],
+        [
+          "2022-05-01",
+          99.31
+        ],
+        [
+          "2022-05-08",
+          95.3
+        ],
+        [
+          "2022-05-15",
+          91.64
+        ],
+        [
+          "2022-05-22",
+          94.45
+        ],
+        [
+          "2022-05-29",
+          94.95
+        ],
+        [
+          "2022-06-05",
+          96.3
+        ],
+        [
+          "2022-06-12",
+          94.08
+        ],
+        [
+          "2022-06-19",
+          88.81
+        ],
+        [
+          "2022-06-26",
+          91.16
+        ],
+        [
+          "2022-07-03",
+          91.47
+        ],
+        [
+          "2022-07-10",
+          94.19
+        ],
+        [
+          "2022-07-17",
+          93.19
+        ],
+        [
+          "2022-07-24",
+          97.09
+        ],
+        [
+          "2022-07-31",
+          99.63
+        ],
+        [
+          "2022-08-07",
+          101.02
+        ],
+        [
+          "2022-08-14",
+          102.77
+        ],
+        [
+          "2022-08-21",
+          103.12
+        ],
+        [
+          "2022-08-28",
+          101.96
+        ],
+        [
+          "2022-09-04",
+          101.85
+        ],
+        [
+          "2022-09-11",
+          103.55
+        ],
+        [
+          "2022-09-18",
+          101.8
+        ],
+        [
+          "2022-09-25",
+          100.62
+        ],
+        [
+          "2022-10-02",
+          99.26
+        ],
+        [
+          "2022-10-09",
+          100.54
+        ],
+        [
+          "2022-10-16",
+          99.79
+        ],
+        [
+          "2022-10-23",
+          102.06
+        ],
+        [
+          "2022-10-30",
+          103.28
+        ],
+        [
+          "2022-11-06",
+          105.2
+        ],
+        [
+          "2022-11-13",
+          106.55
+        ],
+        [
+          "2022-11-20",
+          106.31
+        ],
+        [
+          "2022-11-27",
+          107.5
+        ],
+        [
+          "2022-12-04",
+          108.56
+        ],
+        [
+          "2022-12-11",
+          107.4
+        ],
+        [
+          "2022-12-18",
+          106.08
+        ],
+        [
+          "2022-12-25",
+          103.4
+        ],
+        [
+          "2023-01-01",
+          105.13
+        ],
+        [
+          "2023-01-08",
+          103.7
+        ],
+        [
+          "2023-01-15",
+          104.27
+        ],
+        [
+          "2023-01-22",
+          104.68
+        ],
+        [
+          "2023-01-29",
+          102.22
+        ],
+        [
+          "2023-02-05",
+          103.67
+        ],
+        [
+          "2023-02-12",
+          103.69
+        ],
+        [
+          "2023-02-19",
+          104.2
+        ],
+        [
           "2023-02-26",
-          96.66
+          101.42
         ],
         [
           "2023-03-05",
-          97.38
+          102.17
         ],
         [
           "2023-03-12",
-          96.37
+          101.11
         ],
         [
           "2023-03-19",
-          94.64
+          99.3
         ],
         [
           "2023-03-26",
-          93.78
+          98.4
         ],
         [
           "2023-04-02",
-          96.08
+          100.8
         ],
         [
           "2023-04-09",
-          97.4
+          102.19
         ],
         [
           "2023-04-16",
-          98.67
+          103.52
         ],
         [
           "2023-04-23",
-          97.54
+          102.34
         ],
         [
           "2023-04-30",
-          99.98
+          104.9
         ],
         [
           "2023-05-07",
-          100.0
+          104.92
         ],
         [
           "2023-05-14",
-          101.36
+          106.35
         ],
         [
           "2023-05-21",
-          100.75
+          105.7
         ],
         [
           "2023-05-28",
-          102.38
+          107.42
         ],
         [
           "2023-06-04",
-          102.58
+          107.62
         ],
         [
           "2023-06-11",
-          102.74
+          107.79
         ],
         [
           "2023-06-18",
-          104.19
+          109.32
         ],
         [
           "2023-06-25",
-          103.3
+          108.39
         ],
         [
           "2023-07-02",
-          106.2
+          111.43
         ],
         [
           "2023-07-09",
-          106.99
+          112.25
         ],
         [
           "2023-07-16",
-          108.28
+          113.61
         ],
         [
           "2023-07-23",
-          109.28
+          114.65
         ],
         [
           "2023-07-30",
-          108.73
+          114.08
         ],
         [
           "2023-08-06",
-          108.02
+          113.33
         ],
         [
           "2023-08-13",
-          107.53
+          112.81
         ],
         [
           "2023-08-20",
-          106.87
+          112.13
         ],
         [
           "2023-08-27",
-          106.63
+          111.87
         ],
         [
           "2023-09-03",
-          107.56
+          112.86
         ],
         [
           "2023-09-10",
-          109.69
+          115.09
         ],
         [
           "2023-09-17",
-          111.75
+          117.25
         ],
         [
           "2023-09-24",
-          108.89
+          114.24
         ],
         [
           "2023-10-01",
-          108.69
+          114.03
         ],
         [
           "2023-10-08",
-          108.77
+          114.12
         ],
         [
           "2023-10-15",
-          109.31
+          114.69
         ],
         [
           "2023-10-22",
-          108.16
+          113.48
         ],
         [
           "2023-10-29",
-          105.42
+          110.6
         ],
         [
           "2023-11-05",
-          106.43
+          111.67
         ],
         [
           "2023-11-12",
-          107.51
+          112.8
         ],
         [
           "2023-11-19",
-          109.21
+          114.58
         ],
         [
           "2023-11-26",
-          109.55
+          114.94
         ],
         [
           "2023-12-03",
-          112.17
+          117.69
         ],
         [
           "2023-12-10",
-          116.05
+          121.76
         ],
         [
           "2023-12-17",
-          118.75
+          124.59
         ],
         [
           "2023-12-24",
-          118.16
+          123.97
         ],
         [
           "2023-12-31",
-          120.27
+          126.19
         ],
         [
           "2024-01-07",
-          120.16
+          126.07
         ],
         [
           "2024-01-14",
-          121.17
+          127.14
         ],
         [
           "2024-01-21",
-          119.67
+          125.56
         ],
         [
           "2024-01-28",
-          118.18
+          123.99
         ],
         [
           "2024-02-04",
-          120.95
-        ],
-        [
-          "2024-02-11",
-          120.55
-        ],
-        [
-          "2024-02-18",
-          121.98
-        ],
-        [
-          "2024-02-25",
-          122.94
-        ],
-        [
-          "2024-03-03",
-          123.63
-        ],
-        [
-          "2024-03-10",
-          124.49
-        ],
-        [
-          "2024-03-17",
-          121.89
-        ],
-        [
-          "2024-03-24",
-          122.29
-        ],
-        [
-          "2024-03-31",
-          123.57
-        ],
-        [
-          "2024-04-07",
-          124.6
-        ],
-        [
-          "2024-04-14",
-          124.63
-        ],
-        [
-          "2024-04-21",
-          122.57
-        ],
-        [
-          "2024-04-28",
-          124.08
-        ],
-        [
-          "2024-05-05",
-          124.39
-        ],
-        [
-          "2024-05-12",
-          122.06
-        ],
-        [
-          "2024-05-19",
-          124.34
-        ],
-        [
-          "2024-05-26",
-          127.06
-        ],
-        [
-          "2024-06-02",
-          124.7
-        ],
-        [
-          "2024-06-09",
-          128.9
-        ],
-        [
-          "2024-06-16",
-          129.87
-        ],
-        [
-          "2024-06-23",
-          130.07
-        ],
-        [
-          "2024-06-30",
-          132.89
-        ],
-        [
-          "2024-07-07",
-          134.62
-        ],
-        [
-          "2024-07-14",
-          135.61
-        ],
-        [
-          "2024-07-21",
-          135.77
-        ],
-        [
-          "2024-07-28",
-          137.45
-        ],
-        [
-          "2024-08-04",
-          136.8
-        ],
-        [
-          "2024-08-11",
-          134.86
-        ],
-        [
-          "2024-08-18",
-          135.82
-        ],
-        [
-          "2024-08-25",
-          137.38
-        ],
-        [
-          "2024-09-01",
-          139.67
-        ],
-        [
-          "2024-09-08",
-          137.54
-        ],
-        [
-          "2024-09-15",
-          140.33
-        ],
-        [
-          "2024-09-22",
-          142.74
-        ],
-        [
-          "2024-09-29",
-          144.89
-        ],
-        [
-          "2024-10-06",
-          138.44
-        ],
-        [
-          "2024-10-13",
-          138.16
-        ],
-        [
-          "2024-10-20",
-          137.55
-        ],
-        [
-          "2024-10-27",
-          133.83
-        ],
-        [
-          "2024-11-03",
-          134.51
-        ],
-        [
-          "2024-11-10",
-          133.65
-        ],
-        [
-          "2024-11-17",
-          130.24
-        ],
-        [
-          "2024-11-24",
-          132.31
-        ],
-        [
-          "2024-12-01",
-          133.55
-        ],
-        [
-          "2024-12-08",
-          136.58
-        ],
-        [
-          "2024-12-15",
-          137.08
-        ],
-        [
-          "2024-12-22",
-          130.54
-        ],
-        [
-          "2024-12-29",
-          131.79
-        ],
-        [
-          "2025-01-05",
-          132.85
-        ],
-        [
-          "2025-01-12",
-          129.68
-        ],
-        [
-          "2025-01-19",
-          128.42
-        ],
-        [
-          "2025-01-26",
-          127.8
-        ],
-        [
-          "2025-02-02",
-          129.96
-        ],
-        [
-          "2025-02-09",
-          130.39
-        ],
-        [
-          "2025-02-16",
           126.9
         ],
         [
-          "2025-02-23",
-          126.16
+          "2024-02-11",
+          126.49
         ],
         [
-          "2025-03-02",
-          122.45
+          "2024-02-18",
+          127.98
         ],
         [
-          "2025-03-09",
-          124.82
+          "2024-02-25",
+          128.98
         ],
         [
-          "2025-03-16",
-          123.96
+          "2024-03-03",
+          129.72
         ],
         [
-          "2025-03-23",
-          129.23
+          "2024-03-10",
+          130.61
         ],
         [
-          "2025-03-30",
-          130.17
+          "2024-03-17",
+          127.88
         ],
         [
-          "2025-04-06",
-          126.76
+          "2024-03-24",
+          128.31
         ],
         [
-          "2025-04-13",
-          126.34
+          "2024-03-31",
+          129.65
         ],
         [
-          "2025-04-20",
-          132.01
+          "2024-04-07",
+          130.73
         ],
         [
-          "2025-04-27",
-          133.05
+          "2024-04-14",
+          130.76
         ],
         [
-          "2025-05-04",
-          134.75
+          "2024-04-21",
+          128.6
         ],
         [
-          "2025-05-11",
-          132.87
+          "2024-04-28",
+          130.19
         ],
         [
-          "2025-05-18",
-          138.47
+          "2024-05-05",
+          130.51
         ],
         [
-          "2025-05-25",
-          137.55
-        ],
-        [
-          "2025-06-01",
-          136.98
-        ],
-        [
-          "2025-06-08",
-          138.38
-        ],
-        [
-          "2025-06-15",
-          136.8
-        ],
-        [
-          "2025-06-22",
-          138.98
-        ],
-        [
-          "2025-06-29",
-          141.89
-        ],
-        [
-          "2025-07-06",
-          140.91
-        ],
-        [
-          "2025-07-13",
-          139.19
-        ],
-        [
-          "2025-07-20",
-          138.19
-        ],
-        [
-          "2025-07-27",
-          137.46
-        ],
-        [
-          "2025-08-03",
-          135.96
-        ],
-        [
-          "2025-08-10",
-          134.84
-        ],
-        [
-          "2025-08-17",
-          136.32
-        ],
-        [
-          "2025-08-24",
-          137.64
-        ],
-        [
-          "2025-08-31",
-          135.19
-        ],
-        [
-          "2025-09-07",
-          136.93
-        ],
-        [
-          "2025-09-14",
-          138.99
-        ],
-        [
-          "2025-09-21",
-          140.17
-        ],
-        [
-          "2025-09-28",
-          136.45
-        ],
-        [
-          "2025-10-05",
-          137.78
-        ],
-        [
-          "2025-10-12",
-          139.94
-        ],
-        [
-          "2025-10-19",
-          142.29
-        ],
-        [
-          "2025-10-26",
-          142.76
-        ],
-        [
-          "2025-11-02",
-          142.36
-        ],
-        [
-          "2025-11-09",
-          141.09
-        ],
-        [
-          "2025-11-16",
-          143.4
-        ],
-        [
-          "2025-11-23",
-          144.27
-        ],
-        [
-          "2025-11-30",
-          145.02
-        ],
-        [
-          "2025-12-07",
-          144.93
-        ],
-        [
-          "2025-12-14",
-          144.16
-        ],
-        [
-          "2025-12-21",
-          143.71
-        ],
-        [
-          "2025-12-28",
-          144.13
-        ],
-        [
-          "2026-01-04",
-          145.71
-        ],
-        [
-          "2026-01-11",
-          142.14
-        ],
-        [
-          "2026-01-18",
-          142.2
-        ],
-        [
-          "2026-01-25",
-          138.63
-        ],
-        [
-          "2026-02-01",
-          140.14
-        ],
-        [
-          "2026-02-08",
-          142.2
-        ],
-        [
-          "2026-02-15",
-          140.97
-        ],
-        [
-          "2026-02-22",
-          141.52
-        ],
-        [
-          "2026-03-01",
-          139.35
-        ],
-        [
-          "2026-03-08",
-          135.32
-        ],
-        [
-          "2026-03-15",
-          128.13
-        ],
-        [
-          "2026-03-22",
-          127.93
-        ],
-        [
-          "2026-03-29",
-          126.29
-        ],
-        [
-          "2026-04-05",
-          125.71
-        ],
-        [
-          "2026-04-12",
-          133.11
-        ],
-        [
-          "2026-04-19",
-          134.78
-        ],
-        [
-          "2026-04-26",
-          132.26
-        ],
-        [
-          "2026-05-03",
-          132.81
-        ],
-        [
-          "2026-05-10",
-          133.8
-        ],
-        [
-          "2026-05-17",
-          130.85
-        ],
-        [
-          "2026-05-24",
-          131.27
-        ],
-        [
-          "2026-05-31",
-          130.32
-        ],
-        [
-          "2026-06-07",
-          129.32
-        ],
-        [
-          "2026-06-14",
-          130.74
-        ],
-        [
-          "2026-06-21",
-          132.9
-        ],
-        [
-          "2026-06-28",
-          133.14
-        ],
-        [
-          "2026-07-05",
-          134.33
-        ],
-        [
-          "2026-07-12",
-          133.97
-        ],
-        [
-          "2026-07-19",
-          134.68
-        ],
-        [
-          "2026-07-26",
-          131.54
-        ],
-        [
-          "2026-08-02",
-          134.95
-        ],
-        [
-          "2026-08-09",
-          135.99
-        ],
-        [
-          "2026-08-16",
-          134.85
-        ],
-        [
-          "2026-08-23",
-          134.22
-        ],
-        [
-          "2026-08-30",
-          133.8
-        ],
-        [
-          "2026-09-06",
-          132.26
-        ],
-        [
-          "2026-09-13",
-          129.5
-        ],
-        [
-          "2026-09-20",
-          129.21
-        ],
-        [
-          "2026-09-27",
+          "2024-05-12",
           128.07
         ],
         [
+          "2024-05-19",
+          130.45
+        ],
+        [
+          "2024-05-26",
+          133.31
+        ],
+        [
+          "2024-06-02",
+          130.83
+        ],
+        [
+          "2024-06-09",
+          135.24
+        ],
+        [
+          "2024-06-16",
+          136.26
+        ],
+        [
+          "2024-06-23",
+          136.46
+        ],
+        [
+          "2024-06-30",
+          139.42
+        ],
+        [
+          "2024-07-07",
+          141.24
+        ],
+        [
+          "2024-07-14",
+          142.28
+        ],
+        [
+          "2024-07-21",
+          142.44
+        ],
+        [
+          "2024-07-28",
+          144.21
+        ],
+        [
+          "2024-08-04",
+          143.53
+        ],
+        [
+          "2024-08-11",
+          141.5
+        ],
+        [
+          "2024-08-18",
+          142.5
+        ],
+        [
+          "2024-08-25",
+          144.14
+        ],
+        [
+          "2024-09-01",
+          146.54
+        ],
+        [
+          "2024-09-08",
+          144.31
+        ],
+        [
+          "2024-09-15",
+          147.24
+        ],
+        [
+          "2024-09-22",
+          149.76
+        ],
+        [
+          "2024-09-29",
+          152.01
+        ],
+        [
+          "2024-10-06",
+          145.25
+        ],
+        [
+          "2024-10-13",
+          144.96
+        ],
+        [
+          "2024-10-20",
+          144.32
+        ],
+        [
+          "2024-10-27",
+          140.41
+        ],
+        [
+          "2024-11-03",
+          141.13
+        ],
+        [
+          "2024-11-10",
+          140.22
+        ],
+        [
+          "2024-11-17",
+          136.65
+        ],
+        [
+          "2024-11-24",
+          138.82
+        ],
+        [
+          "2024-12-01",
+          140.12
+        ],
+        [
+          "2024-12-08",
+          143.3
+        ],
+        [
+          "2024-12-15",
+          143.82
+        ],
+        [
+          "2024-12-22",
+          136.97
+        ],
+        [
+          "2024-12-29",
+          138.28
+        ],
+        [
+          "2025-01-05",
+          139.39
+        ],
+        [
+          "2025-01-12",
+          136.06
+        ],
+        [
+          "2025-01-19",
+          134.73
+        ],
+        [
+          "2025-01-26",
+          134.09
+        ],
+        [
+          "2025-02-02",
+          136.35
+        ],
+        [
+          "2025-02-09",
+          136.81
+        ],
+        [
+          "2025-02-16",
+          133.14
+        ],
+        [
+          "2025-02-23",
+          132.37
+        ],
+        [
+          "2025-03-02",
+          128.47
+        ],
+        [
+          "2025-03-09",
+          130.96
+        ],
+        [
+          "2025-03-16",
+          130.05
+        ],
+        [
+          "2025-03-23",
+          135.59
+        ],
+        [
+          "2025-03-30",
+          136.57
+        ],
+        [
+          "2025-04-06",
+          133.0
+        ],
+        [
+          "2025-04-13",
+          132.56
+        ],
+        [
+          "2025-04-20",
+          138.5
+        ],
+        [
+          "2025-04-27",
+          139.59
+        ],
+        [
+          "2025-05-04",
+          141.37
+        ],
+        [
+          "2025-05-11",
+          139.41
+        ],
+        [
+          "2025-05-18",
+          145.28
+        ],
+        [
+          "2025-05-25",
+          144.32
+        ],
+        [
+          "2025-06-01",
+          143.72
+        ],
+        [
+          "2025-06-08",
+          145.19
+        ],
+        [
+          "2025-06-15",
+          143.53
+        ],
+        [
+          "2025-06-22",
+          145.82
+        ],
+        [
+          "2025-06-29",
+          148.87
+        ],
+        [
+          "2025-07-06",
+          147.85
+        ],
+        [
+          "2025-07-13",
+          146.04
+        ],
+        [
+          "2025-07-20",
+          144.98
+        ],
+        [
+          "2025-07-27",
+          144.22
+        ],
+        [
+          "2025-08-03",
+          142.64
+        ],
+        [
+          "2025-08-10",
+          141.47
+        ],
+        [
+          "2025-08-17",
+          143.03
+        ],
+        [
+          "2025-08-24",
+          144.41
+        ],
+        [
+          "2025-08-31",
+          141.84
+        ],
+        [
+          "2025-09-07",
+          143.66
+        ],
+        [
+          "2025-09-14",
+          145.83
+        ],
+        [
+          "2025-09-21",
+          147.07
+        ],
+        [
+          "2025-09-28",
+          143.16
+        ],
+        [
+          "2025-10-05",
+          144.55
+        ],
+        [
+          "2025-10-12",
+          146.83
+        ],
+        [
+          "2025-10-19",
+          149.29
+        ],
+        [
+          "2025-10-26",
+          149.79
+        ],
+        [
+          "2025-11-02",
+          149.36
+        ],
+        [
+          "2025-11-09",
+          148.03
+        ],
+        [
+          "2025-11-16",
+          150.45
+        ],
+        [
+          "2025-11-23",
+          151.37
+        ],
+        [
+          "2025-11-30",
+          152.15
+        ],
+        [
+          "2025-12-07",
+          152.06
+        ],
+        [
+          "2025-12-14",
+          151.25
+        ],
+        [
+          "2025-12-21",
+          150.78
+        ],
+        [
+          "2025-12-28",
+          151.22
+        ],
+        [
+          "2026-01-04",
+          152.88
+        ],
+        [
+          "2026-01-11",
+          149.14
+        ],
+        [
+          "2026-01-18",
+          149.2
+        ],
+        [
+          "2026-01-25",
+          145.45
+        ],
+        [
+          "2026-02-01",
+          147.03
+        ],
+        [
+          "2026-02-08",
+          149.2
+        ],
+        [
+          "2026-02-15",
+          147.9
+        ],
+        [
+          "2026-02-22",
+          148.49
+        ],
+        [
+          "2026-03-01",
+          146.21
+        ],
+        [
+          "2026-03-08",
+          141.98
+        ],
+        [
+          "2026-03-15",
+          134.43
+        ],
+        [
+          "2026-03-22",
+          134.22
+        ],
+        [
+          "2026-03-29",
+          132.51
+        ],
+        [
+          "2026-04-05",
+          131.89
+        ],
+        [
+          "2026-04-12",
+          139.66
+        ],
+        [
+          "2026-04-19",
+          141.41
+        ],
+        [
+          "2026-04-26",
+          138.77
+        ],
+        [
+          "2026-05-03",
+          139.35
+        ],
+        [
+          "2026-05-10",
+          140.38
+        ],
+        [
+          "2026-05-17",
+          137.29
+        ],
+        [
+          "2026-05-24",
+          137.73
+        ],
+        [
+          "2026-05-31",
+          136.74
+        ],
+        [
+          "2026-06-07",
+          135.68
+        ],
+        [
+          "2026-06-14",
+          137.17
+        ],
+        [
+          "2026-06-21",
+          139.44
+        ],
+        [
+          "2026-06-28",
+          139.69
+        ],
+        [
+          "2026-07-05",
+          140.93
+        ],
+        [
+          "2026-07-12",
+          140.56
+        ],
+        [
+          "2026-07-19",
+          141.3
+        ],
+        [
+          "2026-07-26",
+          138.01
+        ],
+        [
+          "2026-08-02",
+          141.59
+        ],
+        [
+          "2026-08-09",
+          142.68
+        ],
+        [
+          "2026-08-16",
+          141.49
+        ],
+        [
+          "2026-08-23",
+          140.82
+        ],
+        [
+          "2026-08-30",
+          140.38
+        ],
+        [
+          "2026-09-06",
+          138.77
+        ],
+        [
+          "2026-09-13",
+          135.87
+        ],
+        [
+          "2026-09-20",
+          135.57
+        ],
+        [
+          "2026-09-27",
+          134.37
+        ],
+        [
           "2026-10-04",
-          124.09
+          130.2
         ],
         [
           "2026-10-11",
-          124.64
+          130.77
         ],
         [
           "2026-10-18",
-          128.1
+          134.4
         ],
         [
           "2026-10-25",
-          125.08
+          131.23
         ],
         [
           "2026-11-01",
-          127.59
+          133.86
         ],
         [
-          "2026-11-05",
-          135.19
+          "2026-11-08",
+          145.34
+        ],
+        [
+          "2026-11-15",
+          146.01
+        ],
+        [
+          "2026-11-22",
+          149.82
+        ],
+        [
+          "2026-11-29",
+          148.69
+        ],
+        [
+          "2026-12-06",
+          149.23
+        ],
+        [
+          "2026-12-13",
+          150.52
+        ],
+        [
+          "2026-12-15",
+          150.4
         ]
       ],
       "Peer": [
         [
-          "2021-11-08",
+          "2021-12-15",
           100.0
         ],
         [
-          "2021-11-14",
-          107.8
-        ],
-        [
-          "2021-11-21",
-          103.73
-        ],
-        [
-          "2021-11-28",
-          108.1
-        ],
-        [
-          "2021-12-05",
-          101.29
-        ],
-        [
-          "2021-12-12",
-          101.61
-        ],
-        [
           "2021-12-19",
-          96.35
+          95.56
         ],
         [
           "2021-12-26",
-          95.87
+          95.08
         ],
         [
           "2022-01-02",
-          94.38
+          93.6
         ],
         [
           "2022-01-09",
-          96.29
+          95.49
         ],
         [
           "2022-01-16",
-          109.55
+          108.64
         ],
         [
           "2022-01-23",
-          112.05
+          111.13
         ],
         [
           "2022-01-30",
-          107.71
+          106.83
         ],
         [
           "2022-02-06",
-          110.22
+          109.32
         ],
         [
           "2022-02-13",
-          109.3
+          108.4
         ],
         [
           "2022-02-20",
-          106.16
+          105.28
         ],
         [
           "2022-02-27",
-          110.21
+          109.3
         ],
         [
           "2022-03-06",
-          125.95
+          124.91
         ],
         [
           "2022-03-13",
-          125.09
+          124.06
         ],
         [
           "2022-03-20",
-          129.56
+          128.49
         ],
         [
           "2022-03-27",
-          132.76
+          131.66
         ],
         [
           "2022-04-03",
-          131.28
+          130.2
         ],
         [
           "2022-04-10",
-          137.72
+          136.58
         ],
         [
           "2022-04-17",
-          145.88
+          144.68
         ],
         [
           "2022-04-24",
-          144.13
+          142.94
         ],
         [
           "2022-05-01",
-          151.23
+          149.99
         ],
         [
           "2022-05-08",
-          152.7
+          151.44
         ],
         [
           "2022-05-15",
-          118.76
+          117.78
         ],
         [
           "2022-05-22",
-          125.29
+          124.25
         ],
         [
           "2022-05-29",
-          118.53
+          117.55
         ],
         [
           "2022-06-05",
-          106.05
+          105.17
         ],
         [
           "2022-06-12",
-          111.24
+          110.33
         ],
         [
           "2022-06-19",
-          110.2
+          109.29
         ],
         [
           "2022-06-26",
-          116.68
+          115.71
         ],
         [
           "2022-07-03",
-          130.15
+          129.08
         ],
         [
           "2022-07-10",
-          138.03
+          136.89
         ],
         [
           "2022-07-17",
-          156.65
+          155.35
         ],
         [
           "2022-07-24",
-          161.42
+          160.09
         ],
         [
           "2022-07-31",
-          168.59
+          167.2
         ],
         [
           "2022-08-07",
-          179.64
+          178.16
         ],
         [
           "2022-08-14",
-          191.68
+          190.1
         ],
         [
           "2022-08-21",
-          197.09
+          195.46
         ],
         [
           "2022-08-28",
-          203.37
+          201.69
         ],
         [
           "2022-09-04",
-          209.63
+          207.9
         ],
         [
           "2022-09-11",
-          213.13
+          211.37
         ],
         [
           "2022-09-18",
-          222.0
+          220.17
         ],
         [
           "2022-09-25",
-          209.95
+          208.22
         ],
         [
           "2022-10-02",
-          178.36
+          176.89
         ],
         [
           "2022-10-09",
-          177.75
+          176.28
         ],
         [
           "2022-10-16",
-          164.56
+          163.2
         ],
         [
           "2022-10-23",
-          177.48
+          176.02
         ],
         [
           "2022-10-30",
-          177.71
+          176.25
         ],
         [
           "2022-11-06",
-          179.96
-        ],
-        [
-          "2022-11-13",
           178.48
         ],
         [
+          "2022-11-13",
+          177.01
+        ],
+        [
           "2022-11-20",
-          168.95
+          167.55
         ],
         [
           "2022-11-27",
-          148.53
+          147.3
         ],
         [
           "2022-12-04",
-          148.86
+          147.63
         ],
         [
           "2022-12-11",
-          143.48
+          142.29
         ],
         [
           "2022-12-18",
-          143.32
+          142.14
         ],
         [
           "2022-12-25",
-          123.08
+          122.06
         ],
         [
           "2023-01-01",
-          140.38
+          139.22
         ],
         [
           "2023-01-08",
-          136.8
+          135.67
         ],
         [
           "2023-01-15",
-          145.79
+          144.58
         ],
         [
           "2023-01-22",
-          148.44
+          147.21
         ],
         [
           "2023-01-29",
-          109.2
+          108.3
         ],
         [
           "2023-02-05",
-          75.69
+          75.06
         ],
         [
           "2023-02-12",
-          64.33
+          63.8
         ],
         [
           "2023-02-19",
-          49.9
+          49.49
         ],
         [
           "2023-02-26",
-          38.62
+          38.3
         ],
         [
           "2023-03-05",
-          40.34
+          40.01
         ],
         [
           "2023-03-12",
-          49.03
+          48.63
         ],
         [
           "2023-03-19",
-          55.43
+          54.97
         ],
         [
           "2023-03-26",
-          60.97
+          60.46
         ],
         [
           "2023-04-02",
-          53.84
+          53.39
         ],
         [
           "2023-04-09",
-          51.68
+          51.25
         ],
         [
           "2023-04-16",
-          55.89
+          55.43
         ],
         [
           "2023-04-23",
-          53.94
+          53.49
         ],
         [
           "2023-04-30",
-          55.81
+          55.35
         ],
         [
           "2023-05-07",
-          54.16
+          53.71
         ],
         [
           "2023-05-14",
-          47.97
+          47.57
         ],
         [
           "2023-05-21",
-          42.69
+          42.33
         ],
         [
           "2023-05-28",
-          46.09
+          45.71
         ],
         [
           "2023-06-04",
-          43.08
+          42.73
         ],
         [
           "2023-06-11",
-          45.04
+          44.66
         ],
         [
           "2023-06-18",
-          43.96
+          43.6
         ],
         [
           "2023-06-25",
-          41.07
+          40.73
         ],
         [
           "2023-07-02",
-          41.6
+          41.25
         ],
         [
           "2023-07-09",
-          41.2
+          40.86
         ],
         [
           "2023-07-16",
-          40.24
+          39.91
         ],
         [
           "2023-07-23",
-          42.02
+          41.68
         ],
         [
           "2023-07-30",
-          44.17
+          43.81
         ],
         [
           "2023-08-06",
-          43.19
+          42.83
         ],
         [
           "2023-08-13",
-          45.09
-        ],
-        [
-          "2023-08-20",
-          47.27
-        ],
-        [
-          "2023-08-27",
-          47.41
-        ],
-        [
-          "2023-09-03",
           44.72
         ],
         [
-          "2023-09-10",
-          45.16
+          "2023-08-20",
+          46.88
         ],
         [
-          "2023-09-17",
-          45.87
-        ],
-        [
-          "2023-09-24",
-          45.49
-        ],
-        [
-          "2023-10-01",
-          43.93
-        ],
-        [
-          "2023-10-08",
-          43.7
-        ],
-        [
-          "2023-10-15",
-          42.57
-        ],
-        [
-          "2023-10-22",
-          41.44
-        ],
-        [
-          "2023-10-29",
-          41.45
-        ],
-        [
-          "2023-11-05",
-          41.5
-        ],
-        [
-          "2023-11-12",
-          41.23
-        ],
-        [
-          "2023-11-19",
-          40.18
-        ],
-        [
-          "2023-11-26",
-          39.53
-        ],
-        [
-          "2023-12-03",
-          46.34
-        ],
-        [
-          "2023-12-10",
-          61.34
-        ],
-        [
-          "2023-12-17",
-          56.78
-        ],
-        [
-          "2023-12-24",
-          55.73
-        ],
-        [
-          "2023-12-31",
-          56.7
-        ],
-        [
-          "2024-01-07",
-          63.11
-        ],
-        [
-          "2024-01-14",
-          62.47
-        ],
-        [
-          "2024-01-21",
-          56.96
-        ],
-        [
-          "2024-01-28",
-          57.57
-        ],
-        [
-          "2024-02-04",
-          57.04
-        ],
-        [
-          "2024-02-11",
-          57.18
-        ],
-        [
-          "2024-02-18",
-          57.55
-        ],
-        [
-          "2024-02-25",
-          58.65
-        ],
-        [
-          "2024-03-03",
-          58.14
-        ],
-        [
-          "2024-03-10",
-          57.99
-        ],
-        [
-          "2024-03-17",
-          56.7
-        ],
-        [
-          "2024-03-24",
-          55.06
-        ],
-        [
-          "2024-03-31",
-          55.66
-        ],
-        [
-          "2024-04-07",
-          59.44
-        ],
-        [
-          "2024-04-14",
-          57.95
-        ],
-        [
-          "2024-04-21",
-          56.42
-        ],
-        [
-          "2024-04-28",
-          57.62
-        ],
-        [
-          "2024-05-05",
-          57.55
-        ],
-        [
-          "2024-05-12",
-          53.7
-        ],
-        [
-          "2024-05-19",
-          56.12
-        ],
-        [
-          "2024-05-26",
-          60.0
-        ],
-        [
-          "2024-06-02",
-          60.87
-        ],
-        [
-          "2024-06-09",
-          55.3
-        ],
-        [
-          "2024-06-16",
-          55.29
-        ],
-        [
-          "2024-06-23",
-          54.79
-        ],
-        [
-          "2024-06-30",
-          54.07
-        ],
-        [
-          "2024-07-07",
-          54.9
-        ],
-        [
-          "2024-07-14",
-          54.48
-        ],
-        [
-          "2024-07-21",
-          54.8
-        ],
-        [
-          "2024-07-28",
-          57.03
-        ],
-        [
-          "2024-08-04",
-          68.41
-        ],
-        [
-          "2024-08-11",
-          59.84
-        ],
-        [
-          "2024-08-18",
-          58.84
-        ],
-        [
-          "2024-08-25",
-          57.77
-        ],
-        [
-          "2024-09-01",
-          54.62
-        ],
-        [
-          "2024-09-08",
-          53.42
-        ],
-        [
-          "2024-09-15",
-          53.31
-        ],
-        [
-          "2024-09-22",
-          54.6
-        ],
-        [
-          "2024-09-29",
-          54.77
-        ],
-        [
-          "2024-10-06",
-          52.2
-        ],
-        [
-          "2024-10-13",
-          52.96
-        ],
-        [
-          "2024-10-20",
-          56.56
-        ],
-        [
-          "2024-10-27",
-          49.84
-        ],
-        [
-          "2024-11-03",
-          53.06
-        ],
-        [
-          "2024-11-10",
-          50.76
-        ],
-        [
-          "2024-11-17",
-          47.69
-        ],
-        [
-          "2024-11-24",
-          35.18
-        ],
-        [
-          "2024-12-01",
-          45.57
-        ],
-        [
-          "2024-12-08",
-          43.82
-        ],
-        [
-          "2024-12-15",
-          45.13
-        ],
-        [
-          "2024-12-22",
-          41.61
-        ],
-        [
-          "2024-12-29",
-          43.69
-        ],
-        [
-          "2025-01-05",
-          44.52
-        ],
-        [
-          "2025-01-12",
-          39.54
-        ],
-        [
-          "2025-01-19",
-          43.65
-        ],
-        [
-          "2025-01-26",
-          42.85
-        ],
-        [
-          "2025-02-02",
-          40.45
-        ],
-        [
-          "2025-02-09",
-          41.93
-        ],
-        [
-          "2025-02-16",
-          38.41
-        ],
-        [
-          "2025-02-23",
-          36.38
-        ],
-        [
-          "2025-03-02",
-          35.29
-        ],
-        [
-          "2025-03-09",
-          40.53
-        ],
-        [
-          "2025-03-16",
-          42.46
-        ],
-        [
-          "2025-03-23",
-          45.09
-        ],
-        [
-          "2025-03-30",
-          47.28
-        ],
-        [
-          "2025-04-06",
-          46.59
-        ],
-        [
-          "2025-04-13",
-          45.8
-        ],
-        [
-          "2025-04-20",
-          49.56
-        ],
-        [
-          "2025-04-27",
-          49.57
-        ],
-        [
-          "2025-05-04",
-          49.1
-        ],
-        [
-          "2025-05-11",
-          44.84
-        ],
-        [
-          "2025-05-18",
-          49.61
-        ],
-        [
-          "2025-05-25",
-          47.52
-        ],
-        [
-          "2025-06-01",
+          "2023-08-27",
           47.02
         ],
         [
-          "2025-06-08",
-          47.93
+          "2023-09-03",
+          44.35
         ],
         [
-          "2025-06-15",
-          46.68
+          "2023-09-10",
+          44.79
         ],
         [
-          "2025-06-22",
-          44.9
+          "2023-09-17",
+          45.49
         ],
         [
-          "2025-06-29",
-          47.91
+          "2023-09-24",
+          45.12
         ],
         [
-          "2025-07-06",
-          47.56
+          "2023-10-01",
+          43.57
         ],
         [
-          "2025-07-13",
-          47.39
+          "2023-10-08",
+          43.34
         ],
         [
-          "2025-07-20",
-          47.13
+          "2023-10-15",
+          42.22
         ],
         [
-          "2025-07-27",
-          44.3
+          "2023-10-22",
+          41.1
         ],
         [
-          "2025-08-03",
-          43.0
+          "2023-10-29",
+          41.11
         ],
         [
-          "2025-08-10",
-          42.84
+          "2023-11-05",
+          41.16
         ],
         [
-          "2025-08-17",
-          42.06
+          "2023-11-12",
+          40.89
         ],
         [
-          "2025-08-24",
-          43.38
+          "2023-11-19",
+          39.85
         ],
         [
-          "2025-08-31",
-          41.43
+          "2023-11-26",
+          39.2
         ],
         [
-          "2025-09-07",
-          40.98
+          "2023-12-03",
+          45.96
         ],
         [
-          "2025-09-14",
-          44.99
+          "2023-12-10",
+          60.84
         ],
         [
-          "2025-09-21",
-          47.55
+          "2023-12-17",
+          56.31
         ],
         [
-          "2025-09-28",
-          47.67
+          "2023-12-24",
+          55.27
         ],
         [
-          "2025-10-05",
-          49.68
+          "2023-12-31",
+          56.23
         ],
         [
-          "2025-10-12",
-          50.2
+          "2024-01-07",
+          62.59
         ],
         [
-          "2025-10-19",
-          50.4
+          "2024-01-14",
+          61.95
         ],
         [
-          "2025-10-26",
-          51.19
+          "2024-01-21",
+          56.49
         ],
         [
-          "2025-11-02",
-          53.47
+          "2024-01-28",
+          57.09
         ],
         [
-          "2025-11-09",
-          52.08
+          "2024-02-04",
+          56.57
         ],
         [
-          "2025-11-16",
-          55.51
+          "2024-02-11",
+          56.71
         ],
         [
-          "2025-11-23",
-          52.85
+          "2024-02-18",
+          57.08
         ],
         [
-          "2025-11-30",
-          53.92
+          "2024-02-25",
+          58.17
         ],
         [
-          "2025-12-07",
-          53.07
+          "2024-03-03",
+          57.66
         ],
         [
-          "2025-12-14",
+          "2024-03-10",
+          57.51
+        ],
+        [
+          "2024-03-17",
+          56.23
+        ],
+        [
+          "2024-03-24",
+          54.61
+        ],
+        [
+          "2024-03-31",
+          55.2
+        ],
+        [
+          "2024-04-07",
+          58.95
+        ],
+        [
+          "2024-04-14",
+          57.47
+        ],
+        [
+          "2024-04-21",
+          55.95
+        ],
+        [
+          "2024-04-28",
+          57.15
+        ],
+        [
+          "2024-05-05",
+          57.08
+        ],
+        [
+          "2024-05-12",
+          53.26
+        ],
+        [
+          "2024-05-19",
+          55.66
+        ],
+        [
+          "2024-05-26",
+          59.5
+        ],
+        [
+          "2024-06-02",
+          60.37
+        ],
+        [
+          "2024-06-09",
+          54.85
+        ],
+        [
+          "2024-06-16",
           54.83
         ],
         [
-          "2025-12-21",
-          53.58
+          "2024-06-23",
+          54.34
         ],
         [
-          "2025-12-28",
-          55.04
+          "2024-06-30",
+          53.63
         ],
         [
-          "2026-01-04",
-          57.35
+          "2024-07-07",
+          54.45
         ],
         [
-          "2026-01-11",
-          52.08
+          "2024-07-14",
+          54.03
         ],
         [
-          "2026-01-18",
+          "2024-07-21",
+          54.34
+        ],
+        [
+          "2024-07-28",
+          56.56
+        ],
+        [
+          "2024-08-04",
+          67.84
+        ],
+        [
+          "2024-08-11",
+          59.35
+        ],
+        [
+          "2024-08-18",
+          58.35
+        ],
+        [
+          "2024-08-25",
+          57.3
+        ],
+        [
+          "2024-09-01",
+          54.17
+        ],
+        [
+          "2024-09-08",
+          52.98
+        ],
+        [
+          "2024-09-15",
+          52.87
+        ],
+        [
+          "2024-09-22",
+          54.15
+        ],
+        [
+          "2024-09-29",
+          54.32
+        ],
+        [
+          "2024-10-06",
+          51.76
+        ],
+        [
+          "2024-10-13",
+          52.52
+        ],
+        [
+          "2024-10-20",
+          56.1
+        ],
+        [
+          "2024-10-27",
+          49.43
+        ],
+        [
+          "2024-11-03",
+          52.63
+        ],
+        [
+          "2024-11-10",
+          50.34
+        ],
+        [
+          "2024-11-17",
+          47.3
+        ],
+        [
+          "2024-11-24",
+          34.89
+        ],
+        [
+          "2024-12-01",
+          45.19
+        ],
+        [
+          "2024-12-08",
+          43.46
+        ],
+        [
+          "2024-12-15",
+          44.76
+        ],
+        [
+          "2024-12-22",
+          41.27
+        ],
+        [
+          "2024-12-29",
+          43.33
+        ],
+        [
+          "2025-01-05",
+          44.16
+        ],
+        [
+          "2025-01-12",
+          39.21
+        ],
+        [
+          "2025-01-19",
+          43.29
+        ],
+        [
+          "2025-01-26",
+          42.5
+        ],
+        [
+          "2025-02-02",
+          40.11
+        ],
+        [
+          "2025-02-09",
+          41.58
+        ],
+        [
+          "2025-02-16",
+          38.09
+        ],
+        [
+          "2025-02-23",
+          36.08
+        ],
+        [
+          "2025-03-02",
+          35.0
+        ],
+        [
+          "2025-03-09",
+          40.2
+        ],
+        [
+          "2025-03-16",
+          42.11
+        ],
+        [
+          "2025-03-23",
+          44.72
+        ],
+        [
+          "2025-03-30",
+          46.89
+        ],
+        [
+          "2025-04-06",
+          46.21
+        ],
+        [
+          "2025-04-13",
+          45.42
+        ],
+        [
+          "2025-04-20",
+          49.15
+        ],
+        [
+          "2025-04-27",
+          49.16
+        ],
+        [
+          "2025-05-04",
+          48.7
+        ],
+        [
+          "2025-05-11",
+          44.47
+        ],
+        [
+          "2025-05-18",
+          49.2
+        ],
+        [
+          "2025-05-25",
+          47.13
+        ],
+        [
+          "2025-06-01",
+          46.63
+        ],
+        [
+          "2025-06-08",
+          47.54
+        ],
+        [
+          "2025-06-15",
+          46.29
+        ],
+        [
+          "2025-06-22",
+          44.53
+        ],
+        [
+          "2025-06-29",
+          47.51
+        ],
+        [
+          "2025-07-06",
+          47.17
+        ],
+        [
+          "2025-07-13",
+          47.0
+        ],
+        [
+          "2025-07-20",
+          46.74
+        ],
+        [
+          "2025-07-27",
+          43.94
+        ],
+        [
+          "2025-08-03",
+          42.64
+        ],
+        [
+          "2025-08-10",
+          42.48
+        ],
+        [
+          "2025-08-17",
+          41.71
+        ],
+        [
+          "2025-08-24",
+          43.02
+        ],
+        [
+          "2025-08-31",
+          41.09
+        ],
+        [
+          "2025-09-07",
+          40.65
+        ],
+        [
+          "2025-09-14",
+          44.62
+        ],
+        [
+          "2025-09-21",
+          47.16
+        ],
+        [
+          "2025-09-28",
+          47.27
+        ],
+        [
+          "2025-10-05",
           49.27
         ],
         [
+          "2025-10-12",
+          49.78
+        ],
+        [
+          "2025-10-19",
+          49.99
+        ],
+        [
+          "2025-10-26",
+          50.77
+        ],
+        [
+          "2025-11-02",
+          53.03
+        ],
+        [
+          "2025-11-09",
+          51.65
+        ],
+        [
+          "2025-11-16",
+          55.05
+        ],
+        [
+          "2025-11-23",
+          52.41
+        ],
+        [
+          "2025-11-30",
+          53.47
+        ],
+        [
+          "2025-12-07",
+          52.63
+        ],
+        [
+          "2025-12-14",
+          54.38
+        ],
+        [
+          "2025-12-21",
+          53.14
+        ],
+        [
+          "2025-12-28",
+          54.59
+        ],
+        [
+          "2026-01-04",
+          56.88
+        ],
+        [
+          "2026-01-11",
+          51.65
+        ],
+        [
+          "2026-01-18",
+          48.86
+        ],
+        [
           "2026-01-25",
-          44.06
+          43.7
         ],
         [
           "2026-02-01",
-          48.51
+          48.11
         ],
         [
           "2026-02-08",
-          55.17
+          54.72
         ],
         [
           "2026-02-15",
-          53.56
+          53.12
         ],
         [
           "2026-02-22",
-          54.11
+          53.67
         ],
         [
           "2026-03-01",
-          54.84
+          54.39
         ],
         [
           "2026-03-08",
-          53.81
+          53.36
         ],
         [
           "2026-03-15",
-          53.8
+          53.35
         ],
         [
           "2026-03-22",
-          54.75
+          54.3
         ],
         [
           "2026-03-29",
-          51.83
+          51.4
         ],
         [
           "2026-04-05",
-          51.05
+          50.63
         ],
         [
           "2026-04-12",
-          62.78
+          62.26
         ],
         [
           "2026-04-19",
-          68.3
+          67.74
         ],
         [
           "2026-04-26",
-          76.55
+          75.92
         ],
         [
           "2026-05-03",
-          72.77
+          72.17
         ],
         [
           "2026-05-10",
-          73.39
+          72.78
         ],
         [
           "2026-05-17",
-          70.67
+          70.09
         ],
         [
           "2026-05-24",
-          74.16
+          73.55
         ],
         [
           "2026-05-31",
-          82.04
+          81.37
         ],
         [
           "2026-06-07",
-          85.61
+          84.9
         ],
         [
           "2026-06-14",
-          80.76
+          80.09
         ],
         [
           "2026-06-21",
-          81.72
+          81.05
         ],
         [
           "2026-06-28",
-          81.75
+          81.07
         ],
         [
           "2026-07-05",
-          85.05
+          84.35
         ],
         [
           "2026-07-12",
-          89.67
+          88.93
         ],
         [
           "2026-07-19",
-          93.39
+          92.62
         ],
         [
           "2026-07-26",
-          92.29
+          91.52
         ],
         [
           "2026-08-02",
-          89.21
+          88.47
         ],
         [
           "2026-08-09",
-          88.38
+          87.65
         ],
         [
           "2026-08-16",
-          87.61
+          86.89
         ],
         [
           "2026-08-23",
-          83.59
+          82.9
         ],
         [
           "2026-08-30",
-          85.74
+          85.03
         ],
         [
           "2026-09-06",
-          76.42
+          75.79
         ],
         [
           "2026-09-13",
-          74.44
+          73.82
         ],
         [
           "2026-09-20",
-          77.86
+          77.22
         ],
         [
           "2026-09-27",
-          72.57
+          71.97
         ],
         [
           "2026-10-04",
-          71.91
+          71.32
         ],
         [
           "2026-10-11",
-          68.42
+          67.85
         ],
         [
           "2026-10-18",
-          74.05
+          73.44
         ],
         [
           "2026-10-25",
-          66.14
+          65.6
         ],
         [
           "2026-11-01",
-          73.16
+          72.56
         ],
         [
-          "2026-11-05",
-          78.76
+          "2026-11-08",
+          78.36
+        ],
+        [
+          "2026-11-15",
+          77.34
+        ],
+        [
+          "2026-11-22",
+          80.21
+        ],
+        [
+          "2026-11-29",
+          71.89
+        ],
+        [
+          "2026-12-06",
+          72.75
+        ],
+        [
+          "2026-12-13",
+          71.19
+        ],
+        [
+          "2026-12-15",
+          72.07
         ]
       ]
     }
