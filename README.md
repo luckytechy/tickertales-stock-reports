@@ -8,14 +8,19 @@ reads them from there and shows them on the matching company card.
 
 ## How it runs
 
-**Nightly (automatic)** - `.github/workflows/nightly.yml`, 01:11 IST.
+**Every 6 hours (automatic)** - `.github/workflows/nightly.yml`.
 1. Refreshes any published report whose company announced quarterly results
    3+ days ago (results dates come from Yahoo's earnings calendar; if none is
    found, a report older than 100 days is refreshed anyway).
 2. Fills the remaining slots with the next companies in `queue/nifty100.json`.
-3. Tells tickertales.in to refresh, so new reports show straight away.
+3. If fewer than 5 reports have been made that day (IST), refreshes the oldest
+   ones to reach 5. All 100 get a turn about every 20 days.
+4. Tells tickertales.in to refresh, so new reports show straight away.
 
-Stocks per night: repo variable `STOCKS_PER_NIGHT` (Settings -> Secrets and
+Reports per day when there are no results: repo variable `DAILY_REFRESH`
+(default 5, 0 turns it off). Each report costs roughly $0.13-0.22 of tokens.
+
+Most stocks per run: repo variable `STOCKS_PER_NIGHT` (Settings -> Secrets and
 variables -> Actions -> Variables). Default 3. Raise it during results season.
 
 **On demand** - Actions -> *Generate Stock Report* -> enter a ticker. The peer
@@ -28,7 +33,7 @@ published for that stock - it is retried the next night.
 
 ```
 queue/nifty100.json        build order + comparison peer for each company
-scripts/plan_nightly.py    picks tonight's stocks (refreshes first, then new)
+scripts/plan_nightly.py    picks tonight's stocks (results first, then new, then oldest)
 scripts/run_report.sh      fetch data -> write analysis -> export JSON
 scripts/fetch_data.py      market data and charts (deterministic)
 scripts/write_analysis.py  the written sections, via Claude
