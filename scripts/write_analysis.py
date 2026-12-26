@@ -216,7 +216,7 @@ class OverBudget(RuntimeError):
     pass
 
 
-def via_claude_code(token, prompt):
+def via_claude_code(token, prompt, system=SYSTEM, model=CLI_MODEL, max_usd=MAX_REPORT_USD):
     """Use the Claude Code CLI, signed in with a Claude Code OAuth token
     (made by `claude setup-token`). This is the supported way to use a
     Claude subscription inside GitHub Actions.
@@ -229,11 +229,11 @@ def via_claude_code(token, prompt):
     env.pop("ANTHROPIC_API_KEY", None)          # else the CLI treats it as an API key
     env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     cmd = ["claude", "-p", "--output-format", "json",
-           "--model", CLI_MODEL,
-           "--append-system-prompt", SYSTEM,
+           "--model", model,
+           "--append-system-prompt", system,
            "--allowedTools", "WebSearch", "WebFetch",
            "--max-turns", "40",
-           "--max-budget-usd", f"{MAX_REPORT_USD:.2f}"]
+           "--max-budget-usd", f"{max_usd:.2f}"]
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
                        env=env, timeout=1200)
     try:
@@ -257,8 +257,8 @@ def via_claude_code(token, prompt):
                   "api_equivalent_usd": out.get("total_cost_usd")})
 
     cost = out.get("total_cost_usd") or 0
-    if "budget" in str(out.get("subtype", "")).lower() or (out.get("is_error") and cost >= MAX_REPORT_USD * 0.95):
-        raise OverBudget(f"stopped at ${cost:.2f} - over the ${MAX_REPORT_USD:.2f} cap")
+    if "budget" in str(out.get("subtype", "")).lower() or (out.get("is_error") and cost >= max_usd * 0.95):
+        raise OverBudget(f"stopped at ${cost:.2f} - over the ${max_usd:.2f} cap")
     if out.get("is_error") or r.returncode != 0:
         raise RuntimeError(f"claude CLI error: {str(out.get('result') or r.stderr)[:600]}")
     return out.get("result", "")
