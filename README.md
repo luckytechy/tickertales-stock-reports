@@ -29,6 +29,14 @@ defaults to the one in the queue file.
 If Claude can't write the analysis (usage limit, outage), nothing is
 published for that stock - it is retried the next night.
 
+## Weekly Edutale
+
+`.github/workflows/edutale.yml` writes one investor explainer every Sunday
+(06:47 IST), has a second Claude run fact-check it, and adds it to
+[tickertales.in/education](https://www.tickertales.in/education). Later runs on
+Sunday and Monday retry if it failed. Topics come from `queue/edutales.json`, top
+to bottom. To write one now: Actions -> *Weekly Edutale* -> tick *force*.
+
 ## Files
 
 ```
