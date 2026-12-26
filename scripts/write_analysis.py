@@ -20,6 +20,10 @@ import re
 import sys
 
 MODEL = "claude-sonnet-4-6"
+# Pinned on purpose: without it the CLI uses its newest default. On 2026-12-26
+# that moved to Sonnet 5.6, which took ~35 turns and ~$0.62 a report against
+# ~7 turns and ~$0.16 on 5.5. Compare logs/usage.csv before changing it.
+CLI_MODEL = os.environ.get("REPORT_MODEL") or "claude-sonnet-5-5"
 
 SYSTEM = """You write fundamental stock analysis for Ticker Tales, an Indian \
 markets publication. Plain English, no jargon, no hype.
@@ -225,6 +229,7 @@ def via_claude_code(token, prompt):
     env.pop("ANTHROPIC_API_KEY", None)          # else the CLI treats it as an API key
     env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     cmd = ["claude", "-p", "--output-format", "json",
+           "--model", CLI_MODEL,
            "--append-system-prompt", SYSTEM,
            "--allowedTools", "WebSearch", "WebFetch",
            "--max-turns", "40",
