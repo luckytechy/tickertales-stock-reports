@@ -1,8 +1,9 @@
 name: Nightly StockSense
 
 # Every 6 hours: refresh any report whose company announced results
-# 3+ days ago, then add the next companies from queue/nifty100.json.
-# How many per run: repo variable STOCKS_PER_NIGHT (default 3).
+# 3+ days ago, then add the next companies from queue/nifty100.json, then
+# refresh the oldest reports until DAILY_REFRESH (default 5) are made that day.
+# Most per run: repo variable STOCKS_PER_NIGHT (default 3).
 
 on:
   schedule:
@@ -60,7 +61,9 @@ jobs:
         env:
           MAX: ${{ inputs.max || vars.STOCKS_PER_NIGHT || '3' }}
           REFRESH_BEFORE: ${{ inputs.refresh_before || vars.REFRESH_BEFORE }}
+          DAILY_REFRESH: ${{ vars.DAILY_REFRESH || '5' }}
         run: |
+          python -m unittest discover -s scripts
           python scripts/plan_nightly.py --max "$MAX" > plan.txt
           echo "Tonight:"; cat plan.txt
           echo "### Tonight" >> "$GITHUB_STEP_SUMMARY"

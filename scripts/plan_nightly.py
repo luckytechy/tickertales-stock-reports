@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pick tonight's StockSense work: refreshes first, then new companies.
+"""Pick this run's StockSense work: results first, then new, then the oldest.
 
 Prints one line per stock:  TICKER PEER REASON   (PEER is '-' when none)
 
@@ -8,6 +8,10 @@ Prints one line per stock:  TICKER PEER REASON   (PEER is '-' when none)
    report was made before those results. If no results date can be found, a
    report older than STALE_DAYS is refreshed anyway as a safety net.
 2. New - the next companies in queue/nifty100.json without a report yet.
+3. Oldest - if fewer than DAILY_REFRESH reports have been made today (IST), the
+   oldest ones are refreshed to reach that number, so prices and numbers never
+   sit still between results. The limit is per day, not per run, because the
+   workflow runs several times a day and every report costs tokens.
 
 REFRESH_BEFORE (env, YYYY-MM-DD, IST): when set, every published report made
 before that date is also due, oldest first. Used to re-run the whole set in
@@ -22,6 +26,8 @@ DATA = "docs/data"
 QUEUE = "queue/nifty100.json"
 DEFERRED = "logs/deferred.json"
 DEFER_DAYS = 7
+DAILY_REFRESH = 5
+IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def parse_dt(s):
@@ -45,6 +51,29 @@ def last_results_date(ticker, now):
     except Exception as e:
         print(f"  ! no results date for {ticker}: {e}", file=sys.stderr)
         return None
+
+
+def pick_oldest(published, results, now, daily, skip=(), planned=0):
+    """Oldest reports to refresh so that `daily` reports are made today (IST).
+
+    published: {ticker: when its report was made}; results: {ticker: last results
+    date or None}; planned: reports this run is already making. A company still
+    inside RESULTS_LAG_DAYS is left alone: refreshing it now, before the full
+    numbers are out, would stop its proper after-results refresh.
+    """
+    today = now.astimezone(IST).date()
+    made_today = sum(1 for d in published.values() if d and d.astimezone(IST).date() == today)
+    room = max(0, daily - made_today - planned)
+
+    def eligible(t):
+        made, rd = published[t], results.get(t)
+        if t in skip or (made and made.astimezone(IST).date() == today):
+            return False
+        return not (rd and now < rd + timedelta(days=RESULTS_LAG_DAYS))
+
+    epoch = datetime.min.replace(tzinfo=timezone.utc)
+    order = sorted((t for t in published if eligible(t)), key=lambda t: (published[t] or epoch, t))
+    return order[:room]
 
 
 def main():
@@ -76,15 +105,16 @@ def main():
     rb = (os.environ.get("REFRESH_BEFORE") or "").strip()
     refresh_before = parse_dt(rb + "T00:00:00+05:30") if rb else None
 
-    due = []
+    due, results, resting_now = [], {}, set()
     for t, made in published.items():
         if resting(t):
+            resting_now.add(t)
             print(f"  {t}: over the spending cap recently - skipped until {DEFER_DAYS} days pass", file=sys.stderr)
             continue
         if refresh_before and made and made < refresh_before:
             due.append((made, t, f"refresh-before-{rb}"))
             continue
-        rd = last_results_date(t, now)
+        rd = results[t] = last_results_date(t, now)
         if rd and made and made < rd and now >= rd + timedelta(days=RESULTS_LAG_DAYS):
             due.append((rd, t, f"refresh-after-results-{rd.date()}"))
         elif not rd and made and now - made > timedelta(days=STALE_DAYS):
@@ -100,6 +130,12 @@ def main():
         if c["ticker"] not in published and c["ticker"] not in dict(plan) and not resting(c["ticker"]):
             plan.append((c["ticker"], "new"))
     plan = plan[: a.max]
+
+    daily = int(os.environ.get("DAILY_REFRESH") or DAILY_REFRESH)
+    in_queue = {t: d for t, d in published.items() if t in peers}
+    skip = resting_now | {t for t, _ in plan} | {t for _, t, _ in due}
+    oldest = pick_oldest(in_queue, results, now, daily, skip, len(plan))
+    plan += [(t, "refresh-oldest") for t in oldest[: a.max - len(plan)]]
 
     if len(due) > a.max:
         print(f"::warning::{len(due)} reports are due a refresh but only {a.max} run per night - "
