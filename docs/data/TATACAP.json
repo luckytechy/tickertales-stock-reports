@@ -2,43 +2,43 @@
   "schema_version": 1,
   "ticker": "TATACAP",
   "slug": "tatacap",
-  "generated_at": "2026-12-10T03:46:19+00:00",
-  "data_as_of": "2026-12-10",
+  "generated_at": "2027-01-01T20:20:30+00:00",
+  "data_as_of": "2026-12-31",
   "has_narrative": true,
   "facts": {
     "ticker": "TATACAP",
-    "last_close": 340.45,
-    "last_date": "2026-12-10",
+    "last_close": 343.85,
+    "last_date": "2026-12-31",
     "listed_from": "2025-10-13",
-    "years_listed": 1.16,
+    "years_listed": 1.22,
     "short_history_mode": true,
     "peak": 382.7,
     "peak_date": "2026-08-06",
-    "drawdown_from_peak_pct": -11.0,
+    "drawdown_from_peak_pct": -10.2,
     "low_52w": 297.3,
     "high_52w": 382.7,
     "at_52w_low": false,
     "at_52w_high": false,
     "returns_pct": {
       "3M": {
-        "stock": -6.25,
-        "nifty": 10.28,
-        "peer": 4.54
+        "stock": 7.69,
+        "nifty": 12.88,
+        "peer": 16.43
       },
       "6M": {
-        "stock": 6.12,
-        "nifty": 11.78,
-        "peer": 26.08
+        "stock": -3.33,
+        "nifty": 4.69,
+        "peer": 8.42
       },
       "1Y": {
-        "stock": 4.94,
-        "nifty": 0.52,
-        "peer": 8.64
+        "stock": 0.75,
+        "nifty": -3.14,
+        "peer": 12.57
       },
       "ALL": {
-        "stock": 3.18,
-        "nifty": 2.63,
-        "peer": 5.87
+        "stock": 4.21,
+        "nifty": 0.33,
+        "peer": 7.15
       }
     },
     "dividend_ttm": 0.57,
@@ -54,103 +54,67 @@
     "peer": "BAJFINANCE",
     "peer_dropped_from_chart": false,
     "rebased_end_values": {
-      "Stock": 103.2,
-      "Nifty": 102.6,
-      "Peer": 105.9
+      "Stock": 104.2,
+      "Nifty": 100.3,
+      "Peer": 107.2
     }
   },
   "analysis": {
-    "one_liner": "Tata Capital is Tata Sons' diversified non-bank lender, offering retail, SME, corporate and housing loans alongside a motor-finance book acquired from Tata Motors in 2025.",
+    "one_liner": "Tata Capital is the Tata group's main non-bank lender (NBFC). It makes consumer, SME, corporate and housing loans, and also runs wealth and other financial services. Its loan book is about \u20b93.08 lakh crore.",
     "tags": [
-      "P/E ~23x",
-      "P/B ~3x",
-      "Listed Oct 2025 - no long track record",
-      "AUM >\u20b93 lakh cr, +26% YoY",
-      "0% promoter pledge"
+      "Listed Oct 2025",
+      "P/B ~2.9-3.5x",
+      "Tata Sons ~85% promoter",
+      "PAT +51% YoY (Q2)",
+      "Lagging Nifty and peer, 3M/6M"
     ],
-    "whats_happening": "Q2 FY27 (September 2026 quarter) results, approved by the board on Oct 27, 2026, showed consolidated PAT up 51% YoY to \u20b91,660 crore and AUM crossing \u20b93 lakh crore (+26% YoY). Since then, RBI (Dec 1, 2026 letter) cleared Tata Capital's roughly 88.6% stake purchase in Yogakshemam Loans, and S&P affirmed a 'BBB' rating on its $3 billion note programme. Q3 FY27 results are due by mid-February 2027 (45-day filing deadline); the exact date is not yet announced - check NSE/BSE filings.",
-    "plain_terms": "Tata Capital lends money to individuals, small businesses and companies, earning the spread between its borrowing cost and lending rate - the same basic model as a bank. It has barely over a year of trading history (IPO'd October 2025 at \u20b9326), so there is no multi-year record to judge it by yet. The tension: headline profit growth of 51% looks striking, but the Motor Finance business bought from Tata Motors is actually growing slower than management first expected, while the rest of the lending book excluding Motor Finance is growing AUM faster (32% YoY) than the consolidated 26% - so the 'exciting' number and the 'disappointing' number are both inside the same results.",
-    "quarters": "In the quarter ended September 2026 (Q2 FY27), consolidated PAT rose 51% YoY and 7% QoQ to \u20b91,660 crore on AUM of \u20b93,08,030 crore (+26% YoY, +6% QoQ); excluding Motor Finance, AUM grew faster at +32% YoY. Cost-to-income improved to 35.3% from 39.7% a year earlier and credit cost fell to 0.9% from 1.3%. One source attributed to a company filing cited a higher net profit of \u20b91,831.88 crore on total income of \u20b99,356.11 crore - this is an outlier against the \u20b91,660 crore figure repeated across most independent reports, and is flagged rather than averaged in. Management said Motor Finance growth is running 2-3 quarters behind its original plan and now expects that book's AUM share to settle at just 7-8%, while holding FY27 overall AUM growth guidance at 23-25%.",
-    "performance_read": "Trading history runs only about 14 months (listed Oct 13, 2025), so there is no multi-year return record to assess - that absence should be stated plainly rather than filled in. Since listing, the stock is up roughly 3% versus the Nifty's 2.63% but behind peer Bajaj Finance's 5.87% over the same window. It is down 11% from its August 2026 peak of \u20b9382.7, and has lagged both the Nifty and Bajaj Finance over the last 3 months (-6.25%) and 6 months (+6.12%); only the 1-year window (+4.94% vs Nifty's +0.52%) shows outperformance. No splits or demergers are on record, so none of this is a corporate-action distortion.",
-    "valuation_read": "At \u20b9340.45, the stock trades near 23x trailing earnings and about 3x book value against an ROE of roughly 12.4%. That P/B-to-ROE combination is rich for an NBFC - a mid-teens ROE lender more typically trades closer to 1.5-2x book - so the premium here reflects Tata parentage, scale (AUM past \u20b93 lakh crore) and the market pricing in continued 23-25% AUM growth, not a cheap starting point. Whether that premium is earned depends on Motor Finance actually delivering the growth management now expects, rather than more quarters of running behind plan.",
-    "growth_read": "Growth is volume-led at the AUM level (+26% YoY consolidated, +32% YoY excluding Motor Finance), but part of the 51% YoY PAT jump comes from falling credit costs (0.9% vs 1.3%) and a better cost-to-income ratio (35.3% vs 39.7%) layered on top of that volume growth - so the profit growth is a mix of volume and margin/efficiency gains, not volume alone. Retail and SME make up 85.4% of net AUM, a relatively granular mix rather than a commodity-like corporate book.",
-    "health_read": "Asset quality is improving - gross NPA at 1.9% (down from 2.2% a year ago) and net NPA at 0.8% (down from 1.1%) - and capital adequacy is comfortable at 17.3% CRAR with 14.7% Tier-1, well above regulatory minimums. As a lender, carrying debt is the business model itself rather than a red flag; the risk to watch is underwriting discipline in the newly integrated Motor Finance book, which is business risk, not balance-sheet risk. Whether reported profit is converting to operating cash flow was not verified in this research - check on Screener before treating the PAT trend as confirmed cash generation.",
-    "ownership_read": "Promoters held 85.41% as of September 2026 - Tata Sons (78.80%), TMF Holdings (4.39%), Tata Investment Corp (1.95%), Tata Motors (0.10%) and Tata Chemicals (0.08%) - with 0% of that stake pledged, so there is no promoter-leverage risk. Institutional ownership is modest (FII 3.10%, DII 3.88%) and public float is thin at 4.42%, typical of a recently listed, promoter-heavy stock. No marquee individual investor appears in the available shareholding data.",
+    "whats_happening": "Tata Capital reported Q2 FY27 (September 2026 quarter) on 27 October 2026. Its loan book grew 26% year on year to \u20b93,08,030 crore. The Q3 results date is Not verified - check on Screener. Brokerages updated targets after Q2, and Motilal Oswal raised its target again on 3 December 2026. The company's last dividend was a small \u20b90.57 per share (record date around 27 July 2026).",
+    "plain_terms": "Tata Capital lends money and its profits are growing quickly. The Q2 profit was about 51% higher than a year earlier, and the loan book grew 26%. The shares have barely moved since the October 2025 listing, up about 4% against 0.3% for the Nifty. The market already pays roughly 3x book value for the stock, so the fast growth looks priced in. The stock has also trailed its peer Bajaj Finance over 3 months, 6 months and 1 year. The open question is whether returns on equity can rise from about 10-13% today to the 15%+ that brokerages forecast.",
+    "quarters": "Q2 FY27 (quarter to 30 September 2026). Consolidated profit after tax was about \u20b91,660 crore, up 51% year on year and about 7% on the previous quarter. One outlet reported \u20b91,832 crore (+64%). I treated that as the outlier, possibly a different profit definition, because the \u20b91,660 crore figure matches the company release and several outlets. Revenue was about \u20b99,342 crore (+21%). Net interest income was \u20b93,696 crore (+23%). Pre-provision operating profit was \u20b93,025 crore (+33%). Loan-loss provisions fell 17% to \u20b9645 crore. The cost-to-income ratio improved to about 35.3%. Half-year profit figures differ by source (\u20b93,207 crore vs \u20b93,460 crore), so I have not relied on either. From secondary call summaries, management said it was confident of sustaining net interest margin improvement in Q3 FY27. It also said it plans to raise capital, including Tier 1 capital. I did not find the full call transcript. The year-ago figures may not be fully comparable because of group restructuring (for example the Tata Motors Finance merger), which is Not verified - check on Screener.",
+    "performance_read": "Long-horizon evidence does not exist yet. The stock has been listed only about 1.2 years, since 13 October 2025. Since listing it is up about 4.2% (Nifty +0.3%, Bajaj Finance +7.2%). Over 1 year it is +0.75%. Over 6 months it is -3.3% against the Nifty's +4.7%. It is 10.2% below its August 2026 peak of \u20b9382.7. There have been no splits or demergers, so the price history needs no adjustment. The dividend yield is only about 0.17%. A year of history says little about how the stock behaves through a full credit cycle.",
+    "valuation_read": "Why it may look expensive: P/B is roughly 2.8-3.5x depending on source and date. Valuation Research shows 2.92x on 21 December 2026, Screener about 3.47x, and a Business Standard brokerage note about 2.8x FY27 estimates. These figures conflict, so I have not averaged them. Trailing ROE is only about 10-13% (Screener shows 9.6%). Whether it is cheap: a premium only makes sense if ROE rises towards the 15-17% that brokerages forecast for FY28-29. That is a forecast, not a result. The P/E is Not verified - check on Screener.",
+    "growth_read": "Growth is volume-led first. The loan book grew 26% and net interest income 23%. It is also margin and efficiency-led: the cost-to-income ratio has improved and provisions fell 17%. That mix is more durable than margin gains alone. A lender's growth still depends on funding costs and credit quality, and Motilal Oswal flags rising funding costs as a near-term risk.",
+    "health_read": "For a lender, cash-flow conversion is not a useful test, so I did not use it. Financial risk is the real concern: as an NBFC it borrows heavily, and management plans to raise capital in coming quarters. Borrowing costs and asset quality matter more than business demand. The latest provisions fell, which is a good sign. Gross and net NPA levels and the debt-to-equity ratio are Not verified - check on Screener.",
+    "ownership_read": "Promoters hold about 85.4% (March and June 2026 filings), mainly Tata Sons, which holds roughly 79%. Sources differ slightly on the Tata Sons figure, so treat that number as approximate. Promoter pledging was not found and is Not verified. With a high promoter stake, the free float is small. I did not verify the current institutional or famous-investor holders, so no claim is made either way. The latest shareholding pattern should be checked on Screener or the exchange filing.",
     "strengths": [
-      "Consolidated AUM crossed \u20b93,08,030 crore in Q2 FY27, up 26% YoY (32% YoY excluding Motor Finance)",
-      "Gross NPA improved to 1.9% and net NPA to 0.8%, both down from a year ago",
-      "Capital adequacy comfortable at 17.3% CRAR, Tier-1 at 14.7%, with zero promoter pledging",
-      "Cost-to-income improved to 35.3% from 39.7% a year earlier"
+      "Q2 FY27 profit after tax of about \u20b91,660 crore, up 51% year on year",
+      "Loan book of \u20b93.08 lakh crore, up 26% year on year",
+      "Loan-loss provisions down 17% to \u20b9645 crore while pre-provision profit rose 33%",
+      "Cost-to-income ratio improved to about 35.3%; Tata Sons holds most of the roughly 85% promoter stake"
     ],
     "watchpoints": [
-      "Motor Finance book (from Tata Motors, acquired May 2025) growing 2-3 quarters behind plan; management now expects its AUM share to settle at just 7-8%",
-      "Stock down 11% from its August 2026 peak and trailing peer Bajaj Finance over 3M, 6M and since-listing windows",
-      "Valuation (~23x P/E, ~3x P/B) prices in continued 23-25% AUM growth; a guidance miss would pressure the multiple",
-      "Conflicting Q2 FY27 PAT figures in circulation (\u20b91,660 crore vs a single \u20b91,831.88 crore citation) - confirm the audited number before relying on either"
+      "Trailing ROE of about 10-13% against a P/B of about 3x; the price already assumes a rise in ROE",
+      "Returns trail the Nifty and Bajaj Finance over 3 months and 6 months; only about 1.2 years of price history",
+      "Funding costs are rising and a Tier 1 capital raise is planned, which could dilute or reshape returns",
+      "Profit and half-year figures differ between sources, and the year-ago base may not be comparable after group restructuring"
     ],
-    "one_thing": "Whether Motor Finance integration delivers the growth management now expects - likely visible in the Q3 FY27 results, due by mid-February 2027 - will show whether the 23-25% AUM growth guidance holds or needs another downgrade.",
+    "one_thing": "Whether annualised ROE moves from about 10-13% towards 15% over the next few quarters while asset quality holds.",
+    "brokerage_views": [
+      {
+        "broker": "Motilal Oswal",
+        "date": "2026-12-03",
+        "call": "Neutral",
+        "target": 380,
+        "prev_target": 340,
+        "note": "Expects a 32% profit CAGR to FY29 but says the valuation already reflects the medium-term growth.",
+        "source": "https://www.businesstoday.in/markets/stocks/story/tata-capital-mofsl-expects-32-net-profit-cagr-till-fy29-says-this-on-stock-rating-570924-2026-12-03"
+      },
+      {
+        "broker": "Nuvama",
+        "date": "2026-10-28",
+        "call": "Buy",
+        "target": 400,
+        "prev_target": 415,
+        "note": "Sees ROE of 15-18% over FY27-29 from margins, operating leverage and controlled provisions.",
+        "source": "https://www.businesstoday.in/markets/stocks/story/tata-capital-confident-of-meeting-fy28-guidance-brokerages-share-price-targets-post-q2-earnings-564139-2026-10-28"
+      }
+    ],
     "data_confidence": "Moderate",
-    "data_notes": "Q2 FY27 PAT, AUM, NPA, CRAR and cost-to-income figures cross-checked across multiple independent sources (Investing.com, Multibagg, Investywise, BusinessUpturn, ScanX, Elets BFSI), converging on PAT of \u20b91,660 crore; one source citing a company filing reported \u20b91,831.88 crore and is treated as the outlier pending confirmation on Tata Capital's own investor-relations PDF. Shareholding pattern, 0% promoter pledge, P/E (~23.3x), P/B (~2.95x) and ROE (~12.4%) are as reported by Trendlyne, AnandRathi and MoneyWorks4me as of late Nov/Sept 2026, not independently recomputed. IPO issue price (\u20b9326) and listing date (Oct 13, 2025) confirmed via Chittorgarh, CNBC and Business Standard. Operating cash flow conversion - not verified, check on Screener."
+    "data_notes": "Q2 FY27 figures are cross-checked across several outlets. The \u20b91,832 crore (+64%) profit figure is the outlier I set aside; the \u20b91,660 crore figure was used. Half-year profit and P/B figures conflict across sources and were not averaged. I saw only secondary call summaries. Not verified: P/E, ROCE, debt and NPA levels, pledging, institutional holders, and the Q3 results date. Only two brokerage calls were confirmed with date, target and link. Nomura and other calls were left out because I could not confirm their dates or links."
   },
   "charts": {
     "timeframes": {
       "3M": [
-        [
-          "2026-09-10",
-          363.15
-        ],
-        [
-          "2026-09-11",
-          362.9
-        ],
-        [
-          "2026-09-15",
-          353.35
-        ],
-        [
-          "2026-09-16",
-          343.5
-        ],
-        [
-          "2026-09-17",
-          343.65
-        ],
-        [
-          "2026-09-18",
-          351.35
-        ],
-        [
-          "2026-09-21",
-          343.7
-        ],
-        [
-          "2026-09-22",
-          341.1
-        ],
-        [
-          "2026-09-23",
-          350.05
-        ],
-        [
-          "2026-09-24",
-          336.25
-        ],
-        [
-          "2026-09-25",
-          339.15
-        ],
-        [
-          "2026-09-28",
-          328.1
-        ],
-        [
-          "2026-09-29",
-          331.35
-        ],
-        [
-          "2026-09-30",
-          327.95
-        ],
         [
           "2026-10-01",
           319.3
@@ -337,66 +301,66 @@
         ],
         [
           "2026-12-10",
+          339.2
+        ],
+        [
+          "2026-12-11",
+          338.1
+        ],
+        [
+          "2026-12-14",
+          337.7
+        ],
+        [
+          "2026-12-15",
+          338.05
+        ],
+        [
+          "2026-12-16",
+          336.5
+        ],
+        [
+          "2026-12-17",
           340.45
+        ],
+        [
+          "2026-12-18",
+          343.45
+        ],
+        [
+          "2026-12-21",
+          336.9
+        ],
+        [
+          "2026-12-22",
+          335.8
+        ],
+        [
+          "2026-12-23",
+          335.3
+        ],
+        [
+          "2026-12-24",
+          337.0
+        ],
+        [
+          "2026-12-28",
+          340.85
+        ],
+        [
+          "2026-12-29",
+          343.0
+        ],
+        [
+          "2026-12-30",
+          342.0
+        ],
+        [
+          "2026-12-31",
+          343.85
         ]
       ],
       "6M": [
-        [
-          "2026-06-11",
-          320.81
-        ],
-        [
-          "2026-06-12",
-          325.51
-        ],
-        [
-          "2026-06-15",
-          340.13
-        ],
-        [
-          "2026-06-16",
-          338.53
-        ],
-        [
-          "2026-06-17",
-          336.54
-        ],
-        [
-          "2026-06-18",
-          344.87
-        ],
-        [
-          "2026-06-19",
-          366.19
-        ],
-        [
-          "2026-06-22",
-          355.26
-        ],
-        [
-          "2026-06-23",
-          351.86
-        ],
-        [
-          "2026-06-24",
-          353.46
-        ],
-        [
-          "2026-06-25",
-          363.04
-        ],
-        [
-          "2026-06-29",
-          368.48
-        ],
-        [
-          "2026-06-30",
-          365.29
-        ],
-        [
-          "2026-07-01",
-          360.95
-        ],
         [
           "2026-07-02",
           355.71
@@ -839,25 +803,69 @@
         ],
         [
           "2026-12-10",
+          339.2
+        ],
+        [
+          "2026-12-11",
+          338.1
+        ],
+        [
+          "2026-12-14",
+          337.7
+        ],
+        [
+          "2026-12-15",
+          338.05
+        ],
+        [
+          "2026-12-16",
+          336.5
+        ],
+        [
+          "2026-12-17",
           340.45
+        ],
+        [
+          "2026-12-18",
+          343.45
+        ],
+        [
+          "2026-12-21",
+          336.9
+        ],
+        [
+          "2026-12-22",
+          335.8
+        ],
+        [
+          "2026-12-23",
+          335.3
+        ],
+        [
+          "2026-12-24",
+          337.0
+        ],
+        [
+          "2026-12-28",
+          340.85
+        ],
+        [
+          "2026-12-29",
+          343.0
+        ],
+        [
+          "2026-12-30",
+          342.0
+        ],
+        [
+          "2026-12-31",
+          343.85
         ]
       ],
       "1Y": [
         [
-          "2025-12-10",
-          324.41
-        ],
-        [
-          "2025-12-14",
-          324.01
-        ],
-        [
-          "2025-12-21",
-          323.46
-        ],
-        [
-          "2025-12-28",
-          337.99
+          "2025-12-31",
+          341.28
         ],
         [
           "2026-01-04",
@@ -1056,8 +1064,20 @@
           337.5
         ],
         [
-          "2026-12-10",
-          340.45
+          "2026-12-13",
+          338.1
+        ],
+        [
+          "2026-12-20",
+          343.45
+        ],
+        [
+          "2026-12-27",
+          337.0
+        ],
+        [
+          "2026-12-31",
+          343.85
         ]
       ],
       "ALL": [
@@ -1306,8 +1326,20 @@
           337.5
         ],
         [
-          "2026-12-10",
-          340.45
+          "2026-12-13",
+          338.1
+        ],
+        [
+          "2026-12-20",
+          343.45
+        ],
+        [
+          "2026-12-27",
+          337.0
+        ],
+        [
+          "2026-12-31",
+          343.85
         ]
       ]
     },
@@ -1558,8 +1590,20 @@
           102.29
         ],
         [
-          "2026-12-10",
-          103.18
+          "2026-12-13",
+          102.47
+        ],
+        [
+          "2026-12-20",
+          104.09
+        ],
+        [
+          "2026-12-27",
+          102.14
+        ],
+        [
+          "2026-12-31",
+          104.21
         ]
       ],
       "Nifty": [
@@ -1808,8 +1852,20 @@
           101.87
         ],
         [
-          "2026-12-10",
-          102.63
+          "2026-12-13",
+          102.75
+        ],
+        [
+          "2026-12-20",
+          101.99
+        ],
+        [
+          "2026-12-27",
+          100.21
+        ],
+        [
+          "2026-12-31",
+          100.33
         ]
       ],
       "Peer": [
@@ -2058,8 +2114,20 @@
           102.92
         ],
         [
-          "2026-12-10",
-          105.87
+          "2026-12-13",
+          106.36
+        ],
+        [
+          "2026-12-20",
+          105.59
+        ],
+        [
+          "2026-12-27",
+          104.33
+        ],
+        [
+          "2026-12-31",
+          107.15
         ]
       ]
     }
